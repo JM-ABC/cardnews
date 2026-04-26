@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css');
+* { margin:0; padding:0; box-sizing:border-box; }
+body, .card {
+  width: 1080px; height: 1350px;
+  background: #111827;
+  font-family: 'Pretendard', 'Noto Sans KR', sans-serif;
+  position: relative; overflow: hidden; color: #F9FAFB;
+}
+.bg-glow {
+  position: absolute; top: -120px; left: -120px;
+  width: 480px; height: 480px;
+  background: radial-gradient(circle, rgba(249,115,22,0.11) 0%, transparent 65%);
+}
+.safe {
+  position: absolute;
+  top: 80px; left: 80px; right: 80px; bottom: 80px;
+  display: flex; flex-direction: column;
+}
+.meta {
+  display: flex; justify-content: space-between; align-items: center;
+  margin-bottom: 36px;
+}
+.badge {
+  background: rgba(249,115,22,0.15); border: 1px solid rgba(249,115,22,0.35);
+  color: #FB923C; font-size: 28px; font-weight: 700;
+  padding: 10px 24px; border-radius: 100px;
+}
+.card-num { font-size: 28px; font-weight: 500; color: #6B7280; }
+.card-title {
+  font-size: 64px; font-weight: 900;
+  color: #F9FAFB; line-height: 1.2; margin-bottom: 24px;
+}
+.card-body {
+  font-size: 34px; color: #D1D5DB;
+  line-height: 1.75; margin-bottom: 36px;
+}
+.card-body strong { color: #F9FAFB; font-weight: 700; }
+
+.vs-row {
+  display: flex; gap: 18px; flex: 1;
+}
+.vs-box {
+  flex: 1; border-radius: 18px; padding: 36px 30px;
+  display: flex; flex-direction: column; gap: 18px;
+}
+.vs-box.baemin {
+  background: rgba(249,115,22,0.08);
+  border: 1px solid rgba(249,115,22,0.3);
+}
+.vs-box.coupang {
+  background: rgba(59,130,246,0.08);
+  border: 1px solid rgba(59,130,246,0.3);
+}
+.vs-label {
+  font-size: 32px; font-weight: 800; margin-bottom: 4px;
+}
+.vs-box.baemin .vs-label { color: #FB923C; }
+.vs-box.coupang .vs-label { color: #60A5FA; }
+.vs-strategy {
+  font-size: 36px; font-weight: 900; color: #F9FAFB;
+  line-height: 1.3; margin-bottom: 8px;
+}
+.vs-divider { height: 1px; background: #374151; }
+.vs-point {
+  display: flex; gap: 14px; align-items: flex-start;
+}
+.vs-dot { font-size: 22px; flex-shrink: 0; margin-top: 4px; }
+.vs-text { font-size: 28px; color: #D1D5DB; line-height: 1.55; }
+.vs-text strong { color: #F9FAFB; font-weight: 700; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="bg-glow"></div>
+  <div class="safe">
+    <div class="meta">
+      <div class="badge">② 인프라 전략</div>
+      <div class="card-num">04 / 08</div>
+    </div>
+    <div class="card-title">하이브리드 vs<br>경량화의 싸움</div>
+    <div class="card-body">두 공룡의 전략이 <strong>극명하게 갈립니다.</strong> 같은 시장을, 완전히 다른 방식으로 공략해요.</div>
+    <div class="vs-row">
+      <div class="vs-box baemin">
+        <div class="vs-label">🏪 배민</div>
+        <div class="vs-strategy">하이브리드<br>모델</div>
+        <div class="vs-divider"></div>
+        <div class="vs-point">
+          <span class="vs-dot">🎯</span>
+          <span class="vs-text"><strong>B마트 직영</strong>으로 품질·경험 통제</span>
+        </div>
+        <div class="vs-point">
+          <span class="vs-dot">🗺️</span>
+          <span class="vs-text">외부 <strong>2만 4천 개</strong> 매장으로 커버리지 확보</span>
+        </div>
+        <div class="vs-point">
+          <span class="vs-dot">⚖️</span>
+          <span class="vs-text">품질과 규모, 두 마리 토끼</span>
+        </div>
+      </div>
+      <div class="vs-box coupang">
+        <div class="vs-label">⚡ 쿠팡이츠</div>
+        <div class="vs-strategy">경량화<br>전략</div>
+        <div class="vs-divider"></div>
+        <div class="vs-point">
+          <span class="vs-dot">🏪</span>
+          <span class="vs-text">자체 거점 없이 <strong>전국 편의점·슈퍼</strong> 100% 활용</span>
+        </div>
+        <div class="vs-point">
+          <span class="vs-dot">📉</span>
+          <span class="vs-text"><strong>고정비 부담↓</strong> 확장 속도↑</span>
+        </div>
+        <div class="vs-point">
+          <span class="vs-dot">🚀</span>
+          <span class="vs-text">자산 없이 빠른 시장 침투</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

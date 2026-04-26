@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css');
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body, .card {
+  width: 1080px; height: 1350px;
+  background: #111827;
+  font-family: 'Pretendard', 'Noto Sans KR', sans-serif;
+  position: relative; overflow: hidden;
+}
+
+.bg-glow {
+  position: absolute; bottom: -200px; right: -200px;
+  width: 700px; height: 700px;
+  background: radial-gradient(circle, rgba(249,115,22,0.2) 0%, transparent 65%);
+}
+.bg-glow2 {
+  position: absolute; top: -100px; left: -100px;
+  width: 400px; height: 400px;
+  background: radial-gradient(circle, rgba(249,115,22,0.09) 0%, transparent 65%);
+}
+
+.safe {
+  position: absolute;
+  top: 80px; left: 160px; right: 160px; bottom: 80px;
+  display: flex; flex-direction: column;
+}
+
+.brand {
+  font-size: 28px; font-weight: 600;
+  color: #6B7280; letter-spacing: 1px;
+  margin-bottom: 40px;
+}
+
+.main {
+  flex: 1; display: flex; flex-direction: column; justify-content: center;
+  padding-bottom: 100px;
+}
+
+.eyebrow {
+  display: inline-block;
+  background: rgba(249,115,22,0.15);
+  border: 1px solid rgba(249,115,22,0.35);
+  color: #FB923C;
+  font-size: 30px; font-weight: 700;
+  padding: 12px 28px; border-radius: 100px;
+  margin-bottom: 52px; width: fit-content;
+}
+
+.cover-title {
+  font-size: 76px; font-weight: 900;
+  color: #F9FAFB; line-height: 1.2;
+  margin-bottom: 44px;
+}
+.cover-title em {
+  color: #F97316; font-style: normal;
+}
+
+.cover-sub {
+  font-size: 36px; font-weight: 400;
+  color: #9CA3AF; line-height: 1.65;
+}
+
+.footer {
+  display: flex; justify-content: space-between; align-items: center;
+}
+.card-num {
+  font-size: 28px; font-weight: 500;
+  color: #4B5563; letter-spacing: 1px;
+}
+.brand-logo {
+  font-size: 26px; font-weight: 700;
+  color: #4B5563; letter-spacing: 1px;
+}
+.divider {
+  width: 100%; height: 1px;
+  background: #1F2937; margin-bottom: 28px;
+}
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="bg-glow"></div>
+  <div class="bg-glow2"></div>
+  <div class="safe">
+    <div class="brand">이커머스 인사이트</div>
+    <div class="main">
+      <div class="eyebrow">🛍️ 퀵커머스 트렌드</div>
+      <div class="cover-title">퀵커머스의<br><em>2라운드</em>가<br>시작되었다</div>
+      <div class="cover-sub">배달 → 뷰티 → 패션까지<br>30분 배송의 영토 확장</div>
+    </div>
+    <div>
+      <div class="divider"></div>
+      <div class="footer">
+        <div class="brand-logo">커머스의 모든 것</div>
+        <div class="card-num">01 / 08</div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

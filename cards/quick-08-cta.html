@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css');
+* { margin:0; padding:0; box-sizing:border-box; }
+body, .card {
+  width: 1080px; height: 1350px;
+  background: #111827;
+  font-family: 'Pretendard', 'Noto Sans KR', sans-serif;
+  position: relative; overflow: hidden; color: #F9FAFB;
+}
+.bg-glow {
+  position: absolute; bottom: -180px; right: -180px;
+  width: 600px; height: 600px;
+  background: radial-gradient(circle, rgba(249,115,22,0.17) 0%, transparent 65%);
+}
+.bg-glow2 {
+  position: absolute; top: -80px; left: -80px;
+  width: 320px; height: 320px;
+  background: radial-gradient(circle, rgba(249,115,22,0.07) 0%, transparent 70%);
+}
+.safe {
+  position: absolute;
+  top: 80px; left: 80px; right: 80px; bottom: 80px;
+  display: flex; flex-direction: column;
+}
+.meta {
+  display: flex; justify-content: space-between; align-items: center;
+  margin-bottom: 36px;
+}
+.badge {
+  background: rgba(249,115,22,0.15); border: 1px solid rgba(249,115,22,0.35);
+  color: #FB923C; font-size: 28px; font-weight: 700;
+  padding: 10px 24px; border-radius: 100px;
+}
+.card-num { font-size: 28px; font-weight: 500; color: #6B7280; }
+.card-title {
+  font-size: 64px; font-weight: 900;
+  color: #F9FAFB; line-height: 1.2; margin-bottom: 32px;
+}
+
+.summary-list {
+  display: flex; flex-direction: column; gap: 16px; margin-bottom: 32px;
+}
+.summary-item {
+  display: flex; align-items: flex-start; gap: 20px;
+  background: #1F2937; border: 1px solid #374151;
+  border-radius: 16px; padding: 24px 28px;
+}
+.s-num {
+  color: #F97316; font-size: 32px; font-weight: 800; flex-shrink: 0; line-height: 1.4;
+}
+.s-text { font-size: 30px; color: #D1D5DB; line-height: 1.55; }
+.s-text strong { color: #F9FAFB; font-weight: 700; }
+
+.divider {
+  width: 100%; height: 1px; background: #1F2937; margin-bottom: 28px;
+}
+
+.cta-box {
+  background: rgba(249,115,22,0.08);
+  border-left: 5px solid #F97316;
+  border-radius: 14px;
+  padding: 28px 32px;
+  margin-bottom: 28px;
+}
+.cta-q {
+  font-size: 34px; font-weight: 700; color: #F9FAFB;
+  line-height: 1.6; margin-bottom: 6px;
+}
+.cta-hint { font-size: 27px; color: #6B7280; }
+
+.action-row {
+  display: flex; gap: 32px; justify-content: center;
+}
+.action-btn {
+  font-size: 29px; color: #9CA3AF;
+}
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="bg-glow"></div>
+  <div class="bg-glow2"></div>
+  <div class="safe">
+    <div class="meta">
+      <div class="badge">핵심 요약</div>
+      <div class="card-num">08 / 08</div>
+    </div>
+    <div class="card-title">퀵커머스 2라운드,<br>세 가지 핵심</div>
+    <div class="summary-list">
+      <div class="summary-item">
+        <span class="s-num">①</span>
+        <span class="s-text"><strong>시장 5~6조</strong> — 배민 84% 폭증으로 흑자 전환 본격화</span>
+      </div>
+      <div class="summary-item">
+        <span class="s-num">②</span>
+        <span class="s-text"><strong>하이브리드(배민) vs 경량화(쿠팡이츠)</strong> — 인프라 전략의 분기점</span>
+      </div>
+      <div class="summary-item">
+        <span class="s-num">③</span>
+        <span class="s-text"><strong>뷰티·패션까지</strong> — 카테고리 파괴가 시작됐다</span>
+      </div>
+    </div>
+    <div class="divider"></div>
+    <div class="cta-box">
+      <div class="cta-q">내가 운영하는 브랜드·상품,<br>퀵커머스 어떻게 활용하고 계세요? 🛍️</div>
+      <div class="cta-hint">댓글로 나눠주시면 함께 이야기해요</div>
+    </div>
+    <div class="action-row">
+      <span class="action-btn">💾 저장해두기</span>
+      <span class="action-btn">🔔 팔로우</span>
+      <span class="action-btn">💬 댓글 달기</span>
+    </div>
+  </div>
+</div>
+</body>
+</html>

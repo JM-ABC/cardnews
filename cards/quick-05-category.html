@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css');
+* { margin:0; padding:0; box-sizing:border-box; }
+body, .card {
+  width: 1080px; height: 1350px;
+  background: #111827;
+  font-family: 'Pretendard', 'Noto Sans KR', sans-serif;
+  position: relative; overflow: hidden; color: #F9FAFB;
+}
+.bg-glow {
+  position: absolute; bottom: -160px; right: -160px;
+  width: 580px; height: 580px;
+  background: radial-gradient(circle, rgba(249,115,22,0.16) 0%, transparent 65%);
+}
+.safe {
+  position: absolute;
+  top: 80px; left: 80px; right: 80px; bottom: 80px;
+  display: flex; flex-direction: column;
+}
+.meta {
+  display: flex; justify-content: space-between; align-items: center;
+  margin-bottom: 40px;
+}
+.badge {
+  background: rgba(249,115,22,0.15); border: 1px solid rgba(249,115,22,0.35);
+  color: #FB923C; font-size: 28px; font-weight: 700;
+  padding: 10px 24px; border-radius: 100px;
+}
+.card-num { font-size: 28px; font-weight: 500; color: #6B7280; }
+.card-title {
+  font-size: 64px; font-weight: 900;
+  color: #F9FAFB; line-height: 1.2; margin-bottom: 28px;
+}
+.card-body {
+  font-size: 34px; color: #D1D5DB;
+  line-height: 1.75; margin-bottom: 40px;
+}
+.card-body strong { color: #F9FAFB; font-weight: 700; }
+.card-body em { color: #FB923C; font-style: normal; font-weight: 600; }
+
+.item-list {
+  display: flex; flex-direction: column; gap: 18px; flex: 1;
+}
+.item {
+  flex: 1;
+  display: flex; align-items: center; gap: 26px;
+  background: #1F2937; border: 1px solid #374151;
+  border-radius: 18px; padding: 30px 32px;
+}
+.item .icon { font-size: 52px; flex-shrink: 0; }
+.item .text-wrap .label {
+  font-size: 36px; font-weight: 700; color: #FB923C; margin-bottom: 8px;
+}
+.item .text-wrap .desc { font-size: 30px; color: #9CA3AF; line-height: 1.5; }
+.item .text-wrap .highlight {
+  font-size: 32px; font-weight: 700; color: #F97316;
+}
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="bg-glow"></div>
+  <div class="safe">
+    <div class="meta">
+      <div class="badge">③ 카테고리 확장</div>
+      <div class="card-num">05 / 08</div>
+    </div>
+    <div class="card-title">우유·계란을 넘어<br>뷰티·패션까지</div>
+    <div class="card-body">퀵커머스의 영토가 <em>식품 밖</em>으로 넓어지고 있어요. <strong>30분 배송 가능한 카테고리</strong>의 경계가 무너지고 있습니다.</div>
+    <div class="item-list">
+      <div class="item">
+        <span class="icon">💄</span>
+        <div class="text-wrap">
+          <div class="label">배민 뷰티</div>
+          <div class="desc">전년 대비 <span class="highlight">+70% 이상</span> 성장 — 가장 빠른 확장 카테고리</div>
+        </div>
+      </div>
+      <div class="item">
+        <span class="icon">🥗</span>
+        <div class="text-wrap">
+          <div class="label">컬리나우</div>
+          <div class="desc">신선식품의 신뢰도를 즉시배송으로 이식</div>
+        </div>
+      </div>
+      <div class="item">
+        <span class="icon">👗</span>
+        <div class="text-wrap">
+          <div class="label">쿠팡이츠 패션</div>
+          <div class="desc">패션 영역 확대 — 무신사 광고가 배달 앱에</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

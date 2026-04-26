@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css');
+* { margin:0; padding:0; box-sizing:border-box; }
+body, .card {
+  width: 1080px; height: 1350px;
+  background: #111827;
+  font-family: 'Pretendard', 'Noto Sans KR', sans-serif;
+  position: relative; overflow: hidden; color: #F9FAFB;
+}
+.bg-glow {
+  position: absolute; bottom: -150px; right: -150px;
+  width: 550px; height: 550px;
+  background: radial-gradient(circle, rgba(249,115,22,0.15) 0%, transparent 65%);
+}
+.safe {
+  position: absolute;
+  top: 80px; left: 80px; right: 80px; bottom: 80px;
+  display: flex; flex-direction: column;
+}
+.meta {
+  display: flex; justify-content: space-between; align-items: center;
+  margin-bottom: 40px;
+}
+.badge {
+  background: rgba(249,115,22,0.15); border: 1px solid rgba(249,115,22,0.35);
+  color: #FB923C; font-size: 28px; font-weight: 700;
+  padding: 10px 24px; border-radius: 100px;
+}
+.card-num { font-size: 28px; font-weight: 500; color: #6B7280; }
+.card-title {
+  font-size: 64px; font-weight: 900;
+  color: #F9FAFB; line-height: 1.2; margin-bottom: 28px;
+}
+.card-body {
+  font-size: 34px; color: #D1D5DB;
+  line-height: 1.75; margin-bottom: 40px;
+}
+.card-body strong { color: #F9FAFB; font-weight: 700; }
+.card-body em { color: #FB923C; font-style: normal; font-weight: 600; }
+
+.stat-row {
+  display: flex; gap: 18px; margin-bottom: 18px;
+}
+.stat-box {
+  flex: 1;
+  background: #1F2937; border: 1px solid #374151;
+  border-radius: 18px; padding: 36px 28px;
+  text-align: center;
+}
+.stat-box .num {
+  font-size: 58px; font-weight: 900; color: #F97316; line-height: 1.1;
+  margin-bottom: 10px;
+}
+.stat-box .label {
+  font-size: 28px; font-weight: 600; color: #F9FAFB; margin-bottom: 8px;
+}
+.stat-box .desc { font-size: 26px; color: #9CA3AF; line-height: 1.4; }
+
+.item-list {
+  display: flex; flex-direction: column; gap: 18px; flex: 1;
+}
+.item {
+  flex: 1;
+  display: flex; align-items: center; gap: 26px;
+  background: #1F2937; border: 1px solid #374151;
+  border-radius: 18px; padding: 28px 32px;
+}
+.item .icon { font-size: 48px; flex-shrink: 0; }
+.item .text-wrap .label {
+  font-size: 34px; font-weight: 700; color: #FB923C; margin-bottom: 6px;
+}
+.item .text-wrap .desc { font-size: 29px; color: #9CA3AF; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="bg-glow"></div>
+  <div class="safe">
+    <div class="meta">
+      <div class="badge">① 시장 규모</div>
+      <div class="card-num">03 / 08</div>
+    </div>
+    <div class="card-title">배민이 숫자로<br>증명한 흑자 공식</div>
+    <div class="card-body">2026년 국내 퀵커머스 시장 <em>5~6조 원</em>. 더 이상 돈만 쓰는 실험이 아닙니다. <strong>기업 재무를 견인하는 핵심 성장 동력</strong>이 됐어요.</div>
+    <div class="stat-row">
+      <div class="stat-box">
+        <div class="num">5~6조</div>
+        <div class="label">국내 시장 규모</div>
+        <div class="desc">2026년 추정</div>
+      </div>
+      <div class="stat-box">
+        <div class="num">+84%</div>
+        <div class="label">배민 장보기·쇼핑</div>
+        <div class="desc">전년 대비 폭증</div>
+      </div>
+    </div>
+    <div class="item-list">
+      <div class="item">
+        <span class="icon">🔥</span>
+        <div class="text-wrap">
+          <div class="label">7,811억 원 달성</div>
+          <div class="desc">배민 장보기·쇼핑 부문 단일 매출</div>
+        </div>
+      </div>
+      <div class="item">
+        <span class="icon">💡</span>
+        <div class="text-wrap">
+          <div class="label">실험 → 핵심 동력</div>
+          <div class="desc">퀵커머스가 기업 성장을 이끄는 본업이 됐다</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css');
+* { margin:0; padding:0; box-sizing:border-box; }
+body, .card {
+  width: 1080px; height: 1350px;
+  background: #111827;
+  font-family: 'Pretendard', 'Noto Sans KR', sans-serif;
+  position: relative; overflow: hidden; color: #F9FAFB;
+}
+.bg-glow {
+  position: absolute; top: -150px; right: -150px;
+  width: 500px; height: 500px;
+  background: radial-gradient(circle, rgba(249,115,22,0.13) 0%, transparent 70%);
+}
+.safe {
+  position: absolute;
+  top: 80px; left: 80px; right: 80px; bottom: 80px;
+  display: flex; flex-direction: column;
+}
+.meta {
+  display: flex; justify-content: space-between; align-items: center;
+  margin-bottom: 40px;
+}
+.badge {
+  background: rgba(249,115,22,0.15); border: 1px solid rgba(249,115,22,0.35);
+  color: #FB923C; font-size: 28px; font-weight: 700;
+  padding: 10px 24px; border-radius: 100px;
+}
+.card-num { font-size: 28px; font-weight: 500; color: #6B7280; }
+.card-title {
+  font-size: 66px; font-weight: 900;
+  color: #F9FAFB; line-height: 1.2; margin-bottom: 28px;
+}
+.card-body {
+  font-size: 34px; color: #D1D5DB;
+  line-height: 1.75; margin-bottom: 28px;
+}
+.card-body strong { color: #F9FAFB; font-weight: 700; }
+.card-body em { color: #FB923C; font-style: normal; font-weight: 600; }
+
+.screenshot-wrap {
+  flex: 1;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid #374151;
+  position: relative;
+  margin-bottom: 18px;
+}
+.screenshot-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+  display: block;
+}
+.screenshot-label {
+  position: absolute; bottom: 14px; right: 18px;
+  background: rgba(0,0,0,0.6);
+  color: #9CA3AF; font-size: 24px; font-weight: 600;
+  padding: 6px 16px; border-radius: 100px;
+}
+
+.item-row {
+  display: flex; gap: 18px;
+}
+.item {
+  flex: 1;
+  display: flex; align-items: center; gap: 18px;
+  background: #1F2937; border: 1px solid #374151;
+  border-radius: 16px; padding: 22px 24px;
+}
+.item .icon { font-size: 40px; flex-shrink: 0; }
+.item .text-wrap .label {
+  font-size: 28px; font-weight: 700; color: #FB923C; margin-bottom: 4px;
+}
+.item .text-wrap .desc { font-size: 24px; color: #9CA3AF; line-height: 1.4; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="bg-glow"></div>
+  <div class="safe">
+    <div class="meta">
+      <div class="badge">배경</div>
+      <div class="card-num">02 / 08</div>
+    </div>
+    <div class="card-title">배달 앱이<br>포털이 됐어요</div>
+    <div class="card-body">쿠팡이츠를 켰더니 치킨 자리에 <em>무신사 바람막이</em> 광고가. 배달 앱은 이제 배가 고플 때만 여는 곳이 아닙니다. <strong>무언가 필요할 때 가장 먼저 손이 가는 생활 포털</strong>로 진화했어요.</div>
+    <div class="screenshot-wrap">
+      <img src="KakaoTalk_20260426_184634466_01.jpg" alt="쿠팡이츠 무신사 광고 캡처">
+      <div class="screenshot-label">📱 실제 캡처</div>
+    </div>
+    <div class="item-row">
+      <div class="item">
+        <span class="icon">🚀</span>
+        <div class="text-wrap">
+          <div class="label">음식 → 라이프스타일</div>
+          <div class="desc">배달 앱이 생활 포털로 진화</div>
+        </div>
+      </div>
+      <div class="item">
+        <span class="icon">⚡</span>
+        <div class="text-wrap">
+          <div class="label">빠름의 습관화</div>
+          <div class="desc">옷·화장품도 30분 안에</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

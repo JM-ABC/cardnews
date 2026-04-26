@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css');
+* { margin:0; padding:0; box-sizing:border-box; }
+body, .card {
+  width: 1080px; height: 1350px;
+  background: #111827;
+  font-family: 'Pretendard', 'Noto Sans KR', sans-serif;
+  position: relative; overflow: hidden; color: #F9FAFB;
+}
+.bg-glow {
+  position: absolute; top: -150px; right: -150px;
+  width: 450px; height: 450px;
+  background: radial-gradient(circle, rgba(168,85,247,0.12) 0%, transparent 70%);
+}
+.safe {
+  position: absolute;
+  top: 80px; left: 80px; right: 80px; bottom: 80px;
+  display: flex; flex-direction: column;
+}
+.meta {
+  display: flex; justify-content: space-between; align-items: center;
+  margin-bottom: 44px;
+}
+.badge {
+  background: rgba(168,85,247,0.15); border: 1px solid rgba(168,85,247,0.35);
+  color: #C084FC; font-size: 22px; font-weight: 700;
+  padding: 8px 20px; border-radius: 100px;
+}
+.card-num { font-size: 22px; font-weight: 500; color: #6B7280; }
+.card-title {
+  font-size: 56px; font-weight: 700;
+  color: #F9FAFB; line-height: 1.25; margin-bottom: 28px;
+}
+.card-body {
+  font-size: 34px; color: #D1D5DB; line-height: 1.8; margin-bottom: 48px;
+}
+.card-body strong { color: #F9FAFB; font-weight: 700; }
+.item-list { display: flex; flex-direction: column; gap: 18px; flex: 1; }
+.item {
+  flex: 1; display: flex; align-items: center; gap: 28px;
+  background: #1F2937; border: 1px solid #374151;
+  border-radius: 16px; padding: 36px 32px;
+}
+.item.accent { background: rgba(168,85,247,0.1); border-color: rgba(168,85,247,0.3); }
+.item .icon { font-size: 48px; flex-shrink: 0; }
+.text-wrap .label { font-size: 34px; font-weight: 700; color: #E9D5FF; margin-bottom: 6px; }
+.text-wrap .desc { font-size: 30px; color: #9CA3AF; }
+.item.accent .text-wrap .label { color: #C084FC; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="bg-glow"></div>
+  <div class="safe">
+    <div class="meta">
+      <div class="badge">이유 ①</div>
+      <div class="card-num">04 / 08</div>
+    </div>
+    <div class="card-title">로켓배송 네트워크</div>
+    <div class="card-body">불안할 때 사람들의 심리는 <strong>"빨리 받고 싶다"</strong>로 수렴해요. 당일·익일 배송 경쟁력이 바로 이 순간 작동해요.</div>
+    <div class="item-list">
+      <div class="item">
+        <span class="icon">⚡</span>
+        <div class="text-wrap">
+          <div class="label">수도권 당일 배송</div>
+          <div class="desc">검색 → 구매 → 수령까지 같은 날</div>
+        </div>
+      </div>
+      <div class="item">
+        <span class="icon">🚚</span>
+        <div class="text-wrap">
+          <div class="label">전국 익일 배송</div>
+          <div class="desc">주요 지역 다음날 수령 보장</div>
+        </div>
+      </div>
+      <div class="item accent">
+        <span class="icon">📊</span>
+        <div class="text-wrap">
+          <div class="label">전환율 직접 상승</div>
+          <div class="desc">배송 속도 = 구매 결정 속도</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

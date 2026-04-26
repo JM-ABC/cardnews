@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap');
+* { margin:0; padding:0; box-sizing:border-box; }
+body, .card { width:1080px; height:1080px; overflow:hidden; font-family:'Noto Sans KR',sans-serif; }
+
+.card { background:#FFFFFF; position:relative; }
+.deco {
+  position:absolute; top:-60px; right:-60px;
+  width:280px; height:280px; border-radius:50%;
+  background:#0D7377; opacity:0.06;
+}
+.safe {
+  position:absolute;
+  top:80px; left:80px; right:80px; bottom:80px;
+  display:flex; flex-direction:column;
+}
+.reason-label {
+  display:flex; align-items:center; gap:16px;
+  font-size:28px; font-weight:700; color:#0D7377;
+  letter-spacing:2px; margin-bottom:28px;
+}
+.num-badge {
+  background:#0D7377; color:#fff;
+  font-size:28px; font-weight:900;
+  width:56px; height:56px; border-radius:50%;
+  display:flex; align-items:center; justify-content:center;
+  flex-shrink:0;
+}
+.reason-title {
+  font-size:64px; font-weight:900; color:#1A1A2E;
+  line-height:1.2; margin-bottom:4px;
+}
+.highlight {
+  background:rgba(13,115,119,0.09);
+  border-left:7px solid #0D7377;
+  border-radius:12px;
+  padding:32px 36px;
+  font-size:32px; font-weight:700; color:#1A1A2E;
+  line-height:1.6; margin:36px 0;
+}
+.progress-wrap { margin-bottom:28px; }
+.progress-label {
+  font-size:26px; font-weight:500; color:#666;
+  letter-spacing:2px; margin-bottom:16px;
+}
+.progress-bar { display:flex; gap:12px; align-items:center; }
+.block { width:96px; height:22px; border-radius:5px; }
+.block.filled { background:#0D7377; }
+.block.empty  { background:rgba(13,115,119,0.15); }
+.progress-pct { font-size:32px; font-weight:900; color:#0D7377; margin-left:16px; }
+.note { font-size:30px; color:#666; line-height:1.7; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="deco"></div>
+  <div class="safe">
+    <div class="reason-label">
+      <div class="num-badge">1</div>
+      내가 AI를 쓰는 이유
+    </div>
+    <div class="reason-title">업무 자동화</div>
+    <div class="highlight">
+      반복 업무를 줄이고<br>
+      더 중요한 일에 집중하기
+    </div>
+    <div class="progress-wrap">
+      <div class="progress-label">진척도</div>
+      <div class="progress-bar">
+        <div class="block empty"></div>
+        <div class="block empty"></div>
+        <div class="block empty"></div>
+        <div class="block empty"></div>
+        <div class="block empty"></div>
+        <div class="progress-pct">10%</div>
+      </div>
+    </div>
+    <div class="note">아직 회사에선 Copilot만 돼요 😭</div>
+  </div>
+</div>
+</body>
+</html>

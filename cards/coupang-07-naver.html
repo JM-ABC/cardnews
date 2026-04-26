@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css');
+* { margin:0; padding:0; box-sizing:border-box; }
+body, .card {
+  width: 1080px; height: 1350px;
+  background: #111827;
+  font-family: 'Pretendard', 'Noto Sans KR', sans-serif;
+  position: relative; overflow: hidden; color: #F9FAFB;
+}
+.bg-glow {
+  position: absolute; top: -150px; right: -150px;
+  width: 450px; height: 450px;
+  background: radial-gradient(circle, rgba(168,85,247,0.12) 0%, transparent 70%);
+}
+.safe {
+  position: absolute;
+  top: 80px; left: 80px; right: 80px; bottom: 80px;
+  display: flex; flex-direction: column;
+}
+.meta {
+  display: flex; justify-content: space-between; align-items: center;
+  margin-bottom: 44px;
+}
+.badge {
+  background: rgba(168,85,247,0.15); border: 1px solid rgba(168,85,247,0.35);
+  color: #C084FC; font-size: 22px; font-weight: 700;
+  padding: 8px 20px; border-radius: 100px;
+}
+.card-num { font-size: 22px; font-weight: 500; color: #6B7280; }
+.card-title {
+  font-size: 52px; font-weight: 700;
+  color: #F9FAFB; line-height: 1.25; margin-bottom: 16px;
+}
+.card-sub { font-size: 30px; color: #9CA3AF; margin-bottom: 48px; }
+.item-list { display: flex; flex-direction: column; gap: 24px; flex: 1; }
+.item {
+  flex: 1; display: flex; flex-direction: column; justify-content: center;
+  gap: 18px; border-radius: 16px; padding: 48px 40px;
+}
+.item.coupang {
+  background: rgba(168,85,247,0.1); border: 1px solid rgba(168,85,247,0.3);
+}
+.item.naver {
+  background: #1F2937; border: 1px solid #374151;
+}
+.item .platform-name {
+  font-size: 28px; font-weight: 800; letter-spacing: 0.5px;
+}
+.coupang .platform-name { color: #A855F7; }
+.naver .platform-name { color: #6EE7B7; }
+.item .main-text { font-size: 42px; font-weight: 700; color: #F9FAFB; line-height: 1.3; }
+.item .sub-text { font-size: 30px; color: #9CA3AF; line-height: 1.7; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="bg-glow"></div>
+  <div class="safe">
+    <div class="meta">
+      <div class="badge">플랫폼 비교</div>
+      <div class="card-num">07 / 08</div>
+    </div>
+    <div class="card-title">네이버 스마트스토어는<br>왜 다를까요?</div>
+    <div class="card-sub">트래픽은 늘지만, 전환은 판매자 역량에 달려요.</div>
+    <div class="item-list">
+      <div class="item coupang">
+        <div class="platform-name">쿠팡</div>
+        <div class="main-text">재고 + 배송 직접 통제</div>
+        <div class="sub-text">트래픽 증가 → 즉시 전환 가능한 구조로 설계되어 있어요</div>
+      </div>
+      <div class="item naver">
+        <div class="platform-name">네이버 스마트스토어</div>
+        <div class="main-text">검색 유입은 늘지만...</div>
+        <div class="sub-text">배송 속도·재고는 개별 판매자 책임이에요. "빠른배송" 필터를 통과 못하면 트래픽이 와도 전환이 낮아요.</div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

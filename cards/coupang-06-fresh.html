@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css');
+* { margin:0; padding:0; box-sizing:border-box; }
+body, .card {
+  width: 1080px; height: 1350px;
+  background: #111827;
+  font-family: 'Pretendard', 'Noto Sans KR', sans-serif;
+  position: relative; overflow: hidden; color: #F9FAFB;
+}
+.bg-glow {
+  position: absolute; top: -150px; right: -150px;
+  width: 450px; height: 450px;
+  background: radial-gradient(circle, rgba(168,85,247,0.12) 0%, transparent 70%);
+}
+.safe {
+  position: absolute;
+  top: 80px; left: 80px; right: 80px; bottom: 80px;
+  display: flex; flex-direction: column;
+}
+.meta {
+  display: flex; justify-content: space-between; align-items: center;
+  margin-bottom: 44px;
+}
+.badge {
+  background: rgba(168,85,247,0.15); border: 1px solid rgba(168,85,247,0.35);
+  color: #C084FC; font-size: 22px; font-weight: 700;
+  padding: 8px 20px; border-radius: 100px;
+}
+.card-num { font-size: 22px; font-weight: 500; color: #6B7280; }
+.card-title {
+  font-size: 56px; font-weight: 700;
+  color: #F9FAFB; line-height: 1.25; margin-bottom: 28px;
+}
+.card-body {
+  font-size: 34px; color: #D1D5DB; line-height: 1.8; margin-bottom: 48px;
+}
+.card-body strong { color: #F9FAFB; font-weight: 700; }
+.item-list { display: flex; flex-direction: column; gap: 18px; flex: 1; }
+.item {
+  flex: 1; display: flex; align-items: center; gap: 28px;
+  background: #1F2937; border: 1px solid #374151;
+  border-radius: 16px; padding: 36px 32px;
+}
+.item .icon { font-size: 48px; flex-shrink: 0; }
+.text-wrap .label { font-size: 34px; font-weight: 700; color: #E9D5FF; margin-bottom: 6px; }
+.text-wrap .desc { font-size: 30px; color: #9CA3AF; }
+.highlight {
+  background: rgba(168,85,247,0.1); border-left: 5px solid #A855F7;
+  border-radius: 12px; padding: 22px 28px;
+  font-size: 28px; font-weight: 600; color: #E9D5FF;
+  margin-bottom: 48px;
+}
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="bg-glow"></div>
+  <div class="safe">
+    <div class="meta">
+      <div class="badge">이유 ③</div>
+      <div class="card-num">06 / 08</div>
+    </div>
+    <div class="card-title">로켓프레시<br>새벽배송</div>
+    <div class="card-body">나프타 부족으로 <strong>포장재 가격 인상</strong>이 우려되면, 그 포장재를 쓰는 식료품 수요가 먼저 올라가요. 가격 오르기 전에 사두려는 심리예요.</div>
+    <div class="highlight">📦 포장재 부족 우려 → 관련 식료품 선구매 → 새벽배송 수요 급증</div>
+    <div class="item-list">
+      <div class="item">
+        <span class="icon">⚗️</span>
+        <div class="text-wrap">
+          <div class="label">나프타 → 포장재 가격 인상 우려</div>
+          <div class="desc">페트병·비닐·용기 등 포장재 원가 상승</div>
+        </div>
+      </div>
+      <div class="item">
+        <span class="icon">🥬</span>
+        <div class="text-wrap">
+          <div class="label">식료품 선구매 수요 급증</div>
+          <div class="desc">음료·냉동식품·통조림 등 새벽배송 검색 폭증</div>
+        </div>
+      </div>
+      <div class="item">
+        <span class="icon">🚀</span>
+        <div class="text-wrap">
+          <div class="label">로켓프레시 전국망 가동</div>
+          <div class="desc">수요 급증을 전국 새벽배송 커버리지로 흡수</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;900&display=swap');
+
+body, .card {
+  width: 1080px; height: 1350px;
+  background: #F5F5FF;
+  font-family: 'Noto Sans KR', sans-serif;
+  overflow: hidden;
+  position: relative;
+}
+.deco {
+  position: absolute; top: 0; right: 0;
+  width: 320px; height: 320px;
+  background: #4F46E5; opacity: 0.06;
+  border-radius: 0 0 0 320px;
+}
+.center {
+  position: absolute;
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  width: 880px;
+}
+.emoji { font-size: 110px; margin-bottom: 44px; display: block; }
+.quote {
+  font-size: 72px;
+  font-weight: 900;
+  color: #1A1A2E;
+  line-height: 1.3;
+  margin-bottom: 44px;
+  word-break: keep-all;
+}
+.quote .accent { color: #4F46E5; }
+.desc {
+  font-size: 34px;
+  color: #555;
+  line-height: 1.8;
+  margin-bottom: 48px;
+  word-break: keep-all;
+}
+.highlight {
+  background: rgba(79,70,229,0.1);
+  border-radius: 20px;
+  padding: 28px 48px;
+  display: inline-block;
+}
+.highlight span {
+  font-size: 34px;
+  font-weight: 700;
+  color: #4F46E5;
+}
+.page-num {
+  position: absolute;
+  bottom: 60px; right: 80px;
+  font-size: 26px; color: #CCC;
+}
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="deco"></div>
+  <div class="center">
+    <span class="emoji">🗑️</span>
+    <div class="quote">이번엔 <span class="accent">종량제봉투</span>가<br>먼저 동났어요</div>
+    <div class="desc">
+      마스크도 밀가루도 아닌<br>
+      쓰레기봉투가 전국 편의점에서 품귀.<br>
+      전쟁 뉴스 48시간 만에 생긴 일이에요.
+    </div>
+    <div class="highlight">
+      <span>이 패턴, 전과 뭔가 다릅니다</span>
+    </div>
+  </div>
+  <div class="page-num">02 / 09</div>
+</div>
+</body>
+</html>

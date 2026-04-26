@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap');
+* { margin:0; padding:0; box-sizing:border-box; }
+body, .card { width:1080px; height:1080px; overflow:hidden; font-family:'Noto Sans KR',sans-serif; }
+
+.card { background:#FFFFFF; position:relative; }
+.deco {
+  position:absolute; top:-60px; right:-60px;
+  width:280px; height:280px; border-radius:50%;
+  background:#0D7377; opacity:0.06;
+}
+.safe {
+  position:absolute;
+  top:80px; left:80px; right:80px; bottom:80px;
+  display:flex; flex-direction:column;
+  justify-content:flex-start;
+}
+.cta-quote {
+  font-size:30px; font-weight:500; color:#666;
+  line-height:1.5; margin-bottom:48px;
+}
+.cta-label {
+  font-size:30px; font-weight:700; color:#0D7377;
+  margin-bottom:32px;
+}
+.cta-answer {
+  font-size:56px; font-weight:900; color:#1A1A2E;
+  line-height:1.35; margin-bottom:56px;
+}
+.cta-answer em {
+  font-style:normal; color:#0D7377;
+}
+.cta-question {
+  background:rgba(13,115,119,0.09);
+  border-left:7px solid #0D7377;
+  border-radius:12px;
+  padding:32px 36px;
+  font-size:30px; font-weight:700; color:#1A1A2E;
+  line-height:1.6;
+}
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="deco"></div>
+  <div class="safe">
+    <div class="cta-quote">"그래서 AI로 뭘 하고 싶은데?"</div>
+    <div class="cta-label">지금 내 답은</div>
+    <div class="cta-answer">
+      <em>커머스 인사이트</em>를 만들고<br>
+      그 과정을 <em>콘텐츠로 기록</em>하기
+    </div>
+    <div class="cta-question">
+      당신의 AI 활용 목표는 뭔가요?<br>
+      댓글로 알려주세요 👇
+    </div>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css');
+* { margin:0; padding:0; box-sizing:border-box; }
+body, .card {
+  width: 1080px; height: 1350px;
+  background: #111827;
+  font-family: 'Pretendard', 'Noto Sans KR', sans-serif;
+  position: relative; overflow: hidden; color: #F9FAFB;
+}
+.bg-glow {
+  position: absolute; top: -100px; right: -100px;
+  width: 450px; height: 450px;
+  background: radial-gradient(circle, rgba(3,199,90,0.13) 0%, transparent 70%);
+}
+.bg-glow2 {
+  position: absolute; bottom: -100px; left: -100px;
+  width: 350px; height: 350px;
+  background: radial-gradient(circle, rgba(3,199,90,0.08) 0%, transparent 70%);
+}
+.safe {
+  position: absolute;
+  top: 80px; left: 80px; right: 80px; bottom: 80px;
+  display: flex; flex-direction: column;
+}
+.meta {
+  display: flex; justify-content: space-between; align-items: center;
+  margin-bottom: 36px;
+}
+.badge {
+  background: rgba(3,199,90,0.15); border: 1px solid rgba(3,199,90,0.35);
+  color: #34D879; font-size: 28px; font-weight: 700;
+  padding: 10px 24px; border-radius: 100px;
+}
+.card-num { font-size: 28px; font-weight: 500; color: #6B7280; }
+.card-title {
+  font-size: 68px; font-weight: 900;
+  color: #F9FAFB; line-height: 1.2; margin-bottom: 24px;
+}
+.card-body {
+  font-size: 34px; color: #D1D5DB;
+  line-height: 1.7; margin-bottom: 32px;
+}
+.card-body strong { color: #F9FAFB; font-weight: 700; }
+
+.funnel-list {
+  display: flex; flex-direction: column; gap: 16px; flex: 1;
+}
+.funnel-item {
+  flex: 1;
+  display: flex; align-items: center; gap: 22px;
+  background: #1F2937; border: 1px solid #374151;
+  border-radius: 18px; padding: 26px 30px;
+}
+.step-badge {
+  background: rgba(3,199,90,0.2); border: 1px solid rgba(3,199,90,0.4);
+  color: #03C75A; font-size: 24px; font-weight: 800;
+  padding: 8px 16px; border-radius: 10px;
+  flex-shrink: 0; letter-spacing: 0.5px;
+}
+.funnel-icon { font-size: 52px; flex-shrink: 0; }
+.funnel-text .label {
+  font-size: 38px; font-weight: 700; color: #34D879; margin-bottom: 6px;
+}
+.funnel-text .desc { font-size: 32px; color: #9CA3AF; line-height: 1.45; }
+
+.highlight-box {
+  background: rgba(3,199,90,0.08);
+  border-left: 5px solid #03C75A;
+  border-radius: 14px;
+  padding: 24px 28px;
+  font-size: 32px; font-weight: 600; color: #D1D5DB;
+  line-height: 1.55;
+}
+.highlight-box em { color: #34D879; font-style: normal; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="bg-glow"></div>
+  <div class="bg-glow2"></div>
+  <div class="safe">
+    <div class="meta">
+      <div class="badge">세 전략의 연결</div>
+      <div class="card-num">06 / 08</div>
+    </div>
+    <div class="card-title">발견 → 구매 → 재방문,<br>플랫폼 안에서 완결돼요</div>
+    <div class="card-body">세 전략은 따로 기능 강화가 아니에요. 연결하면 <strong>하나의 풀퍼널 구조</strong>예요.</div>
+    <div class="funnel-list">
+      <div class="funnel-item">
+        <div class="step-badge">STEP 1</div>
+        <span class="funnel-icon">🔍</span>
+        <div class="funnel-text">
+          <div class="label">발견 — AI 쇼핑 에이전트</div>
+          <div class="desc">대화로 맥락을 파악, 맞춤 상품 추천</div>
+        </div>
+      </div>
+      <div class="funnel-item">
+        <div class="step-badge">STEP 2</div>
+        <span class="funnel-icon">📦</span>
+        <div class="funnel-text">
+          <div class="label">구매 — N배송</div>
+          <div class="desc">빠르고 신뢰할 수 있는 배송 경험 제공</div>
+        </div>
+      </div>
+      <div class="funnel-item">
+        <div class="step-badge">STEP 3</div>
+        <span class="funnel-icon">🔄</span>
+        <div class="funnel-text">
+          <div class="label">재방문 — 컬리N마트</div>
+          <div class="desc">신선식품이 매주 방문 습관을 만들어요</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

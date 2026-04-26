@@ -1,0 +1,66 @@
+<h2>8장 STEP 05 — 재설계 제안</h2>
+<p class="subtitle">Superpowers 탑재 시 "반복 수정"이 아닌 "구조적 빌드"로 접근 가능</p>
+
+<div class="options">
+
+  <div class="option" data-choice="a" onclick="toggleSelect(this)">
+    <div class="letter">A</div>
+    <div class="content">
+      <h3>현재안 — 반복 루프형 (초보자용)</h3>
+      <p>확인 → 수정 요청 → 완성 반복<br>
+      <small style="color:#888">장점: 직관적. 단점: 스펙 없이 만들다 보면 방향 잃음</small></p>
+    </div>
+  </div>
+
+  <div class="option" data-choice="b" onclick="toggleSelect(this)">
+    <div class="letter">B</div>
+    <div class="content">
+      <h3>⭐ 새 방향 — 스펙 기반 빌드형 (Superpowers 활용)</h3>
+      <p>/brainstorming → 스펙 문서 생성 → 플랜 → 실행<br>
+      <small style="color:#888">장점: 방향이 고정됨, 수정 최소화, 팀 공유 용이</small></p>
+    </div>
+  </div>
+
+  <div class="option" data-choice="c" onclick="toggleSelect(this)">
+    <div class="letter">C</div>
+    <div class="content">
+      <h3>비교형 — 두 방식 대조</h3>
+      <p>Superpowers 없을 때 vs 있을 때 워크플로우 비교<br>
+      <small style="color:#888">장점: Superpowers 가치 명확히 전달</small></p>
+    </div>
+  </div>
+
+</div>
+
+<!-- 미리보기 -->
+<div style="margin-top:24px">
+  <h3>B안 카드 목업 미리보기</h3>
+
+  <div style="width:320px;height:320px;background:#FFFFFF;border:1px solid #e8e8f0;border-radius:16px;position:relative;overflow:hidden;font-family:sans-serif;box-shadow:0 4px 16px rgba(0,0,0,0.08);margin-top:12px">
+    <div style="position:absolute;top:20px;left:24px;font-size:10px;font-weight:700;color:#7C3AED;letter-spacing:1px">STEP 05</div>
+    <div style="position:absolute;top:0;right:0;width:80px;height:80px;background:#7C3AED;opacity:0.06;border-radius:0 16px 0 80px"></div>
+    <div style="position:absolute;top:52px;left:24px;right:24px">
+      <div style="font-size:17px;font-weight:800;color:#1A1A2E;line-height:1.3;margin-bottom:10px">스펙 문서로<br>관리하기</div>
+      <div style="font-size:9.5px;color:#444;line-height:1.7;margin-bottom:10px">만들기 전에 /brainstorming으로 스펙을 먼저 잡으세요. 방향이 고정되면 수정이 줄고, 팀에 공유하기도 쉬워요.</div>
+
+      <!-- 워크플로우 -->
+      <div style="display:flex;align-items:center;gap:5px;margin-bottom:10px;font-size:8px">
+        <div style="background:#f8f0ff;border-radius:6px;padding:5px 8px;color:#7C3AED;font-weight:700">/brainstorming</div>
+        <div style="color:#bbb">→</div>
+        <div style="background:#f8f0ff;border-radius:6px;padding:5px 8px;color:#7C3AED;font-weight:700">스펙 문서</div>
+        <div style="color:#bbb">→</div>
+        <div style="background:#7C3AED;border-radius:6px;padding:5px 8px;color:#fff;font-weight:700">실행 ✅</div>
+      </div>
+
+      <div style="background:#7C3AED14;border-radius:8px;padding:8px 10px;border-left:3px solid #7C3AED">
+        <div style="font-size:8px;font-weight:700;color:#1A1A2E">💡 말로 만들다 막히면 스펙부터 — 이게 프로의 방식</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div style="margin-top:20px;background:#f8f8f8;border-radius:10px;padding:14px 16px;font-size:10px;color:#444;line-height:1.8">
+  <strong>C안 비교형이면 이런 구조:</strong><br>
+  ❌ Superpowers 없이: 만들기 → 마음에 안 듦 → 다시 설명 → 반복...<br>
+  ✅ Superpowers 있으면: /brainstorming → 스펙 확정 → 플랜 → 실행 → 완성
+</div>

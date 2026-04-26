@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(start \"c:/Users/USER/Desktop/카드뉴스/cards/card-03-step01.html\")",
+      "Bash(start \"c:/Users/USER/Desktop/카드뉴스/cards/coupang-01-cover.html\")",
+      "Bash(start \"c:/Users/USER/Desktop/카드뉴스/cards/coupang-03-overview.html\")",
+      "Bash(start \"c:/Users/USER/Desktop/카드뉴스/cards/coupang-05-stock.html\")",
+      "Bash(start \"c:/Users/USER/Desktop/카드뉴스/cards/coupang-07-naver.html\")",
+      "Bash(for f:*)",
+      "Bash(do sed:*)",
+      "Bash(done)",
+      "Bash(do)",
+      "Bash(sed -i 's/display: flex; flex-direction: column;$/display: flex; flex-direction: column; justify-content: space-between;/g' \"$f\")",
+      "Bash(sed -i 's/display: flex; flex-direction: column; justify-content: center;$/display: flex; flex-direction: column; justify-content: space-between;/g' \"$f\")",
+      "Bash(sed -i '/margin-top: auto;/d' \"$f\")",
+      "Bash(start \"c:/Users/USER/Desktop/카드뉴스/cards/coupang-02-context.html\")",
+      "Bash(start \"c:/Users/USER/Desktop/카드뉴스/cards/coupang-04-rocket.html\")",
+      "Bash(start \"c:/Users/USER/Desktop/카드뉴스/cards/coupang-06-fresh.html\")",
+      "Bash(start \"c:/Users/USER/Desktop/카드뉴스/cards/coupang-08-cta.html\")",
+      "Bash(start \"c:/Users/USER/Desktop/카드뉴스/cards/notebook-01-cover.html\")",
+      "Bash(start \"c:/Users/USER/Desktop/카드뉴스/cards/notebook-03-overview.html\")",
+      "Bash(start \"c:/Users/USER/Desktop/카드뉴스/cards/notebook-05-qa.html\")",
+      "Bash(start \"c:/Users/USER/Desktop/카드뉴스/cards/notebook-07-usecase.html\")",
+      "Bash(node capture-notebook.js)",
+      "Bash(node capture-coupang.js)",
+      "Bash(node capture-naver.js)",
+      "WebSearch",
+      "WebFetch(domain:www.etnews.com)",
+      "WebFetch(domain:www.ddaily.co.kr)"
+    ]
+  }
+}

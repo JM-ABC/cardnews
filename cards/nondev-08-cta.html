@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="shared.css">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;800;900&display=swap');
+
+.cta-title {
+  font-size: 48px;
+  font-weight: 800;
+  color: #1A1A2E;
+  margin-bottom: 40px;
+}
+.summary-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-bottom: 44px;
+}
+.summary-row {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+.summary-num {
+  font-size: 30px;
+  font-weight: 900;
+  color: #7C3AED;
+  width: 60px;
+  flex-shrink: 0;
+}
+.summary-text {
+  font-size: 28px;
+  color: #1A1A2E;
+  line-height: 1.4;
+}
+.summary-divider {
+  height: 1px;
+  background: rgba(124,58,237,0.12);
+  margin-left: 84px;
+}
+.cta-box {
+  background: #7C3AED;
+  border-radius: 16px;
+  padding: 32px 36px;
+  font-size: 28px;
+  font-weight: 700;
+  color: #fff;
+  text-align: center;
+  line-height: 1.5;
+  margin-bottom: 28px;
+}
+.follow-row {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+.follow-pill {
+  background: rgba(124,58,237,0.08);
+  border-radius: 50px;
+  padding: 12px 28px;
+  font-size: 22px;
+  color: #7C3AED;
+  font-weight: 700;
+}
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="deco-corner"></div>
+  <div class="safe">
+    <div class="cta-title">오늘의 핵심 요약</div>
+
+    <div class="summary-list">
+      <div class="summary-row">
+        <div class="summary-num">01</div>
+        <div class="summary-text">Claude Code 시작하기 (VS Code 익스텐션)</div>
+      </div>
+      <div class="summary-divider"></div>
+      <div class="summary-row">
+        <div class="summary-num">02</div>
+        <div class="summary-text">CLAUDE.md로 맥락 세팅하기</div>
+      </div>
+      <div class="summary-divider"></div>
+      <div class="summary-row">
+        <div class="summary-num">03</div>
+        <div class="summary-text">업무를 말로 요청하기</div>
+      </div>
+      <div class="summary-divider"></div>
+      <div class="summary-row">
+        <div class="summary-num">04</div>
+        <div class="summary-text">코드를 자동화로 연결하기</div>
+      </div>
+      <div class="summary-divider"></div>
+      <div class="summary-row">
+        <div class="summary-num">05</div>
+        <div class="summary-text">결과 확인 & 반복 개선</div>
+      </div>
+    </div>
+
+    <div class="cta-box">💬 어떤 업무를 자동화하고 싶으세요?<br>댓글로 알려주세요!</div>
+
+    <div class="follow-row">
+      <div class="follow-pill">💾 저장해두기</div>
+      <div class="follow-pill">🔔 팔로우</div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

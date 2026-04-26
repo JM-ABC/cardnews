@@ -1,0 +1,19 @@
+{
+  "name": "cardnews",
+  "version": "1.0.0",
+  "description": "Claude Code 바이브코딩 카드뉴스",
+  "scripts": {
+    "capture": "node capture.js"
+  },
+  "dependencies": {
+    "puppeteer": "^24.39.0"
+  },
+  "main": "capture.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}

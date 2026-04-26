@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@700;900&display=swap');
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body, .card {
+  width: 1080px; height: 1080px;
+  background: #0D0D0D;
+  font-family: 'Courier New', monospace;
+  overflow: hidden;
+  position: relative;
+}
+.titlebar {
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 56px;
+  background: #1A1A1A;
+  display: flex;
+  align-items: center;
+  padding: 0 28px;
+  gap: 12px;
+}
+.dot { width: 18px; height: 18px; border-radius: 50%; }
+.dot.red   { background: #FF5F57; }
+.dot.yellow{ background: #FFBD2E; }
+.dot.green { background: #28C840; }
+.titlebar-label { font-size: 22px; color: #555; margin-left: 16px; letter-spacing: 1px; }
+
+.center {
+  position: absolute;
+  top: 50%; left: 50%;
+  transform: translate(-50%, -48%);
+  text-align: center;
+  width: 860px;
+}
+.label {
+  font-size: 26px;
+  color: #7C3AED;
+  font-weight: 700;
+  letter-spacing: 4px;
+  margin-bottom: 32px;
+}
+.title {
+  font-size: 72px;
+  font-weight: 900;
+  color: #FFFFFF;
+  line-height: 1.25;
+  font-family: 'Noto Sans KR', sans-serif;
+  margin-bottom: 32px;
+}
+.sub { font-size: 26px; color: #444; }
+.tag {
+  display: inline-block;
+  background: rgba(124,58,237,0.18);
+  border: 1px solid rgba(124,58,237,0.5);
+  border-radius: 8px;
+  padding: 8px 24px;
+  font-size: 22px;
+  color: #a78bfa;
+  margin-bottom: 20px;
+}
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="titlebar">
+    <div class="dot red"></div>
+    <div class="dot yellow"></div>
+    <div class="dot green"></div>
+    <span class="titlebar-label">claude-code — bash</span>
+  </div>
+  <div class="center">
+    <div class="label">CLAUDE CODE</div>
+    <div class="title">비개발자도<br>할 수 있는<br>실전 활용법</div>
+    <div class="tag">이커머스 뉴스레터 자동화 실제 사례</div>
+    <div class="sub">코드 없이 업무 자동화, 진짜 됩니다</div>
+  </div>
+</div>
+</body>
+</html>

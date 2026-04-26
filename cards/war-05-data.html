@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;900&display=swap');
+
+body, .card {
+  width: 1080px; height: 1350px;
+  background: #FFFFFF;
+  font-family: 'Noto Sans KR', sans-serif;
+  position: relative; overflow: hidden;
+}
+.deco {
+  position: absolute; top: 0; right: 0;
+  width: 220px; height: 220px;
+  background: #4F46E5; opacity: 0.06;
+  border-radius: 0 0 0 220px;
+}
+.safe {
+  position: absolute;
+  top: 80px; left: 80px; right: 80px; bottom: 80px;
+}
+.section-label {
+  font-size: 30px; font-weight: 700;
+  color: #4F46E5; letter-spacing: 2px;
+  margin-bottom: 28px;
+}
+.card-title {
+  font-size: 68px; font-weight: 900;
+  color: #1A1A2E; line-height: 1.2;
+  margin-bottom: 44px;
+  word-break: keep-all;
+}
+
+.stat-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin-bottom: 24px;
+}
+.stat-box {
+  background: #F5F5FF;
+  border-radius: 16px;
+  padding: 28px 26px;
+  border-top: 5px solid #4F46E5;
+}
+.stat-label {
+  font-size: 24px; color: #666;
+  margin-bottom: 10px; font-weight: 500;
+}
+.stat-num {
+  font-size: 60px; font-weight: 900;
+  color: #4F46E5; line-height: 1;
+}
+.stat-sub { font-size: 22px; color: #888; margin-top: 6px; }
+
+.trend-title {
+  font-size: 26px; font-weight: 700;
+  color: #1A1A2E; margin-bottom: 14px;
+}
+.trend-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 10px;
+}
+.trend-week { font-size: 24px; color: #888; min-width: 100px; font-weight: 500; }
+.trend-bar-wrap { flex: 1; background: #F0F0FF; border-radius: 8px; height: 32px; overflow: hidden; }
+.trend-bar { height: 100%; background: #4F46E5; border-radius: 8px; }
+.trend-val { font-size: 24px; font-weight: 700; color: #4F46E5; min-width: 70px; text-align: right; }
+
+.insight {
+  margin-top: 20px;
+  background: rgba(79,70,229,0.08);
+  border-left: 6px solid #4F46E5;
+  border-radius: 12px;
+  padding: 20px 24px;
+  font-size: 26px; font-weight: 700;
+  color: #1A1A2E;
+  word-break: keep-all;
+  line-height: 1.5;
+}
+.page-num {
+  position: absolute;
+  bottom: 0; right: 0;
+  font-size: 26px; color: #CCC;
+}
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="deco"></div>
+  <div class="safe">
+    <div class="section-label">③ 실제 판매 데이터</div>
+    <div class="card-title">수치로 보는<br>패닉 바잉의 규모</div>
+
+    <div class="stat-grid">
+      <div class="stat-box">
+        <div class="stat-label">GS25 종량제봉투</div>
+        <div class="stat-num">+234%</div>
+        <div class="stat-sub">전주 대비 (3/22~24)</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-label">서울시 하루 판매량</div>
+        <div class="stat-num">270만</div>
+        <div class="stat-sub">장 (평균의 5배)</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-label">11번가 물티슈</div>
+        <div class="stat-num">+24%</div>
+        <div class="stat-sub">직전 주 대비</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-label">11번가 생수</div>
+        <div class="stat-num">+22%</div>
+        <div class="stat-sub">전년 동기 대비</div>
+      </div>
+    </div>
+
+    <div class="trend-title">📊 GS25 생수 성장률 — 2주 만에 95배</div>
+    <div class="trend-row">
+      <span class="trend-week">3월 2주차</span>
+      <div class="trend-bar-wrap"><div class="trend-bar" style="width:1%"></div></div>
+      <span class="trend-val">+0.1%</span>
+    </div>
+    <div class="trend-row">
+      <span class="trend-week">3월 3주차</span>
+      <div class="trend-bar-wrap"><div class="trend-bar" style="width:49%"></div></div>
+      <span class="trend-val">+4.7%</span>
+    </div>
+    <div class="trend-row">
+      <span class="trend-week">3월 4주차</span>
+      <div class="trend-bar-wrap"><div class="trend-bar" style="width:100%"></div></div>
+      <span class="trend-val">+9.5%</span>
+    </div>
+
+    <div class="insight">💡 이란 뉴스 본격화 시점과 딱 맞아떨어져요 — 출처: 헤럴드경제 2026.03.27</div>
+    <div class="page-num">05 / 09</div>
+  </div>
+</div>
+</body>
+</html>

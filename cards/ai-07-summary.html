@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap');
+* { margin:0; padding:0; box-sizing:border-box; }
+body, .card { width:1080px; height:1080px; overflow:hidden; font-family:'Noto Sans KR',sans-serif; }
+
+.card { background:#FFFFFF; position:relative; }
+.deco {
+  position:absolute; top:-60px; right:-60px;
+  width:280px; height:280px; border-radius:50%;
+  background:#0D7377; opacity:0.06;
+}
+.safe {
+  position:absolute;
+  top:80px; left:80px; right:80px; bottom:80px;
+  display:flex; flex-direction:column;
+}
+.summary-title {
+  font-size:36px; font-weight:700; color:#666;
+  letter-spacing:1px; margin-bottom:44px;
+}
+.item {
+  background:rgba(13,115,119,0.09);
+  border-radius:16px;
+  padding:32px 36px;
+  margin-bottom:24px;
+}
+.item-header {
+  display:flex; justify-content:space-between; align-items:center;
+  margin-bottom:20px;
+}
+.item-name {
+  font-size:32px; font-weight:700; color:#1A1A2E;
+}
+.item-pct {
+  font-size:32px; font-weight:900; color:#0D7377;
+}
+.item-bar {
+  display:flex; gap:10px; margin-bottom:16px;
+}
+.item-bar .b {
+  height:16px; flex:1; border-radius:5px;
+}
+.b.on  { background:#0D7377; }
+.b.off { background:rgba(13,115,119,0.20); }
+.item-note {
+  font-size:26px; color:#666;
+}
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="deco"></div>
+  <div class="safe">
+    <div class="summary-title">지금 내 AI 활용 현황</div>
+
+    <div class="item">
+      <div class="item-header">
+        <div class="item-name">① 업무 자동화</div>
+        <div class="item-pct">10%</div>
+      </div>
+      <div class="item-bar">
+        <div class="b off"></div><div class="b off"></div><div class="b off"></div><div class="b off"></div><div class="b off"></div>
+      </div>
+      <div class="item-note">회사 제약 (Copilot만 사용 가능)</div>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <div class="item-name">② 커머스 인사이트</div>
+        <div class="item-pct">20%</div>
+      </div>
+      <div class="item-bar">
+        <div class="b on"></div><div class="b off"></div><div class="b off"></div><div class="b off"></div><div class="b off"></div>
+      </div>
+      <div class="item-note">분석 도구 활용 중</div>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <div class="item-name">③ 콘텐츠 파이프라인</div>
+        <div class="item-pct">40%</div>
+      </div>
+      <div class="item-bar">
+        <div class="b on"></div><div class="b on"></div><div class="b off"></div><div class="b off"></div><div class="b off"></div>
+      </div>
+      <div class="item-note">초안까지 완료, 플랫폼 고민 중</div>
+    </div>
+
+  </div>
+</div>
+</body>
+</html>

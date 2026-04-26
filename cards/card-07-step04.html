@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;800&display=swap');
+
+body, .card {
+  width: 1080px; height: 1080px;
+  background: #FFFFFF;
+  font-family: 'Noto Sans KR', sans-serif;
+  position: relative; overflow: hidden;
+}
+.deco {
+  position: absolute; top: 0; right: 0;
+  width: 200px; height: 200px;
+  background: #7C3AED; opacity: 0.06;
+  border-radius: 0 0 0 200px;
+}
+.safe {
+  position: absolute;
+  top: 80px; left: 80px; right: 80px; bottom: 80px;
+}
+.step-label {
+  font-size: 26px; font-weight: 700;
+  color: #7C3AED; letter-spacing: 2px;
+  margin-bottom: 28px;
+}
+.card-title {
+  font-size: 52px; font-weight: 800;
+  color: #1A1A2E; line-height: 1.25;
+  margin-bottom: 28px;
+}
+.card-body {
+  font-size: 28px; color: #444;
+  line-height: 1.75; margin-bottom: 28px;
+}
+.highlight {
+  background: rgba(124,58,237,0.08);
+  border-left: 6px solid #7C3AED;
+  border-radius: 12px;
+  padding: 20px 28px;
+  font-size: 24px; font-weight: 700;
+  color: #1A1A2E; margin-bottom: 24px;
+}
+.terminal {
+  background: #0D0D0D; border-radius: 12px;
+  padding: 24px 28px;
+  font-family: 'Courier New', monospace;
+  font-size: 24px; line-height: 1.8; color: #AAA;
+}
+.terminal .g { color: #28C840; }
+.terminal .w { color: #FFF; }
+.row { display: flex; gap: 20px; }
+.pill {
+  flex: 1; background: #F8F8FF;
+  border-radius: 12px; padding: 20px 12px;
+  text-align: center; font-size: 22px; color: #555;
+}
+.pill strong { color: #7C3AED; display: block; font-size: 24px; margin-bottom: 6px; }
+.pill.active { background: rgba(124,58,237,0.1); color: #7C3AED; font-weight: 700; }
+.compare { display: flex; gap: 16px; align-items: center; }
+.compare .box {
+  flex: 1; border-radius: 12px;
+  padding: 20px; text-align: center;
+  font-size: 26px; font-weight: 700;
+}
+.box.red   { background: #FFF0F0; color: #E53E3E; }
+.box.green { background: #F0FFF4; color: #38A169; }
+.compare .arrow { font-size: 40px; color: #CCC; }
+.loop { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+.loop .step-box {
+  background: #F8F0FF; border-radius: 10px;
+  padding: 16px 24px; font-size: 24px;
+  font-weight: 700; color: #7C3AED;
+}
+.loop .step-box.done { background: #7C3AED; color: #FFF; }
+.loop .arr { font-size: 32px; color: #7C3AED; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="deco"></div>
+  <div class="safe">
+    <div class="step-label">STEP 04</div>
+    <div class="card-title">진행 중 묻는 말에<br>Y 또는 "계속해줘"</div>
+    <div class="card-body">Claude Code는 작업 중 "이렇게 해도 될까요?"라고 확인을 요청해요. Y를 입력하거나 "계속해줘"라고 하면 됩니다.</div>
+    <div class="highlight">💡 오류가 나도 "이 오류 고쳐줘"라고 하면 알아서 수정</div>
+    <div class="compare">
+      <div class="box red">Claude Code가<br>확인 요청</div>
+      <div class="arrow">→</div>
+      <div class="box green">"Y" 또는<br>"계속해줘"</div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

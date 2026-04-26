@@ -1,0 +1,81 @@
+{
+  "version": "1.0.0",
+  "lastScanned": 1777173768531,
+  "projectRoot": "c:\\Users\\USER\\Desktop\\카드뉴스",
+  "techStack": {
+    "languages": [
+      {
+        "name": "JavaScript/TypeScript",
+        "version": null,
+        "confidence": "high",
+        "markers": [
+          "package.json"
+        ]
+      }
+    ],
+    "frameworks": [],
+    "packageManager": "npm",
+    "runtime": null
+  },
+  "build": {
+    "buildCommand": null,
+    "testCommand": null,
+    "lintCommand": null,
+    "devCommand": null,
+    "scripts": {
+      "capture": "node capture.js"
+    }
+  },
+  "conventions": {
+    "namingStyle": null,
+    "importStyle": null,
+    "testPattern": null,
+    "fileOrganization": null
+  },
+  "structure": {
+    "isMonorepo": false,
+    "workspaces": [],
+    "mainDirectories": [
+      "docs"
+    ],
+    "gitBranches": null
+  },
+  "customNotes": [],
+  "directoryMap": {
+    "cards": {
+      "path": "cards",
+      "purpose": null,
+      "fileCount": 60,
+      "lastAccessed": 1777173768318,
+      "keyFiles": [
+        "ai-01-cover.html",
+        "ai-02-painpoint.html",
+        "ai-03-pivot.html",
+        "ai-04-reason1.html",
+        "ai-05-reason2.html"
+      ]
+    },
+    "docs": {
+      "path": "docs",
+      "purpose": "Documentation",
+      "fileCount": 0,
+      "lastAccessed": 1777173768330,
+      "keyFiles": []
+    },
+    "output": {
+      "path": "output",
+      "purpose": null,
+      "fileCount": 50,
+      "lastAccessed": 1777173768420,
+      "keyFiles": [
+        "20260312_클로드코드바이브코딩_01.png",
+        "20260312_클로드코드바이브코딩_02.png",
+        "20260312_클로드코드바이브코딩_03.png",
+        "20260312_클로드코드바이브코딩_04.png",
+        "20260312_클로드코드바이브코딩_05.png"
+      ]
+    }
+  },
+  "hotPaths": [],
+  "userDirectives": []
+}

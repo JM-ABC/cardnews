@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;900&display=swap');
+
+body, .card {
+  width: 1080px; height: 1350px;
+  background: #FFFFFF;
+  font-family: 'Noto Sans KR', sans-serif;
+  position: relative; overflow: hidden;
+}
+.deco {
+  position: absolute; top: 0; right: 0;
+  width: 220px; height: 220px;
+  background: #4F46E5; opacity: 0.06;
+  border-radius: 0 0 0 220px;
+}
+.safe {
+  position: absolute;
+  top: 80px; left: 80px; right: 80px; bottom: 80px;
+}
+.section-label {
+  font-size: 30px; font-weight: 700;
+  color: #4F46E5; letter-spacing: 2px;
+  margin-bottom: 28px;
+}
+.card-title {
+  font-size: 68px; font-weight: 900;
+  color: #1A1A2E; line-height: 1.2;
+  margin-bottom: 44px;
+  word-break: keep-all;
+}
+
+.chain {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+.chain-item {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  padding: 20px 28px;
+  background: #F8F8FF;
+  border-radius: 14px;
+  margin-bottom: 6px;
+}
+.chain-item.hl {
+  background: rgba(79,70,229,0.1);
+  border-left: 6px solid #4F46E5;
+}
+.chain-icon { font-size: 36px; min-width: 44px; text-align: center; }
+.chain-text { font-size: 30px; color: #1A1A2E; font-weight: 500; word-break: keep-all; }
+.chain-text strong { color: #4F46E5; font-weight: 900; }
+.arrow-down {
+  text-align: left;
+  padding-left: 60px;
+  font-size: 26px; color: #4F46E5;
+  line-height: 1;
+  margin-bottom: 6px;
+}
+.key-diff {
+  margin-top: 28px;
+  background: rgba(79,70,229,0.07);
+  border-radius: 14px;
+  padding: 24px 28px;
+  font-size: 28px;
+  color: #1A1A2E;
+  line-height: 1.6;
+  word-break: keep-all;
+  font-weight: 700;
+}
+.key-diff strong { color: #4F46E5; }
+.page-num {
+  position: absolute;
+  bottom: 0; right: 0;
+  font-size: 26px; color: #CCC;
+}
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="deco"></div>
+  <div class="safe">
+    <div class="section-label">① 왜 이런 일이 생겼나</div>
+    <div class="card-title">이란 전쟁 →<br>봉투 품귀까지의 경로</div>
+    <div class="chain">
+      <div class="chain-item">
+        <span class="chain-icon">💣</span>
+        <span class="chain-text">이란 전쟁 → 호르무즈 봉쇄 우려</span>
+      </div>
+      <div class="arrow-down">↓</div>
+      <div class="chain-item">
+        <span class="chain-icon">🛢️</span>
+        <span class="chain-text"><strong>나프타</strong> 공급 차질 → 플라스틱 원가 상승</span>
+      </div>
+      <div class="arrow-down">↓</div>
+      <div class="chain-item hl">
+        <span class="chain-icon">📱</span>
+        <span class="chain-text">SNS 숏폼으로 <strong>48시간 만에</strong> 전국 확산</span>
+      </div>
+      <div class="arrow-down">↓</div>
+      <div class="chain-item hl">
+        <span class="chain-icon">🛒</span>
+        <span class="chain-text"><strong>봉투 → 생수 → 식량</strong> 도미노 사재기</span>
+      </div>
+    </div>
+    <div class="key-diff">💡 이번엔 <strong>"생존 공포"가 아닌 "가격 인상 방어 심리"</strong>예요</div>
+    <div class="page-num">03 / 09</div>
+  </div>
+</div>
+</body>
+</html>

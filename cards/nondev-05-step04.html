@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="shared.css">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;800;900&display=swap');
+
+.desc {
+  font-size: 26px;
+  color: #555;
+  line-height: 1.7;
+  margin-bottom: 32px;
+}
+.stack-row {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 36px;
+}
+.stack-item {
+  flex: 1;
+  background: #f8f0ff;
+  border: 2px solid rgba(124,58,237,0.2);
+  border-radius: 16px;
+  padding: 28px 20px;
+  text-align: center;
+}
+.stack-icon { font-size: 40px; margin-bottom: 12px; }
+.stack-name {
+  font-size: 24px;
+  font-weight: 800;
+  color: #7C3AED;
+  margin-bottom: 8px;
+}
+.stack-desc { font-size: 20px; color: #555; line-height: 1.5; }
+
+.flow-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 32px;
+}
+.flow-pill {
+  flex: 1;
+  background: rgba(124,58,237,0.08);
+  border-radius: 12px;
+  padding: 20px 16px;
+  text-align: center;
+  font-size: 22px;
+  font-weight: 700;
+  color: #1A1A2E;
+}
+.flow-pill.done { background: #7C3AED; color: #fff; }
+.flow-arrow { font-size: 28px; color: #bbb; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="deco-corner"></div>
+  <div class="safe">
+    <div class="step-label">STEP 04</div>
+    <div class="card-title">코드를<br>자동화하기</div>
+
+    <div class="stack-row">
+      <div class="stack-item">
+        <div class="stack-icon">⚙️</div>
+        <div class="stack-name">GitHub Actions</div>
+        <div class="stack-desc">자동 실행<br>스케줄링</div>
+      </div>
+      <div class="stack-item">
+        <div class="stack-icon">✉️</div>
+        <div class="stack-name">Resend</div>
+        <div class="stack-desc">월 3,000건<br>무료 발송</div>
+      </div>
+      <div class="stack-item">
+        <div class="stack-icon">📋</div>
+        <div class="stack-name">Notion DB</div>
+        <div class="stack-desc">뉴스레터<br>아카이빙</div>
+      </div>
+    </div>
+
+    <div class="flow-row">
+      <div class="flow-pill">Claude가<br>코드 생성</div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-pill">GitHub에<br>올리기</div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-pill done">자동 실행 ✅</div>
+    </div>
+
+    <div class="highlight">💡 코드 이해 안 해도 됩니다 — Claude가 설명해줍니다</div>
+  </div>
+</div>
+</body>
+</html>

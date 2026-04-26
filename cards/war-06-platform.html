@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;900&display=swap');
+
+body, .card {
+  width: 1080px; height: 1350px;
+  background: #FFFFFF;
+  font-family: 'Noto Sans KR', sans-serif;
+  position: relative; overflow: hidden;
+}
+.deco {
+  position: absolute; top: 0; right: 0;
+  width: 220px; height: 220px;
+  background: #4F46E5; opacity: 0.06;
+  border-radius: 0 0 0 220px;
+}
+.safe {
+  position: absolute;
+  top: 80px; left: 80px; right: 80px; bottom: 80px;
+}
+.section-label {
+  font-size: 30px; font-weight: 700;
+  color: #4F46E5; letter-spacing: 2px;
+  margin-bottom: 28px;
+}
+.card-title {
+  font-size: 68px; font-weight: 900;
+  color: #1A1A2E; line-height: 1.2;
+  margin-bottom: 40px;
+  word-break: keep-all;
+}
+.platform-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  padding: 22px 24px;
+  border-radius: 14px;
+  margin-bottom: 14px;
+}
+.platform-row.win   { background: rgba(79,70,229,0.08); border-left: 6px solid #4F46E5; }
+.platform-row.mid   { background: #F8F8FF; border-left: 6px solid #A5B4FC; }
+.platform-row.risk  { background: #FFF8F0; border-left: 6px solid #F97316; }
+.platform-row.mixed { background: #F5F5F5; border-left: 6px solid #9CA3AF; }
+
+.plat-icon { font-size: 38px; margin-top: 2px; min-width: 48px; }
+.plat-body { flex: 1; }
+.plat-name {
+  font-size: 30px; font-weight: 900;
+  color: #1A1A2E; margin-bottom: 6px;
+}
+.plat-name .badge {
+  display: inline-block;
+  font-size: 22px; font-weight: 700;
+  padding: 3px 14px;
+  border-radius: 20px;
+  margin-left: 10px;
+  vertical-align: middle;
+}
+.badge.win  { background: #4F46E5; color: #FFF; }
+.badge.risk { background: #F97316; color: #FFF; }
+.badge.mid  { background: #E0E7FF; color: #4F46E5; }
+.badge.mix  { background: #E5E7EB; color: #555; }
+.plat-desc {
+  font-size: 26px; color: #555;
+  line-height: 1.55; word-break: keep-all;
+}
+.page-num {
+  position: absolute;
+  bottom: 0; right: 0;
+  font-size: 26px; color: #CCC;
+}
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="deco"></div>
+  <div class="safe">
+    <div class="section-label">④ 플랫폼별 매출 영향</div>
+    <div class="card-title">누가 웃고,<br>누가 울었나요</div>
+
+    <div class="platform-row win">
+      <div class="plat-icon">🟣</div>
+      <div class="plat-body">
+        <div class="plat-name">쿠팡 <span class="badge win">최대 수혜</span></div>
+        <div class="plat-desc">로켓배송 + 직매입 재고 + 로켓프레시 — "빨리 받고 싶다" 심리가 극대화될 때 3개가 동시에 작동해요</div>
+      </div>
+    </div>
+
+    <div class="platform-row mid">
+      <div class="plat-icon">🟢</div>
+      <div class="plat-body">
+        <div class="plat-name">네이버 스마트스토어 <span class="badge mid">역량에 달림</span></div>
+        <div class="plat-desc">검색 트래픽은 급증하지만 "빠른 배송" 필터 통과 여부가 실질 매출을 결정해요</div>
+      </div>
+    </div>
+
+    <div class="platform-row risk">
+      <div class="plat-icon">🟠</div>
+      <div class="plat-body">
+        <div class="plat-name">컬리·오아시스 <span class="badge risk">딜레마</span></div>
+        <div class="plat-desc">주문 폭증 → 배송 지연 → 추가 패닉 바잉 악순환. 선제 커뮤니케이션이 고객 이탈의 절반을 막아요</div>
+      </div>
+    </div>
+
+    <div class="platform-row mixed">
+      <div class="plat-icon">⚪</div>
+      <div class="plat-body">
+        <div class="plat-name">오픈마켓 개인 판매자 <span class="badge mix">명암 극명</span></div>
+        <div class="plat-desc">재고 확보자는 매출↑, 가격 올리면 플랫폼 제재. 코로나 때 계정 정지 선례 있어요</div>
+      </div>
+    </div>
+    <div class="page-num">06 / 09</div>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "active": true,
+  "skill_name": "subagent-driven-development",
+  "session_id": "5a1e95c5-fb48-4a7e-b552-4e16c915b4d1",
+  "started_at": "2026-03-14T02:41:52.613Z",
+  "last_checked_at": "2026-03-14T02:41:52.613Z",
+  "reinforcement_count": 0,
+  "max_reinforcements": 3,
+  "stale_ttl_ms": 300000
+}

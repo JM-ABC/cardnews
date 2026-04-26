@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;900&display=swap');
+
+body, .card {
+  width: 1080px; height: 1350px;
+  background: #FFFFFF;
+  font-family: 'Noto Sans KR', sans-serif;
+  position: relative; overflow: hidden;
+}
+.deco {
+  position: absolute; top: 0; right: 0;
+  width: 220px; height: 220px;
+  background: #4F46E5; opacity: 0.06;
+  border-radius: 0 0 0 220px;
+}
+.safe {
+  position: absolute;
+  top: 80px; left: 80px; right: 80px; bottom: 80px;
+}
+.section-label {
+  font-size: 30px; font-weight: 700;
+  color: #4F46E5; letter-spacing: 2px;
+  margin-bottom: 28px;
+}
+.card-title {
+  font-size: 64px; font-weight: 900;
+  color: #1A1A2E; line-height: 1.2;
+  margin-bottom: 40px;
+  word-break: keep-all;
+}
+
+.case-block {
+  border-radius: 16px;
+  padding: 28px 30px;
+  margin-bottom: 20px;
+}
+.case-block.amazon { background: #FFF8EC; border-left: 6px solid #F59E0B; }
+.case-block.costco { background: #F0FDF4; border-left: 6px solid #22C55E; }
+
+.case-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+.case-icon { font-size: 40px; }
+.case-name {
+  font-size: 36px; font-weight: 900;
+  color: #1A1A2E;
+}
+.case-tag {
+  font-size: 24px; font-weight: 700;
+  padding: 5px 18px;
+  border-radius: 20px;
+  margin-left: 6px;
+}
+.case-tag.amazon { background: #FEF3C7; color: #B45309; }
+.case-tag.costco { background: #DCFCE7; color: #15803D; }
+
+.stat-row {
+  display: flex;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+.mini-stat {
+  flex: 1;
+  background: rgba(0,0,0,0.04);
+  border-radius: 12px;
+  padding: 16px 14px;
+  text-align: center;
+}
+.mini-num { font-size: 38px; font-weight: 900; color: #1A1A2E; }
+.mini-label { font-size: 22px; color: #666; margin-top: 4px; word-break: keep-all; }
+
+.case-desc {
+  font-size: 28px; color: #444;
+  line-height: 1.6; word-break: keep-all;
+}
+.case-desc strong { color: #1A1A2E; font-weight: 900; }
+
+.insight {
+  background: rgba(79,70,229,0.08);
+  border-left: 6px solid #4F46E5;
+  border-radius: 12px;
+  padding: 22px 26px;
+  font-size: 28px; font-weight: 700;
+  color: #1A1A2E;
+  word-break: keep-all;
+  line-height: 1.5;
+}
+.page-num {
+  position: absolute;
+  bottom: 0; right: 0;
+  font-size: 26px; color: #CCC;
+}
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="deco"></div>
+  <div class="safe">
+    <div class="section-label">⑤ 해외 사례</div>
+    <div class="card-title">아마존과 코스트코의<br>두 가지 선택</div>
+
+    <div class="case-block amazon">
+      <div class="case-header">
+        <span class="case-icon">📦</span>
+        <span class="case-name">아마존</span>
+        <span class="case-tag amazon">속도로 대응</span>
+      </div>
+      <div class="stat-row">
+        <div class="mini-stat">
+          <div class="mini-num">862%</div>
+          <div class="mini-label">감기약 판매 급증</div>
+        </div>
+        <div class="mini-stat">
+          <div class="mini-num">53만</div>
+          <div class="mini-label">폭리 리스팅 삭제</div>
+        </div>
+        <div class="mini-stat">
+          <div class="mini-num">2,500</div>
+          <div class="mini-label">판매자 계정 정지</div>
+        </div>
+      </div>
+      <div class="case-desc">알고리즘이 수요 급증 감지 → 자동 재고 재배치<br>국내는 아직 인력 기반 대응 수준이에요</div>
+    </div>
+
+    <div class="case-block costco">
+      <div class="case-header">
+        <span class="case-icon">🏪</span>
+        <span class="case-name">코스트코</span>
+        <span class="case-tag costco">신뢰로 대응</span>
+      </div>
+      <div class="case-desc">1인당 구매 수량 제한 → 단기 매출 포기<br>→ 재고 안정 → <strong>장기 고객 충성도로 돌아왔어요</strong></div>
+    </div>
+
+    <div class="insight">💡 속도 vs 신뢰 — 어떤 선택이 더 유리할까요?</div>
+    <div class="page-num">07 / 09</div>
+  </div>
+</div>
+</body>
+</html>

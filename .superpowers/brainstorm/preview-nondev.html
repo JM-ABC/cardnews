@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<title>비개발자 Claude Code 활용법 — 카드뉴스 구성 미리보기</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: #f0f0f5;
+    font-family: 'Segoe UI', -apple-system, sans-serif;
+    padding: 40px 32px;
+  }
+  h1 {
+    font-size: 18px; font-weight: 700; color: #1A1A2E;
+    margin-bottom: 6px;
+  }
+  .meta { font-size: 12px; color: #888; margin-bottom: 32px; }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(4, 280px);
+    gap: 24px;
+  }
+  .card-wrap { display: flex; flex-direction: column; gap: 8px; }
+  .card-label { font-size: 11px; color: #666; font-weight: 600; }
+  .card {
+    width: 280px; height: 280px;
+    border-radius: 14px;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    flex-shrink: 0;
+  }
+
+  /* ── 공통 ── */
+  .deco {
+    position: absolute; top: 0; right: 0;
+    width: 90px; height: 90px;
+    background: #7C3AED; opacity: 0.06;
+    border-radius: 0 14px 0 90px;
+  }
+  .step-label {
+    position: absolute; top: 22px; left: 22px;
+    font-size: 9px; font-weight: 700; color: #7C3AED;
+    letter-spacing: 1.2px;
+  }
+  .card-body { position: absolute; top: 50px; left: 22px; right: 22px; }
+  .card-title {
+    font-size: 15px; font-weight: 800; color: #1A1A2E;
+    line-height: 1.35; margin-bottom: 10px;
+  }
+  .card-desc {
+    font-size: 9px; color: #444; line-height: 1.7;
+    margin-bottom: 10px;
+  }
+  .highlight {
+    background: rgba(124,58,237,0.09);
+    border-left: 3px solid #7C3AED;
+    border-radius: 8px;
+    padding: 7px 10px;
+    font-size: 8px; font-weight: 700; color: #1A1A2E;
+    line-height: 1.5;
+  }
+  .pill {
+    display: inline-block;
+    background: #f8f0ff;
+    border: 1px solid #c4b5fd;
+    border-radius: 5px;
+    padding: 3px 7px;
+    font-size: 8px; font-weight: 700; color: #7C3AED;
+  }
+  .pill-dark {
+    display: inline-block;
+    background: #7C3AED;
+    border-radius: 5px;
+    padding: 3px 7px;
+    font-size: 8px; font-weight: 700; color: #fff;
+  }
+
+  /* ── 1장 표지 ── */
+  #c1 { background: #0D0D0D; }
+  .terminal-bar {
+    position: absolute; top: 0; left: 0; right: 0;
+    height: 26px; background: #1a1a1a;
+    display: flex; align-items: center; padding: 0 10px; gap: 5px;
+  }
+  .dot { width: 8px; height: 8px; border-radius: 50%; }
+  .terminal-title {
+    font-size: 8px; color: #555; font-family: monospace;
+    margin-left: 6px;
+  }
+  .cover-label {
+    position: absolute; top: 42px; left: 22px;
+    font-size: 8px; font-weight: 700; color: #7C3AED;
+    letter-spacing: 2px; font-family: monospace;
+  }
+  .cover-title {
+    position: absolute; top: 62px; left: 22px; right: 22px;
+    font-size: 17px; font-weight: 900; color: #fff;
+    line-height: 1.3; font-family: monospace;
+  }
+  .cover-sub {
+    position: absolute; bottom: 28px; left: 22px; right: 22px;
+    font-size: 8px; color: #777; font-family: monospace;
+  }
+  .cover-tag {
+    display: inline-block;
+    background: rgba(124,58,237,0.2);
+    border: 1px solid rgba(124,58,237,0.5);
+    border-radius: 4px; padding: 3px 8px;
+    font-size: 7px; color: #a78bfa; font-family: monospace;
+    margin-bottom: 8px;
+  }
+
+  /* ── 7장 실전 사례 ── */
+  .case-row {
+    display: flex; gap: 6px; margin-bottom: 6px;
+  }
+  .case-box {
+    flex: 1; border-radius: 7px; padding: 6px 8px;
+  }
+  .case-box-red { background: #fff5f5; border-left: 2px solid #ef4444; }
+  .case-box-green { background: #f0fdf4; border-left: 2px solid #22c55e; }
+  .case-box-label {
+    font-size: 7px; font-weight: 700; margin-bottom: 3px;
+  }
+  .case-box-label.red { color: #ef4444; }
+  .case-box-label.green { color: #16a34a; }
+  .case-box-text { font-size: 7.5px; color: #444; line-height: 1.5; }
+
+  /* ── 흐름 화살표 ── */
+  .flow {
+    display: flex; align-items: center; gap: 4px;
+    flex-wrap: wrap; margin-bottom: 8px;
+  }
+  .arrow { font-size: 9px; color: #bbb; }
+
+  /* CLAUDE.md 블록 */
+  .claude-file {
+    background: #1a1a1a; border-radius: 7px; padding: 8px 10px;
+    margin-bottom: 8px; font-family: monospace;
+  }
+  .claude-file-header {
+    font-size: 7px; color: #555; margin-bottom: 4px;
+  }
+  .claude-file-line {
+    font-size: 7.5px; color: #28c840; line-height: 1.7;
+  }
+  .claude-file-comment { color: #666; }
+  .claude-file-value { color: #fff; }
+</style>
+</head>
+<body>
+
+<h1>비개발자도 할 수 있는 Claude Code 실전 활용법</h1>
+<div class="meta">8장 구성 미리보기 · 1080×1080px · 퍼플 #7C3AED</div>
+
+<div class="grid">
+
+  <!-- 1장: 표지 -->
+  <div class="card-wrap">
+    <div class="card-label">1장 — 표지</div>
+    <div class="card" id="c1">
+      <div class="terminal-bar">
+        <div class="dot" style="background:#ff5f56"></div>
+        <div class="dot" style="background:#ffbd2e"></div>
+        <div class="dot" style="background:#27c93f"></div>
+        <span class="terminal-title">claude-code — bash</span>
+      </div>
+      <div class="cover-label">CLAUDE CODE</div>
+      <div class="cover-title">비개발자도<br>할 수 있는<br>실전 활용법</div>
+      <div class="cover-sub">
+        <div class="cover-tag">이커머스 뉴스레터 자동화 실제 사례</div><br>
+        코드 없이 업무 자동화, 진짜 됩니다
+      </div>
+    </div>
+  </div>
+
+  <!-- 2장: STEP 01 -->
+  <div class="card-wrap">
+    <div class="card-label">2장 — STEP 01</div>
+    <div class="card" style="background:#fff">
+      <div class="deco"></div>
+      <div class="step-label">STEP 01</div>
+      <div class="card-body">
+        <div class="card-title">Claude Code<br>시작하기</div>
+        <div class="card-desc">
+          ① VS Code 설치 (code.visualstudio.com)<br>
+          ② Claude Code 익스텐션 설치<br>
+          ③ 채팅창 오픈 — 바로 시작
+        </div>
+        <div class="highlight">💡 VS Code는 무료, Claude Code도 무료로 시작 가능</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3장: STEP 02 -->
+  <div class="card-wrap">
+    <div class="card-label">3장 — STEP 02</div>
+    <div class="card" style="background:#fff">
+      <div class="deco"></div>
+      <div class="step-label">STEP 02</div>
+      <div class="card-body">
+        <div class="card-title">CLAUDE.md로<br>맥락 세팅하기</div>
+        <div class="card-desc">
+          CLAUDE.md = 나의 업무 소개서.<br>
+          한 번 써두면 매번 설명 안 해도 됩니다.
+        </div>
+        <div class="claude-file">
+          <div class="claude-file-header"># CLAUDE.md</div>
+          <div class="claude-file-line"><span class="claude-file-comment"># 내 업무</span></div>
+          <div class="claude-file-line"><span class="claude-file-value">이커머스 MD, 매주 뉴스레터 발송</span></div>
+          <div class="claude-file-line"><span class="claude-file-comment"># 사용 도구</span></div>
+          <div class="claude-file-line"><span class="claude-file-value">Shopify, Mailchimp</span></div>
+        </div>
+        <div class="highlight">💡 Claude가 내 업무를 기억하게 만드는 파일</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 4장: STEP 03 -->
+  <div class="card-wrap">
+    <div class="card-label">4장 — STEP 03</div>
+    <div class="card" style="background:#fff">
+      <div class="deco"></div>
+      <div class="step-label">STEP 03</div>
+      <div class="card-body">
+        <div class="card-title">업무를 말로<br>요청하기</div>
+        <div class="card-desc">코딩 지식 없어도 됩니다.<br>하는 일을 그대로 설명하면 돼요.</div>
+        <div class="claude-file" style="margin-bottom:8px">
+          <div class="claude-file-line" style="color:#28c840">$ </div>
+          <div class="claude-file-line"><span class="claude-file-value">"Shopify 신상품 데이터 가져와서</span></div>
+          <div class="claude-file-line"><span class="claude-file-value"> 뉴스레터 초안 만들고</span></div>
+          <div class="claude-file-line"><span class="claude-file-value"> Mailchimp로 발송해줘"</span></div>
+        </div>
+        <div class="highlight">💡 무엇을 입력하면 무엇이 나오는지 한 문장으로</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 5장: STEP 04 -->
+  <div class="card-wrap">
+    <div class="card-label">5장 — STEP 04</div>
+    <div class="card" style="background:#fff">
+      <div class="deco"></div>
+      <div class="step-label">STEP 04</div>
+      <div class="card-body">
+        <div class="card-title">에이전트로<br>자동화하기</div>
+        <div class="card-desc">에이전트 = 혼자 돌아가는 업무 도우미.<br>실행하고 확인만 하면 됩니다.</div>
+        <div class="flow">
+          <span class="pill">요청</span>
+          <span class="arrow">→</span>
+          <span class="pill">에이전트 실행</span>
+          <span class="arrow">→</span>
+          <span class="pill">결과 확인</span>
+          <span class="arrow">→</span>
+          <span class="pill-dark">완료 ✅</span>
+        </div>
+        <div class="highlight">💡 Claude가 단계별로 알아서 진행 — Y 또는 "계속해줘"만</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 6장: STEP 05 -->
+  <div class="card-wrap">
+    <div class="card-label">6장 — STEP 05</div>
+    <div class="card" style="background:#fff">
+      <div class="deco"></div>
+      <div class="step-label">STEP 05</div>
+      <div class="card-body">
+        <div class="card-title">결과 확인 &<br>반복 개선</div>
+        <div class="card-desc">
+          결과물을 보고 말로 수정 요청하세요.<br>코드를 몰라도 방향을 잡을 수 있어요.
+        </div>
+        <div style="display:flex;gap:5px;margin-bottom:8px;align-items:center">
+          <div style="flex:1;background:#f8f8f8;border-radius:6px;padding:6px 8px;font-size:7.5px;color:#555;line-height:1.5">
+            "제목 톤이 너무 딱딱해,<br>좀 더 친근하게 바꿔줘"
+          </div>
+          <span class="arrow">→</span>
+          <div style="flex:1;background:#f8f0ff;border-radius:6px;padding:6px 8px;font-size:7.5px;color:#7C3AED;font-weight:700;line-height:1.5">
+            즉시 수정 완료 ✓
+          </div>
+        </div>
+        <div class="highlight">💡 "원하는 대로 됐어?" — 이게 판단 기준의 전부</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 7장: 실전 사례 -->
+  <div class="card-wrap">
+    <div class="card-label">7장 — 실전 사례</div>
+    <div class="card" style="background:#fff">
+      <div class="deco"></div>
+      <div class="step-label" style="color:#1A1A2E">이커머스 뉴스레터 자동화</div>
+      <div class="card-body" style="top:44px">
+        <div class="card-title" style="font-size:13px;margin-bottom:8px">실제로 이렇게 바뀌었습니다</div>
+        <div class="case-row">
+          <div class="case-box case-box-red">
+            <div class="case-box-label red">❌ Before</div>
+            <div class="case-box-text">매주 3시간<br>Shopify 확인 → 엑셀 정리 → 메일 작성 → 발송</div>
+          </div>
+        </div>
+        <div class="case-row">
+          <div class="case-box case-box-green">
+            <div class="case-box-label green">✅ After</div>
+            <div class="case-box-text">에이전트가 자동으로<br>신상품 수집 → 초안 작성 → Mailchimp 발송<br><strong>검토 5분으로 완료</strong></div>
+          </div>
+        </div>
+        <div class="highlight">💡 반복 업무는 에이전트에게 — 나는 판단만</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 8장: CTA -->
+  <div class="card-wrap">
+    <div class="card-label">8장 — CTA</div>
+    <div class="card" style="background:#fff">
+      <div class="deco"></div>
+      <div class="card-body" style="top:22px">
+        <div class="card-title" style="font-size:13px;margin-bottom:10px">오늘의 핵심 요약</div>
+        <div style="display:flex;flex-direction:column;gap:5px;margin-bottom:10px">
+          <div style="display:flex;align-items:center;gap:6px">
+            <span style="font-size:8px;font-weight:800;color:#7C3AED;width:14px">01</span>
+            <span style="font-size:8px;color:#333">Claude Code 시작하기</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:6px">
+            <span style="font-size:8px;font-weight:800;color:#7C3AED;width:14px">02</span>
+            <span style="font-size:8px;color:#333">CLAUDE.md로 맥락 세팅</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:6px">
+            <span style="font-size:8px;font-weight:800;color:#7C3AED;width:14px">03</span>
+            <span style="font-size:8px;color:#333">업무를 말로 요청하기</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:6px">
+            <span style="font-size:8px;font-weight:800;color:#7C3AED;width:14px">04</span>
+            <span style="font-size:8px;color:#333">에이전트로 자동화하기</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:6px">
+            <span style="font-size:8px;font-weight:800;color:#7C3AED;width:14px">05</span>
+            <span style="font-size:8px;color:#333">결과 확인 & 반복 개선</span>
+          </div>
+        </div>
+        <div class="highlight" style="font-size:8px">
+          💬 어떤 업무를 자동화하고 싶으세요?<br>
+          댓글로 알려주세요!
+        </div>
+        <div style="font-size:7px;color:#aaa;margin-top:8px">💾 저장 · 🔔 팔로우</div>
+      </div>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>

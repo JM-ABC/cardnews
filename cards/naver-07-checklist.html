@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css');
+* { margin:0; padding:0; box-sizing:border-box; }
+body, .card {
+  width: 1080px; height: 1350px;
+  background: #111827;
+  font-family: 'Pretendard', 'Noto Sans KR', sans-serif;
+  position: relative; overflow: hidden; color: #F9FAFB;
+}
+.bg-glow {
+  position: absolute; top: -120px; right: -120px;
+  width: 450px; height: 450px;
+  background: radial-gradient(circle, rgba(3,199,90,0.11) 0%, transparent 70%);
+}
+.safe {
+  position: absolute;
+  top: 80px; left: 80px; right: 80px; bottom: 80px;
+  display: flex; flex-direction: column;
+}
+.meta {
+  display: flex; justify-content: space-between; align-items: center;
+  margin-bottom: 34px;
+}
+.badge {
+  background: rgba(3,199,90,0.15); border: 1px solid rgba(3,199,90,0.35);
+  color: #34D879; font-size: 28px; font-weight: 700;
+  padding: 10px 24px; border-radius: 100px;
+}
+.card-num { font-size: 28px; font-weight: 500; color: #6B7280; }
+.card-title {
+  font-size: 68px; font-weight: 900;
+  color: #F9FAFB; line-height: 1.2; margin-bottom: 30px;
+}
+
+.check-list {
+  display: flex; flex-direction: column; gap: 16px; flex: 1;
+}
+.check-item {
+  flex: 1;
+  display: flex; align-items: center; gap: 22px;
+  background: #1F2937; border: 1px solid #374151;
+  border-radius: 16px; padding: 22px 28px;
+}
+.check-num {
+  background: rgba(3,199,90,0.18); border: 1px solid rgba(3,199,90,0.35);
+  color: #03C75A; font-size: 26px; font-weight: 800;
+  width: 52px; height: 52px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+.check-body .label {
+  font-size: 36px; font-weight: 700; color: #F9FAFB; margin-bottom: 5px;
+}
+.check-body .desc { font-size: 30px; color: #9CA3AF; line-height: 1.45; }
+.check-body .desc em { color: #34D879; font-style: normal; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="bg-glow"></div>
+  <div class="safe">
+    <div class="meta">
+      <div class="badge">실무 체크리스트</div>
+      <div class="card-num">07 / 08</div>
+    </div>
+    <div class="card-title">셀러가 지금 당장<br>확인할 5가지</div>
+    <div class="check-list">
+      <div class="check-item">
+        <div class="check-num">①</div>
+        <div class="check-body">
+          <div class="label">AI 추천 대응</div>
+          <div class="desc">상세페이지에 <em>사용 상황·고객 유형</em> 맥락 추가</div>
+        </div>
+      </div>
+      <div class="check-item">
+        <div class="check-num">②</div>
+        <div class="check-body">
+          <div class="label">N배송 도입 검토</div>
+          <div class="desc">배송 속도가 <em>전환율에 미치는 영향</em> 실측 확인</div>
+        </div>
+      </div>
+      <div class="check-item">
+        <div class="check-num">③</div>
+        <div class="check-body">
+          <div class="label">플랫폼 트래픽 분석</div>
+          <div class="desc">MAU 증가가 내 상품 <em>노출수·클릭수</em>에 반영됐는지 확인</div>
+        </div>
+      </div>
+      <div class="check-item">
+        <div class="check-num">④</div>
+        <div class="check-body">
+          <div class="label">광고 예산 재조정</div>
+          <div class="desc">방문 빈도 증가 시점, <em>AI·배송 연동 광고</em> 비중 검토</div>
+        </div>
+      </div>
+      <div class="check-item">
+        <div class="check-num">⑤</div>
+        <div class="check-body">
+          <div class="label">경쟁사 모니터링</div>
+          <div class="desc">동일 카테고리 경쟁사 <em>N배송 도입 현황</em> 파악</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

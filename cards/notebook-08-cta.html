@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css');
+* { margin:0; padding:0; box-sizing:border-box; }
+body, .card {
+  width: 1080px; height: 1350px;
+  background: #111827;
+  font-family: 'Pretendard', 'Noto Sans KR', sans-serif;
+  position: relative; overflow: hidden; color: #F9FAFB;
+}
+.bg-glow {
+  position: absolute; bottom: -200px; left: -200px;
+  width: 550px; height: 550px;
+  background: radial-gradient(circle, rgba(59,130,246,0.15) 0%, transparent 65%);
+}
+.safe {
+  position: absolute;
+  top: 80px; left: 80px; right: 80px; bottom: 80px;
+  display: flex; flex-direction: column;
+}
+.meta { display: flex; justify-content: space-between; align-items: center; margin-bottom: 44px; }
+.badge {
+  background: rgba(59,130,246,0.15); border: 1px solid rgba(59,130,246,0.35);
+  color: #93C5FD; font-size: 22px; font-weight: 700;
+  padding: 8px 20px; border-radius: 100px;
+}
+.card-num { font-size: 22px; font-weight: 500; color: #6B7280; }
+.card-title { font-size: 52px; font-weight: 700; color: #F9FAFB; line-height: 1.25; margin-bottom: 48px; }
+.item-list { display: flex; flex-direction: column; gap: 16px; margin-bottom: 44px; }
+.item {
+  display: flex; align-items: center; gap: 20px;
+  background: #1F2937; border: 1px solid #374151;
+  border-radius: 14px; padding: 24px 28px;
+}
+.item .num { font-size: 22px; font-weight: 800; color: #60A5FA; width: 32px; flex-shrink: 0; }
+.item .text { font-size: 28px; font-weight: 500; color: #BFDBFE; }
+.divider { width: 100%; height: 1px; background: #1F2937; margin-bottom: 44px; }
+.cta-box { flex: 1; display: flex; flex-direction: column; justify-content: space-between; }
+.cta-question { font-size: 34px; font-weight: 600; color: #F9FAFB; line-height: 1.7; }
+.cta-question em { color: #60A5FA; font-style: normal; }
+.cta-actions { display: flex; gap: 16px; margin-top: 32px; }
+.cta-btn {
+  flex: 1; background: rgba(59,130,246,0.15);
+  border: 1px solid rgba(59,130,246,0.35);
+  border-radius: 14px; padding: 22px;
+  text-align: center; font-size: 26px; font-weight: 600; color: #93C5FD;
+}
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="bg-glow"></div>
+  <div class="safe">
+    <div class="meta">
+      <div class="badge">정리</div>
+      <div class="card-num">08 / 08</div>
+    </div>
+    <div class="card-title">오늘의 핵심 3줄</div>
+    <div class="item-list">
+      <div class="item">
+        <div class="num">①</div>
+        <div class="text">내 자료 기반 → 환각 적은 AI 답변</div>
+      </div>
+      <div class="item">
+        <div class="num">②</div>
+        <div class="text">PDF·유튜브·웹 — 뭐든 소스로 추가 가능</div>
+      </div>
+      <div class="item">
+        <div class="num">③</div>
+        <div class="text">오디오 개요로 이동 중에도 공부 가능</div>
+      </div>
+    </div>
+    <div class="divider"></div>
+    <div class="cta-box">
+      <div class="cta-question">NotebookLM<br><em>어떤 용도로 써보고 싶으세요?</em><br>댓글로 알려주세요 👇</div>
+      <div class="cta-actions">
+        <div class="cta-btn">💾 저장</div>
+        <div class="cta-btn">🔔 팔로우</div>
+        <div class="cta-btn">💬 댓글</div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

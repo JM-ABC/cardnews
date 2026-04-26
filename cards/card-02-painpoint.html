@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;800&display=swap');
+
+body, .card {
+  width: 1080px; height: 1080px;
+  background: #FAFAFE;
+  font-family: 'Noto Sans KR', sans-serif;
+  overflow: hidden;
+  position: relative;
+}
+.center {
+  position: absolute;
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  width: 860px;
+}
+.emoji { font-size: 100px; margin-bottom: 40px; }
+.quote {
+  font-size: 44px;
+  font-weight: 800;
+  color: #1A1A2E;
+  line-height: 1.45;
+  margin-bottom: 40px;
+}
+.desc {
+  font-size: 30px;
+  color: #555;
+  line-height: 1.8;
+  margin-bottom: 48px;
+}
+.highlight {
+  background: rgba(124,58,237,0.08);
+  border-radius: 16px;
+  padding: 24px 40px;
+  display: inline-block;
+}
+.highlight span {
+  font-size: 32px;
+  font-weight: 700;
+  color: #7C3AED;
+}
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="center">
+    <div class="emoji">🤯</div>
+    <div class="quote">"AI한테 만들어달라고 했더니<br>코드 덩어리만 주네요"</div>
+    <div class="desc">
+      코드를 어디에 붙여넣는지도 모르고<br>
+      오류가 나도 뭘 해야 할지 막막하고<br>
+      결국 탭 닫기...
+    </div>
+    <div class="highlight">
+      <span>Claude Code는 다릅니다.</span>
+    </div>
+  </div>
+</div>
+</body>
+</html>

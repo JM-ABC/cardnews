@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;900&display=swap');
+
+body, .card {
+  width: 1080px; height: 1350px;
+  background: #0A0A1A;
+  font-family: 'Noto Sans KR', sans-serif;
+  overflow: hidden;
+  position: relative;
+}
+
+.bg-glow {
+  position: absolute;
+  top: -200px; right: -200px;
+  width: 700px; height: 700px;
+  background: radial-gradient(circle, rgba(79,70,229,0.3) 0%, transparent 70%);
+  border-radius: 50%;
+}
+.bg-glow2 {
+  position: absolute;
+  bottom: -200px; left: -200px;
+  width: 600px; height: 600px;
+  background: radial-gradient(circle, rgba(79,70,229,0.15) 0%, transparent 70%);
+  border-radius: 50%;
+}
+
+.titlebar {
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 60px;
+  background: #12122A;
+  display: flex;
+  align-items: center;
+  padding: 0 32px;
+  gap: 12px;
+  border-bottom: 1px solid #1E1E3A;
+}
+.dot { width: 20px; height: 20px; border-radius: 50%; }
+.dot.red   { background: #FF5F57; }
+.dot.yellow{ background: #FFBD2E; }
+.dot.green { background: #28C840; }
+.titlebar-label {
+  font-size: 22px;
+  color: #4F46E5;
+  margin-left: 16px;
+  letter-spacing: 1px;
+  opacity: 0.7;
+  font-family: 'Courier New', monospace;
+}
+
+.center {
+  position: absolute;
+  top: 50%; left: 50%;
+  transform: translate(-50%, -48%);
+  text-align: center;
+  width: 900px;
+}
+.tag {
+  display: inline-block;
+  background: rgba(79,70,229,0.2);
+  border: 1px solid rgba(79,70,229,0.6);
+  border-radius: 24px;
+  padding: 10px 28px;
+  font-size: 26px;
+  color: #818CF8;
+  letter-spacing: 2px;
+  margin-bottom: 44px;
+  font-weight: 700;
+}
+.title {
+  font-size: 96px;
+  font-weight: 900;
+  color: #FFFFFF;
+  line-height: 1.2;
+  margin-bottom: 44px;
+  word-break: keep-all;
+}
+.title .accent { color: #818CF8; }
+.sub {
+  font-size: 32px;
+  color: #555580;
+  line-height: 1.6;
+  font-weight: 400;
+}
+
+.bottom-bar {
+  position: absolute;
+  bottom: 60px;
+  left: 80px; right: 80px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #1E1E3A;
+  padding-top: 28px;
+}
+.brand { font-size: 26px; color: #333360; letter-spacing: 1px; font-weight: 700; }
+.series-num { font-size: 26px; color: #333360; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="bg-glow"></div>
+  <div class="bg-glow2"></div>
+  <div class="titlebar">
+    <div class="dot red"></div>
+    <div class="dot yellow"></div>
+    <div class="dot green"></div>
+    <span class="titlebar-label">ecommerce-analysis — panic-buying.sh</span>
+  </div>
+  <div class="center">
+    <div class="tag">이커머스 인사이트</div>
+    <div class="title">전쟁 뉴스가 뜨면<br><span class="accent">쿠팡 매출</span>이<br>오르는 이유</div>
+    <div class="sub">이란 사태로 본 패닉 바잉 구조 분석</div>
+  </div>
+  <div class="bottom-bar">
+    <span class="brand">커머스의 모든 것</span>
+    <span class="series-num">01 / 09</span>
+  </div>
+</div>
+</body>
+</html>

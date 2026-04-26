@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css');
+* { margin:0; padding:0; box-sizing:border-box; }
+body, .card {
+  width: 1080px; height: 1350px;
+  background: #111827;
+  font-family: 'Pretendard', 'Noto Sans KR', sans-serif;
+  position: relative; overflow: hidden; color: #F9FAFB;
+}
+.bg-glow {
+  position: absolute; top: -150px; right: -150px;
+  width: 450px; height: 450px;
+  background: radial-gradient(circle, rgba(59,130,246,0.12) 0%, transparent 70%);
+}
+.safe {
+  position: absolute;
+  top: 80px; left: 80px; right: 80px; bottom: 80px;
+  display: flex; flex-direction: column;
+}
+.meta { display: flex; justify-content: space-between; align-items: center; margin-bottom: 44px; }
+.badge {
+  background: rgba(59,130,246,0.15); border: 1px solid rgba(59,130,246,0.35);
+  color: #93C5FD; font-size: 22px; font-weight: 700;
+  padding: 8px 20px; border-radius: 100px;
+}
+.card-num { font-size: 22px; font-weight: 500; color: #6B7280; }
+.card-title { font-size: 56px; font-weight: 700; color: #F9FAFB; line-height: 1.25; margin-bottom: 28px; }
+.card-body { font-size: 34px; color: #D1D5DB; line-height: 1.8; margin-bottom: 48px; }
+.card-body strong { color: #F9FAFB; font-weight: 700; }
+.item-list { display: flex; flex-direction: column; gap: 18px; flex: 1; }
+.item {
+  flex: 1; display: flex; align-items: center; gap: 28px;
+  background: #1F2937; border: 1px solid #374151;
+  border-radius: 16px; padding: 36px 32px;
+}
+.item.accent { background: rgba(59,130,246,0.1); border-color: rgba(59,130,246,0.3); }
+.item .icon { font-size: 52px; flex-shrink: 0; }
+.text-wrap .label { font-size: 34px; font-weight: 700; color: #BFDBFE; margin-bottom: 8px; }
+.text-wrap .desc { font-size: 30px; color: #9CA3AF; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="bg-glow"></div>
+  <div class="safe">
+    <div class="meta">
+      <div class="badge">기능 ①</div>
+      <div class="card-num">04 / 08</div>
+    </div>
+    <div class="card-title">소스 업로드<br>& 분석</div>
+    <div class="card-body">자료를 넣는 순간 <strong>AI가 전문가</strong>가 돼요. 지원하는 소스 형식이 다양해요.</div>
+    <div class="item-list">
+      <div class="item">
+        <span class="icon">📑</span>
+        <div class="text-wrap">
+          <div class="label">PDF / 문서</div>
+          <div class="desc">보고서, 논문, 계약서 등 업로드</div>
+        </div>
+      </div>
+      <div class="item">
+        <span class="icon">🎬</span>
+        <div class="text-wrap">
+          <div class="label">유튜브 URL</div>
+          <div class="desc">영상 링크만 넣으면 내용 분석</div>
+        </div>
+      </div>
+      <div class="item accent">
+        <span class="icon">🌐</span>
+        <div class="text-wrap">
+          <div class="label">웹페이지 / 텍스트</div>
+          <div class="desc">URL 붙여넣기만으로 소스 추가</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

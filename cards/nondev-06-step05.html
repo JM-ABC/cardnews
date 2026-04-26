@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="shared.css">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;800;900&display=swap');
+
+.exchange {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-bottom: 36px;
+}
+.bubble {
+  border-radius: 16px;
+  padding: 28px 32px;
+  font-size: 26px;
+  line-height: 1.6;
+  position: relative;
+}
+.bubble.user {
+  background: #f8f8f8;
+  border: 1px solid #e8e8e8;
+  color: #333;
+  margin-right: 80px;
+}
+.bubble.user::before {
+  content: "나";
+  font-size: 18px;
+  font-weight: 800;
+  color: #888;
+  display: block;
+  margin-bottom: 8px;
+}
+.bubble.ai {
+  background: rgba(124,58,237,0.08);
+  border-left: 6px solid #7C3AED;
+  color: #1A1A2E;
+  margin-left: 80px;
+}
+.bubble.ai::before {
+  content: "Claude";
+  font-size: 18px;
+  font-weight: 800;
+  color: #7C3AED;
+  display: block;
+  margin-bottom: 8px;
+}
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="deco-corner"></div>
+  <div class="safe">
+    <div class="step-label">STEP 05</div>
+    <div class="card-title">결과 확인 &<br>반복 개선</div>
+
+    <div class="exchange">
+      <div class="bubble user">
+        "이번 뉴스레터 제목 톤이<br>너무 딱딱해, 좀 더 친근하게 바꿔줘"
+      </div>
+      <div class="bubble ai">
+        수정 완료했습니다. 3가지 버전으로<br>만들어드렸어요 ✓
+      </div>
+    </div>
+
+    <div class="highlight">💡 "원하는 대로 됐어?" — 이게 판단 기준의 전부</div>
+  </div>
+</div>
+</body>
+</html>

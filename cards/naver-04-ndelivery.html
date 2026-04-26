@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css');
+* { margin:0; padding:0; box-sizing:border-box; }
+body, .card {
+  width: 1080px; height: 1350px;
+  background: #111827;
+  font-family: 'Pretendard', 'Noto Sans KR', sans-serif;
+  position: relative; overflow: hidden; color: #F9FAFB;
+}
+.bg-glow {
+  position: absolute; top: -150px; right: -150px;
+  width: 500px; height: 500px;
+  background: radial-gradient(circle, rgba(3,199,90,0.13) 0%, transparent 70%);
+}
+.safe {
+  position: absolute;
+  top: 80px; left: 80px; right: 80px; bottom: 80px;
+  display: flex; flex-direction: column;
+}
+.meta {
+  display: flex; justify-content: space-between; align-items: center;
+  margin-bottom: 40px;
+}
+.badge {
+  background: rgba(3,199,90,0.15); border: 1px solid rgba(3,199,90,0.35);
+  color: #34D879; font-size: 28px; font-weight: 700;
+  padding: 10px 24px; border-radius: 100px;
+}
+.card-num { font-size: 28px; font-weight: 500; color: #6B7280; }
+.card-title {
+  font-size: 68px; font-weight: 900;
+  color: #F9FAFB; line-height: 1.2; margin-bottom: 28px;
+}
+.card-body {
+  font-size: 34px; color: #D1D5DB;
+  line-height: 1.75; margin-bottom: 36px;
+}
+.card-body strong { color: #F9FAFB; font-weight: 700; }
+.card-body em { color: #34D879; font-style: normal; font-weight: 600; }
+
+.item-list {
+  display: flex; flex-direction: column; gap: 18px; flex: 1;
+}
+.item {
+  flex: 1;
+  display: flex; align-items: center; gap: 26px;
+  background: #1F2937; border: 1px solid #374151;
+  border-radius: 18px; padding: 28px 32px;
+}
+.item .icon { font-size: 52px; flex-shrink: 0; }
+.item .text-wrap .label {
+  font-size: 38px; font-weight: 700; color: #34D879; margin-bottom: 8px;
+}
+.item .text-wrap .desc { font-size: 32px; color: #9CA3AF; line-height: 1.5; }
+.footnote {
+  font-size: 20px; color: #4B5563; line-height: 1.7;
+  border-top: 1px solid #1F2937; padding-top: 16px; margin-top: 16px;
+}
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="bg-glow"></div>
+  <div class="safe">
+    <div class="meta">
+      <div class="badge">전략 ②</div>
+      <div class="card-num">04 / 08</div>
+    </div>
+    <div class="card-title">N배송, 숫자 뒤에<br>있는 구조를 봐야 해요</div>
+    <div class="card-body">거래액 <em>77% 증가</em>, 주문 건수 <em>65% 증가</em>. 도입 판매자 평균 거래액은 전 분기 대비 <strong>12.5% 상승</strong>했어요.</div>
+    <div class="item-list">
+      <div class="item">
+        <span class="icon">📦</span>
+        <div class="text-wrap">
+          <div class="label">폭발적 거래 성장</div>
+          <div class="desc">거래액 77%↑ · 주문 건수 65%↑</div>
+        </div>
+      </div>
+      <div class="item">
+        <span class="icon">🗺️</span>
+        <div class="text-wrap">
+          <div class="label">커버리지 확대 로드맵</div>
+          <div class="desc">현재 25% → 내년 35% → 3년 내 50% 목표</div>
+        </div>
+      </div>
+      <div class="item">
+        <span class="icon">💰</span>
+        <div class="text-wrap">
+          <div class="label">커머스 매출 성장</div>
+          <div class="desc">3조 6,884억원 — 전년 대비 26.2% 증가</div>
+        </div>
+      </div>
+    </div>
+    <div class="footnote">
+      ① 거래액 77%·주문건수 65%: 2025년 연간 기준(vs 2024년)<br>
+      ② 12.5%: 2024년 4분기 신규 도입 판매자 평균, 전 분기 대비
+    </div>
+  </div>
+</div>
+</body>
+</html>

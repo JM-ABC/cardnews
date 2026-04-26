@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="shared.css">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;800;900&display=swap');
+
+.file-block {
+  background: #0D0D0D;
+  border-radius: 16px;
+  overflow: hidden;
+  margin-bottom: 36px;
+}
+.file-header {
+  background: #1a1a1a;
+  padding: 16px 28px;
+  font-family: 'Courier New', monospace;
+  font-size: 22px;
+  color: #555;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.file-header .dot { width:14px; height:14px; border-radius:50%; }
+.file-header .dot.r { background:#FF5F57; }
+.file-header .dot.y { background:#FFBD2E; }
+.file-header .dot.g { background:#28C840; }
+.file-body {
+  padding: 28px 32px;
+  font-family: 'Courier New', monospace;
+  font-size: 26px;
+  line-height: 1.9;
+}
+.file-comment { color: #555; }
+.file-value   { color: #FFFFFF; }
+
+.desc {
+  font-size: 26px;
+  color: #555;
+  line-height: 1.7;
+  margin-bottom: 32px;
+}
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="deco-corner"></div>
+  <div class="safe">
+    <div class="step-label">STEP 02</div>
+    <div class="card-title">CLAUDE.md로<br>맥락 세팅하기</div>
+
+    <div class="desc">한 번 써두면 매번 설명 안 해도 됩니다.</div>
+
+    <div class="file-block">
+      <div class="file-header">
+        <div class="dot r"></div>
+        <div class="dot y"></div>
+        <div class="dot g"></div>
+        &nbsp;CLAUDE.md
+      </div>
+      <div class="file-body">
+        <div class="file-comment"># 내 업무</div>
+        <div class="file-value">이커머스 MD</div>
+        <div class="file-comment"># 왜 필요한가</div>
+        <div class="file-value">국내외 유통 뉴스를</div>
+        <div class="file-value">놓치지 않고 아카이빙</div>
+      </div>
+    </div>
+
+    <div class="highlight">💡 "왜 필요한지" 쓰면 Claude가 방향을 잡습니다</div>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "active": true,
+  "skill_name": "brainstorming",
+  "session_id": "e878658f-7ceb-4099-a59e-8823254964ce",
+  "started_at": "2026-03-23T11:55:55.046Z",
+  "last_checked_at": "2026-03-23T11:57:06.493Z",
+  "reinforcement_count": 1,
+  "max_reinforcements": 3,
+  "stale_ttl_ms": 300000
+}

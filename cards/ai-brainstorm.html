@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>브레인스토밍 — 그래서 AI로 뭘 하고 싶은데?</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --teal: #0D7377;
+  --teal-light: rgba(13,115,119,0.09);
+  --teal-mid: rgba(13,115,119,0.20);
+  --teal-border: rgba(13,115,119,0.30);
+  --dark: #1A1A2E;
+  --gray: #666;
+}
+
+body {
+  background: #EAEFF0;
+  font-family: 'Noto Sans KR', sans-serif;
+  padding: 48px 40px 64px;
+}
+
+/* 헤더 */
+.page-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+.page-header h1 {
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--dark);
+  margin-bottom: 6px;
+}
+.page-header .meta {
+  font-size: 14px;
+  color: var(--gray);
+}
+.page-header .badge {
+  display: inline-block;
+  margin-top: 10px;
+  background: var(--teal);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 14px;
+  border-radius: 100px;
+  letter-spacing: 1px;
+}
+
+/* 그리드 */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 360px);
+  gap: 28px;
+  justify-content: center;
+}
+
+/* 카드 래퍼 */
+.card-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+.card-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 360px;
+}
+.card-num {
+  background: var(--teal);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  width: 24px; height: 24px;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+.card-role {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--dark);
+}
+.card-role span {
+  font-weight: 400;
+  color: var(--gray);
+  margin-left: 4px;
+}
+
+/* 뷰포트 (360×360 클립) */
+.card-viewport {
+  width: 360px;
+  height: 360px;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 6px 24px rgba(0,0,0,0.13);
+  position: relative;
+}
+.card-viewport .card {
+  width: 1080px;
+  height: 1080px;
+  transform: scale(0.3333);
+  transform-origin: top left;
+  position: absolute;
+  top: 0; left: 0;
+}
+
+/* ============================================================
+   카드 내부 공통
+   ============================================================ */
+.card {
+  font-family: 'Noto Sans KR', sans-serif;
+  background: #FFFFFF;
+  overflow: hidden;
+}
+.safe {
+  position: absolute;
+  top: 80px; left: 80px; right: 80px; bottom: 80px;
+}
+.brand {
+  font-size: 22px;
+  font-weight: 500;
+  color: var(--teal);
+  letter-spacing: 1px;
+  margin-bottom: 60px;
+}
+.brand-white {
+  font-size: 22px;
+  font-weight: 500;
+  color: rgba(255,255,255,0.7);
+  letter-spacing: 1px;
+  margin-bottom: 60px;
+}
+
+/* 진척도 바 공통 */
+.progress-wrap {
+  margin: 32px 0 24px;
+}
+.progress-label {
+  font-size: 24px;
+  font-weight: 500;
+  color: var(--gray);
+  margin-bottom: 14px;
+  letter-spacing: 1px;
+}
+.progress-bar {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.progress-bar .block {
+  width: 88px; height: 20px;
+  border-radius: 4px;
+}
+.block.filled { background: var(--teal); }
+.block.empty  { background: rgba(13,115,119,0.15); }
+.progress-pct {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--teal);
+  margin-left: 14px;
+}
+
+/* 하이라이트 박스 */
+.highlight {
+  background: var(--teal-light);
+  border-left: 7px solid var(--teal);
+  border-radius: 12px;
+  padding: 28px 32px;
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--dark);
+  line-height: 1.55;
+  margin: 32px 0;
+}
+
+/* 노트 텍스트 */
+.note {
+  font-size: 26px;
+  color: var(--gray);
+  line-height: 1.7;
+}
+.note strong { color: var(--dark); font-weight: 700; }
+
+/* 데코 우상단 원 */
+.deco {
+  position: absolute;
+  top: -60px; right: -60px;
+  width: 280px; height: 280px;
+  border-radius: 50%;
+  background: var(--teal);
+  opacity: 0.06;
+}
+
+/* ============================================================
+   CARD 1 — 표지
+   ============================================================ */
+#card1 {
+  background: var(--teal);
+}
+#card1 .safe {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+#card1 .cover-title {
+  font-size: 88px;
+  font-weight: 900;
+  color: #FFFFFF;
+  line-height: 1.2;
+  margin-top: auto;
+}
+#card1 .cover-title em {
+  font-style: normal;
+  color: rgba(255,255,255,0.55);
+}
+#card1 .cover-sub {
+  font-size: 38px;
+  color: rgba(255,255,255,0.6);
+  margin-top: 36px;
+  font-weight: 500;
+}
+#card1 .deco-tl {
+  position: absolute;
+  bottom: 0; right: 0;
+  width: 340px; height: 340px;
+  border-radius: 50% 0 0 0;
+  background: rgba(255,255,255,0.07);
+}
+
+/* ============================================================
+   CARD 2 — 페인포인트
+   ============================================================ */
+#card2 {
+  background: #F5FAFA;
+}
+#card2 .safe {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+#card2 .emoji {
+  font-size: 100px;
+  margin-bottom: 40px;
+  line-height: 1;
+}
+#card2 .pain-text {
+  font-size: 38px;
+  font-weight: 400;
+  color: var(--dark);
+  line-height: 1.65;
+}
+#card2 .pain-text strong {
+  font-weight: 900;
+  color: var(--teal);
+}
+#card2 .pain-em {
+  margin-top: 48px;
+  font-size: 44px;
+  font-weight: 900;
+  color: var(--dark);
+  line-height: 1.4;
+}
+#card2 .pain-em em {
+  font-style: normal;
+  color: var(--teal);
+}
+
+/* ============================================================
+   CARD 3 — 전환 (본진 선언)
+   ============================================================ */
+#card3 .safe {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  align-items: center;
+}
+#card3 .emoji {
+  font-size: 90px;
+  margin-bottom: 48px;
+  line-height: 1;
+}
+#card3 .pivot-sub {
+  font-size: 30px;
+  color: var(--gray);
+  margin-bottom: 20px;
+}
+#card3 .pivot-title {
+  font-size: 62px;
+  font-weight: 900;
+  color: var(--dark);
+  line-height: 1.3;
+}
+#card3 .pivot-title em {
+  font-style: normal;
+  color: var(--teal);
+  display: block;
+}
+#card3 .pivot-line {
+  margin-top: 48px;
+  width: 60px; height: 5px;
+  background: var(--teal);
+  border-radius: 3px;
+}
+
+/* ============================================================
+   CARD 4 / 5 / 6 — 이유 카드 공통
+   ============================================================ */
+.reason-card .safe {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+.reason-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--teal);
+  letter-spacing: 2px;
+  margin-bottom: 28px;
+}
+.reason-label .num-badge {
+  background: var(--teal);
+  color: #fff;
+  font-size: 26px;
+  font-weight: 900;
+  width: 52px; height: 52px;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+}
+.reason-title {
+  font-size: 54px;
+  font-weight: 900;
+  color: var(--dark);
+  line-height: 1.25;
+  margin-bottom: 0;
+}
+
+/* ============================================================
+   CARD 7 — 현황 요약
+   ============================================================ */
+#card7 .safe {
+  display: flex;
+  flex-direction: column;
+}
+#card7 .summary-title {
+  font-size: 34px;
+  font-weight: 700;
+  color: var(--gray);
+  letter-spacing: 1px;
+  margin-bottom: 40px;
+}
+#card7 .item {
+  background: var(--teal-light);
+  border-radius: 16px;
+  padding: 28px 32px;
+  margin-bottom: 20px;
+}
+#card7 .item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+#card7 .item-name {
+  font-size: 30px;
+  font-weight: 700;
+  color: var(--dark);
+}
+#card7 .item-pct {
+  font-size: 30px;
+  font-weight: 900;
+  color: var(--teal);
+}
+#card7 .item-bar {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+#card7 .item-bar .b {
+  height: 14px;
+  flex: 1;
+  border-radius: 4px;
+}
+#card7 .item-bar .b.on  { background: var(--teal); }
+#card7 .item-bar .b.off { background: var(--teal-mid); }
+#card7 .item-note {
+  font-size: 24px;
+  color: var(--gray);
+}
+
+/* ============================================================
+   CARD 8 — CTA
+   ============================================================ */
+#card8 .safe {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+#card8 .cta-quote {
+  font-size: 28px;
+  color: var(--gray);
+  font-weight: 500;
+  margin-bottom: 48px;
+  line-height: 1.5;
+}
+#card8 .cta-label {
+  font-size: 28px;
+  color: var(--teal);
+  font-weight: 700;
+  margin-bottom: 32px;
+}
+#card8 .cta-answer {
+  font-size: 50px;
+  font-weight: 900;
+  color: var(--dark);
+  line-height: 1.35;
+  margin-bottom: 52px;
+}
+#card8 .cta-answer em {
+  font-style: normal;
+  color: var(--teal);
+}
+#card8 .cta-question {
+  background: var(--teal-light);
+  border-left: 7px solid var(--teal);
+  border-radius: 12px;
+  padding: 28px 32px;
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--dark);
+  line-height: 1.55;
+  margin-bottom: 32px;
+}
+#card8 .cta-actions {
+  font-size: 26px;
+  color: var(--gray);
+  display: flex;
+  gap: 32px;
+}
+#card8 .cta-actions span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+</style>
+</head>
+<body>
+
+<!-- 페이지 헤더 -->
+<div class="page-header">
+  <h1>브레인스토밍 — 그래서 AI로 뭘 하고 싶은데?</h1>
+  <div class="meta">2026-03-16 · LinkedIn · 딥 틸 #0D7377 · 8장</div>
+  <div class="badge">VISUAL BRAINSTORM</div>
+</div>
+
+<!-- 카드 그리드 -->
+<div class="grid">
+
+  <!-- ① 표지 -->
+  <div class="card-wrap">
+    <div class="card-meta">
+      <div class="card-num">1</div>
+      <div class="card-role">표지 <span>훅</span></div>
+    </div>
+    <div class="card-viewport">
+      <div class="card" id="card1">
+        <div class="safe">
+          <div style="flex:1; display:flex; flex-direction:column; justify-content:center;">
+            <div class="cover-title">
+              그래서<br>
+              AI로 뭘<br>
+              <em>하고 싶은데?</em>
+            </div>
+            <div class="cover-sub">툴보다 방향이 먼저인 이유</div>
+          </div>
+        </div>
+        <div class="deco-tl"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ② 페인포인트 -->
+  <div class="card-wrap">
+    <div class="card-meta">
+      <div class="card-num">2</div>
+      <div class="card-role">페인포인트 <span>공감</span></div>
+    </div>
+    <div class="card-viewport">
+      <div class="card" id="card2">
+        <div class="deco"></div>
+        <div class="safe">
+          <div class="emoji">😮‍💨</div>
+          <div class="pain-text">
+            AI 뉴스를 따라가다 보면<br>
+            새로운 툴은 계속 알게 되는데
+          </div>
+          <div class="pain-em">
+            정작 <em>'내 것'</em>이<br>
+            흐려지더라고요
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ③ 전환 -->
+  <div class="card-wrap">
+    <div class="card-meta">
+      <div class="card-num">3</div>
+      <div class="card-role">전환 <span>본진 선언</span></div>
+    </div>
+    <div class="card-viewport">
+      <div class="card" id="card3">
+        <div class="deco"></div>
+        <div class="safe">
+          <div class="emoji">💡</div>
+          <div class="pivot-sub">AI도 AI지만</div>
+          <div class="pivot-title">
+            결국<br>
+            <em>내 본진은</em>
+            있어야 해요
+          </div>
+          <div class="pivot-line"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ④ 이유 1: 업무 자동화 -->
+  <div class="card-wrap">
+    <div class="card-meta">
+      <div class="card-num">4</div>
+      <div class="card-role">이유 1 <span>업무 자동화</span></div>
+    </div>
+    <div class="card-viewport">
+      <div class="card reason-card" id="card4">
+        <div class="deco"></div>
+        <div class="safe">
+          <div class="reason-label">
+            <div class="num-badge">1</div>
+            내가 AI를 쓰는 이유
+          </div>
+          <div class="reason-title">업무 자동화</div>
+          <div class="highlight">
+            반복 업무를 줄이고<br>
+            더 중요한 일에 집중하기
+          </div>
+          <div class="progress-wrap">
+            <div class="progress-label">진척도</div>
+            <div class="progress-bar">
+              <div class="block empty"></div>
+              <div class="block empty"></div>
+              <div class="block empty"></div>
+              <div class="block empty"></div>
+              <div class="block empty"></div>
+              <div class="progress-pct">10%</div>
+            </div>
+          </div>
+          <div class="note">아직 회사에선 Copilot만 돼요 😭</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ⑤ 이유 2: 커머스 인사이트 -->
+  <div class="card-wrap">
+    <div class="card-meta">
+      <div class="card-num">5</div>
+      <div class="card-role">이유 2 <span>커머스 인사이트</span></div>
+    </div>
+    <div class="card-viewport">
+      <div class="card reason-card" id="card5">
+        <div class="deco"></div>
+        <div class="safe">
+          <div class="reason-label">
+            <div class="num-badge">2</div>
+            내가 AI를 쓰는 이유
+          </div>
+          <div class="reason-title">커머스<br>인사이트 확장</div>
+          <div class="highlight">
+            리뷰·데이터를 AI로 분석해<br>
+            새로운 인사이트 찾기
+          </div>
+          <div class="progress-wrap">
+            <div class="progress-label">진척도</div>
+            <div class="progress-bar">
+              <div class="block filled"></div>
+              <div class="block empty"></div>
+              <div class="block empty"></div>
+              <div class="block empty"></div>
+              <div class="block empty"></div>
+              <div class="progress-pct">20%</div>
+            </div>
+          </div>
+          <div class="note">리뷰분석 · 경쟁사 분석<br>AI 상세페이지 · 카피</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ⑥ 이유 3: 콘텐츠 파이프라인 -->
+  <div class="card-wrap">
+    <div class="card-meta">
+      <div class="card-num">6</div>
+      <div class="card-role">이유 3 <span>콘텐츠 파이프라인</span></div>
+    </div>
+    <div class="card-viewport">
+      <div class="card reason-card" id="card6">
+        <div class="deco"></div>
+        <div class="safe">
+          <div class="reason-label">
+            <div class="num-badge">3</div>
+            내가 AI를 쓰는 이유
+          </div>
+          <div class="reason-title">콘텐츠<br>파이프라인 구축</div>
+          <div class="highlight">
+            하나의 인사이트를<br>
+            다양한 콘텐츠로 확장하기
+          </div>
+          <div class="progress-wrap">
+            <div class="progress-label">진척도</div>
+            <div class="progress-bar">
+              <div class="block filled"></div>
+              <div class="block filled"></div>
+              <div class="block empty"></div>
+              <div class="block empty"></div>
+              <div class="block empty"></div>
+              <div class="progress-pct">40%</div>
+            </div>
+          </div>
+          <div class="note">아이디어 · 리서치 · 초안까지 진행<br>플랫폼 확장 고민 중</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ⑦ 현황 요약 -->
+  <div class="card-wrap">
+    <div class="card-meta">
+      <div class="card-num">7</div>
+      <div class="card-role">현황 요약 <span>진척도 비교</span></div>
+    </div>
+    <div class="card-viewport">
+      <div class="card" id="card7">
+        <div class="deco"></div>
+        <div class="safe">
+
+          <div class="summary-title">지금 내 AI 활용 현황</div>
+
+          <div class="item">
+            <div class="item-header">
+              <div class="item-name">① 업무 자동화</div>
+              <div class="item-pct">10%</div>
+            </div>
+            <div class="item-bar">
+              <div class="b off"></div><div class="b off"></div><div class="b off"></div><div class="b off"></div><div class="b off"></div>
+            </div>
+            <div class="item-note">회사 제약 (Copilot만 사용 가능)</div>
+          </div>
+
+          <div class="item">
+            <div class="item-header">
+              <div class="item-name">② 커머스 인사이트</div>
+              <div class="item-pct">20%</div>
+            </div>
+            <div class="item-bar">
+              <div class="b on"></div><div class="b off"></div><div class="b off"></div><div class="b off"></div><div class="b off"></div>
+            </div>
+            <div class="item-note">분석 도구 활용 중</div>
+          </div>
+
+          <div class="item">
+            <div class="item-header">
+              <div class="item-name">③ 콘텐츠 파이프라인</div>
+              <div class="item-pct">40%</div>
+            </div>
+            <div class="item-bar">
+              <div class="b on"></div><div class="b on"></div><div class="b off"></div><div class="b off"></div><div class="b off"></div>
+            </div>
+            <div class="item-note">초안까지 완료, 플랫폼 고민 중</div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ⑧ CTA -->
+  <div class="card-wrap">
+    <div class="card-meta">
+      <div class="card-num">8</div>
+      <div class="card-role">마무리 CTA <span>수미쌍관</span></div>
+    </div>
+    <div class="card-viewport">
+      <div class="card" id="card8">
+        <div class="deco"></div>
+        <div class="safe">
+
+          <div class="cta-quote">"그래서 AI로 뭘 하고 싶은데?"</div>
+          <div class="cta-label">지금 내 답은</div>
+          <div class="cta-answer">
+            <em>커머스 인사이트</em>를 만들고<br>
+            그 과정을 <em>콘텐츠로 기록</em>하기
+          </div>
+          <div class="cta-question">
+            당신의 AI 활용 목표는 뭔가요?<br>
+            댓글로 알려주세요 👇
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div><!-- /grid -->
+
+</body>
+</html>

@@ -1,0 +1,109 @@
+/* cards/shared.css */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap');
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+.card {
+  width: 1080px;
+  height: 1080px;
+  position: relative;
+  overflow: hidden;
+  font-family: 'Noto Sans KR', sans-serif;
+  background: #FFFFFF;
+}
+
+/* Safe Zone */
+.safe {
+  position: absolute;
+  top: 80px; left: 80px; right: 80px; bottom: 80px;
+}
+
+/* 포인트 컬러 */
+:root {
+  --purple: #7C3AED;
+  --purple-light: rgba(124,58,237,0.08);
+  --purple-border: rgba(124,58,237,0.12);
+  --dark: #1A1A2E;
+  --gray: #555555;
+  --terminal-bg: #0D0D0D;
+  --terminal-green: #28c840;
+}
+
+/* STEP 레이블 */
+.step-label {
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--purple);
+  letter-spacing: 2px;
+  margin-bottom: 32px;
+}
+
+/* 카드 제목 */
+.card-title {
+  font-size: 52px;
+  font-weight: 800;
+  color: var(--dark);
+  line-height: 1.25;
+  margin-bottom: 28px;
+}
+
+/* 본문 */
+.card-body {
+  font-size: 34px;
+  font-weight: 400;
+  color: var(--dark);
+  line-height: 1.7;
+  margin-bottom: 32px;
+}
+
+/* 하이라이트 박스 */
+.highlight {
+  background: var(--purple-light);
+  border-left: 6px solid var(--purple);
+  border-radius: 12px;
+  padding: 20px 28px;
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--dark);
+  margin-bottom: 28px;
+}
+
+/* 터미널 블록 */
+.terminal {
+  background: var(--terminal-bg);
+  border-radius: 12px;
+  padding: 24px 28px;
+  font-family: 'Courier New', monospace;
+  font-size: 24px;
+  line-height: 1.8;
+  color: #AAAAAA;
+}
+.terminal .prompt { color: var(--terminal-green); }
+.terminal .input  { color: #FFFFFF; }
+
+/* 우상단 장식 */
+.deco-corner {
+  position: absolute;
+  top: 0; right: 0;
+  width: 200px; height: 200px;
+  background: var(--purple);
+  opacity: 0.06;
+  border-radius: 0 0 0 200px;
+}
+
+/* 아이템 행 (3분할 등) */
+.row {
+  display: flex;
+  gap: 20px;
+}
+.pill {
+  flex: 1;
+  background: #F8F8FF;
+  border-radius: 12px;
+  padding: 20px 16px;
+  text-align: center;
+  font-size: 22px;
+  color: var(--dark);
+}
+.pill strong { color: var(--purple); display: block; margin-bottom: 6px; font-size: 24px; }
+.pill.active { background: var(--purple-light); color: var(--purple); font-weight: 700; }

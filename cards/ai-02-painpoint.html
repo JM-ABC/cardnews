@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap');
+* { margin:0; padding:0; box-sizing:border-box; }
+body, .card { width:1080px; height:1080px; overflow:hidden; font-family:'Noto Sans KR',sans-serif; }
+
+.card {
+  background: #F5FAFA;
+  position: relative;
+}
+.deco {
+  position: absolute;
+  top:-60px; right:-60px;
+  width:280px; height:280px;
+  border-radius:50%;
+  background:#0D7377;
+  opacity:0.06;
+}
+.safe {
+  position: absolute;
+  top:80px; left:80px; right:80px; bottom:80px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.emoji {
+  font-size: 110px;
+  line-height: 1;
+  margin-bottom: 48px;
+}
+.pain-text {
+  font-size: 42px;
+  font-weight: 400;
+  color: #1A1A2E;
+  line-height: 1.7;
+  margin-bottom: 48px;
+}
+.pain-em {
+  font-size: 52px;
+  font-weight: 900;
+  color: #1A1A2E;
+  line-height: 1.4;
+}
+.pain-em em {
+  font-style: normal;
+  color: #0D7377;
+}
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="deco"></div>
+  <div class="safe">
+    <div class="emoji">😮‍💨</div>
+    <div class="pain-text">
+      AI 뉴스를 따라가다 보면<br>
+      새로운 툴은 계속 알게 되는데
+    </div>
+    <div class="pain-em">
+      정작 <em>'내 것'</em>이<br>
+      흐려지더라고요
+    </div>
+  </div>
+</div>
+</body>
+</html>

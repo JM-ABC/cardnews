@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css');
+* { margin:0; padding:0; box-sizing:border-box; }
+body, .card {
+  width: 1080px; height: 1350px;
+  background: #0A0A0A;
+  font-family: 'Pretendard', 'Noto Sans KR', sans-serif;
+  position: relative; overflow: hidden; color: #FFFFFF;
+  display: flex; flex-direction: column;
+}
+.top-bar {
+  padding: 56px 64px 0;
+  display: flex; justify-content: space-between; align-items: center;
+  flex-shrink: 0;
+}
+.card-no { font-size: 28px; font-weight: 800; color: #FF7C1A; letter-spacing: 2px; }
+.brand { font-size: 24px; font-weight: 500; color: #444; }
+
+/* 히어로 숫자 */
+.hero-zone {
+  padding: 48px 64px 44px;
+  border-bottom: 1px solid #161616;
+  flex-shrink: 0;
+}
+.hero-label { font-size: 24px; font-weight: 600; color: #555; letter-spacing: 3px; text-transform: uppercase; margin-bottom: 12px; }
+.hero-num { font-size: 144px; font-weight: 900; color: #FFFFFF; line-height: 1; letter-spacing: -5px; margin-bottom: 12px; }
+.hero-num em { color: #FF7C1A; font-style: normal; font-size: 80px; letter-spacing: -2px; }
+.hero-growth { display: flex; align-items: baseline; gap: 16px; }
+.growth-val { font-size: 36px; font-weight: 800; color: #FF7C1A; }
+.growth-txt { font-size: 28px; font-weight: 500; color: #777; }
+
+/* 스탯 리스트 */
+.stats-zone { flex: 1; padding: 0 64px; display: flex; flex-direction: column; justify-content: space-around; }
+.stat-row {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 12px 0; border-bottom: 1px solid #111;
+}
+.stat-row:last-child { border-bottom: none; }
+.stat-name { font-size: 30px; font-weight: 500; color: #777; }
+.stat-right { display: flex; align-items: baseline; gap: 14px; }
+.stat-val { font-size: 52px; font-weight: 900; color: #FFFFFF; letter-spacing: -1px; }
+.stat-chg { font-size: 24px; font-weight: 700; color: #FF7C1A; }
+
+.footer {
+  padding: 20px 64px 56px;
+  border-top: 1px solid #1A1A1A;
+  display: flex; justify-content: space-between;
+  font-size: 22px; color: #2A2A2A; font-weight: 600; letter-spacing: 1px;
+  flex-shrink: 0;
+}
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="top-bar">
+    <span class="card-no">03</span>
+  </div>
+
+  <div class="hero-zone">
+    <div class="hero-label">2025 연간 매출</div>
+    <div class="hero-num">2,707<em>억</em></div>
+    <div class="hero-growth">
+      <span class="growth-val">+43% YoY</span>
+      <span class="growth-txt">전년 대비 성장</span>
+    </div>
+  </div>
+
+  <div class="stats-zone">
+    <div class="stat-row">
+      <span class="stat-name">2026 Q1 매출</span>
+      <div class="stat-right">
+        <span class="stat-val">767억</span>
+        <span class="stat-chg">+33%</span>
+      </div>
+    </div>
+    <div class="stat-row">
+      <span class="stat-name">2026 Q1 영업이익</span>
+      <div class="stat-right">
+        <span class="stat-val">188억</span>
+        <span class="stat-chg">+15%</span>
+      </div>
+    </div>
+    <div class="stat-row">
+      <span class="stat-name">연간 거래액 성장</span>
+      <div class="stat-right">
+        <span class="stat-val">+125%</span>
+      </div>
+    </div>
+    <div class="stat-row">
+      <span class="stat-name">신규 가입 증가</span>
+      <div class="stat-right">
+        <span class="stat-val">+63%</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span>커머스의 모든 것</span>
+    <span>03 / 08</span>
+  </div>
+</div>
+</body>
+</html>

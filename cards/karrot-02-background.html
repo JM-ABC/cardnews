@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css');
+* { margin:0; padding:0; box-sizing:border-box; }
+body, .card {
+  width: 1080px; height: 1350px;
+  background: #111827;
+  font-family: 'Pretendard', 'Noto Sans KR', sans-serif;
+  position: relative; overflow: hidden; color: #F9FAFB;
+}
+.bg-glow {
+  position: absolute; top: -150px; right: -150px;
+  width: 520px; height: 520px;
+  background: radial-gradient(circle, rgba(255,124,26,0.12) 0%, transparent 70%);
+}
+.safe {
+  position: absolute;
+  top: 80px; left: 80px; right: 80px; bottom: 80px;
+  display: flex; flex-direction: column;
+}
+.meta {
+  display: flex; justify-content: space-between; align-items: center;
+  margin-bottom: 32px;
+}
+.badge {
+  background: rgba(255,124,26,0.15); border: 1px solid rgba(255,124,26,0.35);
+  color: #FF9F47; font-size: 28px; font-weight: 700;
+  padding: 10px 24px; border-radius: 100px;
+}
+.card-title {
+  font-size: 64px; font-weight: 900;
+  color: #F9FAFB; line-height: 1.2; margin-bottom: 20px;
+  letter-spacing: -1px;
+}
+.card-body {
+  font-size: 32px; color: #D1D5DB;
+  line-height: 1.75; margin-bottom: 32px;
+}
+.card-body em { color: #FF9F47; font-style: normal; font-weight: 600; }
+
+.timeline {
+  display: flex; flex-direction: column; gap: 14px; flex: 1;
+}
+.tl-item {
+  display: flex; align-items: stretch; gap: 0;
+  background: #1F2937; border: 1px solid #374151;
+  border-radius: 16px; overflow: hidden;
+}
+.tl-item.active {
+  background: rgba(255,124,26,0.06);
+  border-color: rgba(255,124,26,0.35);
+}
+.tl-year-wrap {
+  background: #0F172A; padding: 24px 22px;
+  display: flex; align-items: center; justify-content: center;
+  min-width: 110px;
+}
+.tl-year {
+  font-size: 26px; font-weight: 800; color: #FF7C1A;
+  writing-mode: vertical-rl; text-orientation: mixed;
+  letter-spacing: 2px;
+}
+.tl-item.active .tl-year-wrap { background: rgba(255,124,26,0.12); }
+.tl-content { padding: 24px 26px; }
+.tl-label {
+  font-size: 32px; font-weight: 800; color: #F9FAFB; margin-bottom: 6px;
+}
+.tl-desc {
+  font-size: 27px; color: #9CA3AF; line-height: 1.5;
+}
+
+.divider { width: 100%; height: 1px; background: #1F2937; margin-top: auto; padding-top: 16px; margin-bottom: 20px; }
+.footer { display: flex; justify-content: space-between; align-items: center; }
+.brand-logo { font-size: 24px; font-weight: 700; color: #4B5563; }
+.foot-num { font-size: 24px; font-weight: 500; color: #4B5563; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="bg-glow"></div>
+  <div class="safe">
+    <div class="meta">
+      <div class="badge">배경</div>
+    </div>
+    <div class="card-title">중고거래 앱이<br>어떻게 여기까지?</div>
+    <div class="card-body">당근은 동네 중고거래로 출발해, <em>하이퍼로컬 생활 플랫폼</em>으로 진화하며 국내 최대 지역 생활 앱이 됐습니다.</div>
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="tl-year-wrap"><div class="tl-year">2015</div></div>
+        <div class="tl-content">
+          <div class="tl-label">🛍️ 중고거래 시작</div>
+          <div class="tl-desc">동네 기반 C2C 직거래 플랫폼 출발</div>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-year-wrap"><div class="tl-year">2020</div></div>
+        <div class="tl-content">
+          <div class="tl-label">🏘️ 커뮤니티 확장</div>
+          <div class="tl-desc">동네생활·모임 기능 추가, 체류 시간 급증</div>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-year-wrap"><div class="tl-year">2022</div></div>
+        <div class="tl-content">
+          <div class="tl-label">📢 광고 사업 본격화</div>
+          <div class="tl-desc">지역 광고 플랫폼으로 수익화 시동</div>
+        </div>
+      </div>
+      <div class="tl-item active">
+        <div class="tl-year-wrap"><div class="tl-year">2025+</div></div>
+        <div class="tl-content">
+          <div class="tl-label">✅ 수익화 완성</div>
+          <div class="tl-desc">흑자 안착, 구인·부동산·중고차 버티컬 확대</div>
+        </div>
+      </div>
+    </div>
+    <div style="margin-top:auto;">
+      <div class="divider"></div>
+      <div class="footer">
+        <div class="brand-logo">커머스의 모든 것</div>
+        <div class="foot-num">02 / 08</div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css');
+* { margin:0; padding:0; box-sizing:border-box; }
+body, .card {
+  width: 1080px; height: 1350px;
+  background: #111827;
+  font-family: 'Pretendard', 'Noto Sans KR', sans-serif;
+  position: relative; overflow: hidden; color: #F9FAFB;
+}
+.bg-glow {
+  position: absolute; top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  width: 720px; height: 720px;
+  background: radial-gradient(circle, rgba(255,124,26,0.07) 0%, transparent 65%);
+}
+.safe {
+  position: absolute;
+  top: 80px; left: 80px; right: 80px; bottom: 80px;
+  display: flex; flex-direction: column;
+}
+.meta {
+  display: flex; justify-content: space-between; align-items: center;
+  margin-bottom: 28px;
+}
+.badge {
+  background: rgba(255,124,26,0.15); border: 1px solid rgba(255,124,26,0.35);
+  color: #FF9F47; font-size: 28px; font-weight: 700;
+  padding: 10px 24px; border-radius: 100px;
+}
+.card-title {
+  font-size: 60px; font-weight: 900;
+  color: #F9FAFB; line-height: 1.2; margin-bottom: 18px;
+  letter-spacing: -1px;
+}
+.card-body {
+  font-size: 30px; color: #D1D5DB;
+  line-height: 1.7; margin-bottom: 24px;
+}
+.card-body em { color: #FF9F47; font-style: normal; font-weight: 600; }
+
+/* 4단계 플로우 */
+.flow {
+  display: flex; flex-direction: column; gap: 0; flex: 1;
+}
+.flow-step {
+  display: flex; align-items: center; gap: 20px;
+  background: #1F2937; border: 1px solid #374151;
+  border-radius: 18px; padding: 22px 28px;
+}
+.flow-step.highlight {
+  background: rgba(255,124,26,0.07);
+  border-color: rgba(255,124,26,0.3);
+}
+.step-num {
+  width: 56px; height: 56px;
+  background: rgba(255,124,26,0.15); border: 1.5px solid rgba(255,124,26,0.4);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 28px; font-weight: 900; color: #FF7C1A;
+  flex-shrink: 0;
+}
+.step-icon { font-size: 38px; flex-shrink: 0; }
+.step-text {}
+.step-label { font-size: 30px; font-weight: 800; color: #FF9F47; margin-bottom: 4px; }
+.step-desc { font-size: 26px; color: #9CA3AF; line-height: 1.45; }
+
+.arrow-down {
+  text-align: center; font-size: 28px; color: #374151;
+  padding: 6px 0; line-height: 1;
+}
+
+.moat-box {
+  background: rgba(255,124,26,0.08);
+  border-left: 5px solid #FF7C1A;
+  border-radius: 14px;
+  padding: 22px 28px;
+  margin-top: 18px;
+}
+.moat-text { font-size: 29px; font-weight: 700; color: #F9FAFB; line-height: 1.55; }
+.moat-text span { color: #FF7C1A; }
+
+.divider { width: 100%; height: 1px; background: #1F2937; margin-top: auto; margin-bottom: 20px; }
+.footer { display: flex; justify-content: space-between; align-items: center; }
+.brand-logo { font-size: 24px; font-weight: 700; color: #4B5563; }
+.foot-num { font-size: 24px; font-weight: 500; color: #4B5563; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="bg-glow"></div>
+  <div class="safe">
+    <div class="meta">
+      <div class="badge">성장 구조</div>
+    </div>
+    <div class="card-title">선순환이<br>당근 성장을 이끈다</div>
+    <div class="card-body">이용자 접점이 넓어지면 <em>사업자 광고 수요</em>가 생기고, 수익으로 서비스를 키우면 다시 이용자가 모입니다.</div>
+
+    <div class="flow">
+      <div class="flow-step highlight">
+        <div class="step-num">①</div>
+        <span class="step-icon">👥</span>
+        <div class="step-text">
+          <div class="step-label">이용자 접점 확대</div>
+          <div class="step-desc">동네 생활 전반에서 MAU 체류 증가</div>
+        </div>
+      </div>
+      <div class="arrow-down">↓</div>
+      <div class="flow-step">
+        <div class="step-num">②</div>
+        <span class="step-icon">📢</span>
+        <div class="step-text">
+          <div class="step-label">사업자 광고 수요 창출</div>
+          <div class="step-desc">소상공인~대기업 광고 집행 증가</div>
+        </div>
+      </div>
+      <div class="arrow-down">↓</div>
+      <div class="flow-step">
+        <div class="step-num">③</div>
+        <span class="step-icon">💰</span>
+        <div class="step-text">
+          <div class="step-label">광고 수익 발생</div>
+          <div class="step-desc">Q1 영업이익 188억·매출 성장 지속</div>
+        </div>
+      </div>
+      <div class="arrow-down">↓</div>
+      <div class="flow-step">
+        <div class="step-num">④</div>
+        <span class="step-icon">🚀</span>
+        <div class="step-text">
+          <div class="step-label">서비스 재투자 → ① 반복</div>
+          <div class="step-desc">버티컬 확장·기능 고도화로 이용자 재유입</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="moat-box">
+      <div class="moat-text"><span>하이퍼로컬 데이터</span>가 해자(moat)다 — 동네 이용자 없이는 복제 불가</div>
+    </div>
+
+    <div style="margin-top:auto;">
+      <div class="divider"></div>
+      <div class="footer">
+        <div class="brand-logo">커머스의 모든 것</div>
+        <div class="foot-num">06 / 08</div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

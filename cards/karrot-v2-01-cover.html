@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css');
+* { margin:0; padding:0; box-sizing:border-box; }
+body, .card {
+  width: 1080px; height: 1350px;
+  background: #0A0A0A;
+  font-family: 'Pretendard', 'Noto Sans KR', sans-serif;
+  position: relative; overflow: hidden;
+}
+.top-bar {
+  position: absolute; top: 56px; left: 64px; right: 64px;
+  display: flex; justify-content: space-between; align-items: center;
+}
+.card-no { font-size: 28px; font-weight: 800; color: #FF7C1A; letter-spacing: 2px; }
+.brand { font-size: 24px; font-weight: 500; color: #444; }
+.visual-zone {
+  position: absolute; top: 120px; left: 0; right: 0;
+}
+.text-zone {
+  position: absolute; bottom: 56px; left: 160px; right: 160px;
+}
+.eyebrow {
+  font-size: 28px; font-weight: 700; color: #FF7C1A;
+  letter-spacing: 4px; text-transform: uppercase; margin-bottom: 24px;
+}
+.title {
+  font-size: 96px; font-weight: 900; color: #FFFFFF;
+  line-height: 1.1; letter-spacing: -3px; margin-bottom: 28px;
+}
+.title em { color: #FF7C1A; font-style: normal; }
+.subtitle {
+  font-size: 34px; font-weight: 400; color: #888;
+  line-height: 1.6; margin-bottom: 36px;
+}
+.footer {
+  padding-top: 20px; border-top: 1px solid #1A1A1A;
+  display: flex; justify-content: space-between;
+  font-size: 22px; color: #2A2A2A; font-weight: 600; letter-spacing: 1px;
+}
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="top-bar">
+    <span class="card-no">01</span>
+  </div>
+
+  <div class="visual-zone">
+    <svg width="1080" height="600" viewBox="0 0 1080 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <!-- 배경 원 -->
+      <circle cx="540" cy="280" r="260" stroke="#111" stroke-width="1" fill="none"/>
+      <circle cx="540" cy="280" r="180" stroke="#0F0F0F" stroke-width="1" stroke-dasharray="6 12" fill="none"/>
+
+      <!-- 그리드 -->
+      <line x1="60" y1="500" x2="1020" y2="500" stroke="#161616" stroke-width="1.5"/>
+      <line x1="60" y1="400" x2="1020" y2="400" stroke="#111" stroke-width="1" stroke-dasharray="4 10"/>
+      <line x1="60" y1="300" x2="1020" y2="300" stroke="#111" stroke-width="1" stroke-dasharray="4 10"/>
+      <line x1="60" y1="200" x2="1020" y2="200" stroke="#111" stroke-width="1" stroke-dasharray="4 10"/>
+      <line x1="60" y1="100" x2="1020" y2="100" stroke="#111" stroke-width="1" stroke-dasharray="4 10"/>
+
+      <!-- 채움 영역 -->
+      <path d="M 100 480 Q 260 460 380 420 Q 500 375 600 320 Q 700 265 800 200 Q 880 150 980 80 L 980 500 L 100 500 Z"
+            fill="url(#grad1)" opacity="0.1"/>
+
+      <!-- 메인 라인 -->
+      <path d="M 100 480 Q 260 460 380 420 Q 500 375 600 320 Q 700 265 800 200 Q 880 150 980 80"
+            stroke="#FF7C1A" stroke-width="3" fill="none" stroke-linecap="round"/>
+
+      <!-- 포인트 -->
+      <circle cx="380" cy="420" r="8" fill="#0A0A0A" stroke="#FF7C1A" stroke-width="2.5"/>
+      <circle cx="600" cy="320" r="8" fill="#0A0A0A" stroke="#FF7C1A" stroke-width="2.5"/>
+      <circle cx="800" cy="200" r="8" fill="#0A0A0A" stroke="#FF7C1A" stroke-width="2.5"/>
+      <circle cx="980" cy="80" r="12" fill="#FF7C1A"/>
+
+      <!-- 수직 점선 -->
+      <line x1="380" y1="420" x2="380" y2="500" stroke="#1F1F1F" stroke-width="1" stroke-dasharray="4 6"/>
+      <line x1="600" y1="320" x2="600" y2="500" stroke="#1F1F1F" stroke-width="1" stroke-dasharray="4 6"/>
+      <line x1="800" y1="200" x2="800" y2="500" stroke="#1F1F1F" stroke-width="1" stroke-dasharray="4 6"/>
+      <line x1="980" y1="80" x2="980" y2="500" stroke="#2A2A2A" stroke-width="1" stroke-dasharray="4 6"/>
+
+      <!-- X 레이블 -->
+      <text x="380" y="530" font-size="24" fill="#2A2A2A" font-family="Pretendard" text-anchor="middle" font-weight="500">2023</text>
+      <text x="600" y="530" font-size="24" fill="#2A2A2A" font-family="Pretendard" text-anchor="middle" font-weight="500">2024</text>
+      <text x="800" y="530" font-size="24" fill="#2A2A2A" font-family="Pretendard" text-anchor="middle" font-weight="500">2025</text>
+      <text x="980" y="530" font-size="24" fill="#FF7C1A" font-family="Pretendard" text-anchor="middle" font-weight="800">2026 Q1</text>
+
+      <!-- 말풍선 -->
+      <line x1="912" y1="78" x2="968" y2="80" stroke="rgba(255,124,26,0.4)" stroke-width="1.5" stroke-dasharray="4 6"/>
+      <rect x="700" y="55" width="210" height="46" rx="6" fill="rgba(255,124,26,0.18)" stroke="rgba(255,124,26,0.55)" stroke-width="1.5"/>
+      <text x="805" y="84" font-size="24" fill="#FF7C1A" font-family="Pretendard" font-weight="800" text-anchor="middle">+43% YoY</text>
+
+      <!-- Y 레이블 -->
+      <text x="48" y="505" font-size="20" fill="#1E1E1E" font-family="Pretendard" text-anchor="end">0</text>
+      <text x="48" y="305" font-size="20" fill="#1E1E1E" font-family="Pretendard" text-anchor="end">1,000억</text>
+      <text x="48" y="105" font-size="20" fill="#1E1E1E" font-family="Pretendard" text-anchor="end">2,700억</text>
+
+      <defs>
+        <linearGradient id="grad1" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#FF7C1A"/>
+          <stop offset="100%" stop-color="#FF7C1A" stop-opacity="0"/>
+        </linearGradient>
+      </defs>
+    </svg>
+  </div>
+
+  <div class="text-zone">
+    <div class="eyebrow">당근 실적 분석 2025–26</div>
+    <div class="title">당근이<br>드디어 <em>흑자다</em></div>
+    <div class="subtitle">중고거래 앱의 수익화 완성<br>2025년 매출 2,707억원</div>
+    <div class="footer">
+      <span>커머스의 모든 것</span>
+      <span>01 / 08</span>
+    </div>
+  </div>
+</div>
+</body>
+</html>

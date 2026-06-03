@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css');
+* { margin:0; padding:0; box-sizing:border-box; }
+body, .card {
+  width: 1080px; height: 1350px;
+  background: #0A0A0A;
+  font-family: 'Pretendard', 'Noto Sans KR', sans-serif;
+  position: relative; overflow: hidden; color: #FFFFFF;
+}
+.top-bar { position: absolute; top: 56px; left: 64px; right: 64px; display: flex; justify-content: space-between; align-items: center; }
+.card-no { font-size: 28px; font-weight: 800; color: #FF7C1A; letter-spacing: 2px; }
+.brand { font-size: 24px; font-weight: 500; color: #444; }
+.visual-zone { position: absolute; top: 80px; left: 0; right: 0; }
+.text-zone { position: absolute; bottom: 56px; left: 64px; right: 64px; }
+.eyebrow { font-size: 28px; font-weight: 700; color: #FF7C1A; letter-spacing: 4px; text-transform: uppercase; margin-bottom: 20px; }
+.title { font-size: 80px; font-weight: 900; color: #FFFFFF; line-height: 1.1; letter-spacing: -2px; margin-bottom: 24px; }
+.title em { color: #FF7C1A; font-style: normal; }
+.subtitle { font-size: 34px; font-weight: 400; color: #888; line-height: 1.6; margin-bottom: 32px; }
+.footer { padding-top: 20px; border-top: 1px solid #1A1A1A; display: flex; justify-content: space-between; font-size: 22px; color: #2A2A2A; font-weight: 600; letter-spacing: 1px; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="top-bar">
+    <span class="card-no">04</span>
+  </div>
+
+  <div class="visual-zone">
+    <svg width="1080" height="750" viewBox="0 0 1080 750" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <g transform="translate(0, 120)">
+      <!-- 배경 동심원 (레이더 효과) -->
+      <circle cx="540" cy="290" r="260" stroke="#0E0E0E" stroke-width="1.5"/>
+      <circle cx="540" cy="290" r="200" stroke="#101010" stroke-width="1.5" stroke-dasharray="5 10"/>
+      <circle cx="540" cy="290" r="140" stroke="#121212" stroke-width="1.5" stroke-dasharray="4 8"/>
+      <circle cx="540" cy="290" r="80" stroke="#151515" stroke-width="1.5" stroke-dasharray="3 6"/>
+
+      <!-- 십자 선 -->
+      <line x1="540" y1="30" x2="540" y2="550" stroke="#0E0E0E" stroke-width="1"/>
+      <line x1="280" y1="290" x2="800" y2="290" stroke="#0E0E0E" stroke-width="1"/>
+
+      <!-- 광고주 점들 (소상공인) -->
+      <circle cx="380" cy="180" r="7" fill="#2A2A2A" stroke="#333" stroke-width="1.5"/>
+      <circle cx="320" cy="340" r="7" fill="#2A2A2A" stroke="#333" stroke-width="1.5"/>
+      <circle cx="440" cy="440" r="7" fill="#2A2A2A" stroke="#333" stroke-width="1.5"/>
+      <circle cx="660" cy="160" r="7" fill="#2A2A2A" stroke="#333" stroke-width="1.5"/>
+      <circle cx="720" cy="380" r="7" fill="#2A2A2A" stroke="#333" stroke-width="1.5"/>
+      <circle cx="600" cy="460" r="7" fill="#2A2A2A" stroke="#333" stroke-width="1.5"/>
+      <circle cx="280" cy="250" r="5" fill="#1E1E1E" stroke="#282828" stroke-width="1"/>
+      <circle cx="760" cy="220" r="5" fill="#1E1E1E" stroke="#282828" stroke-width="1"/>
+      <circle cx="500" cy="500" r="5" fill="#1E1E1E" stroke="#282828" stroke-width="1"/>
+      <!-- 하단 확장 데이터 포인트 -->
+      <circle cx="460" cy="490" r="5" fill="#1C1C1C" stroke="#262626" stroke-width="1"/>
+      <circle cx="630" cy="510" r="4" fill="#1A1A1A" stroke="#242424" stroke-width="1"/>
+      <circle cx="360" cy="530" r="4" fill="#191919" stroke="#232323" stroke-width="1"/>
+      <circle cx="700" cy="545" r="4" fill="#181818" stroke="#222" stroke-width="1"/>
+      <circle cx="540" cy="565" r="5" fill="#1C1C1C" stroke="#262626" stroke-width="1"/>
+      <circle cx="420" cy="580" r="3" fill="#161616" stroke="#1F1F1F" stroke-width="1"/>
+      <circle cx="660" cy="590" r="3" fill="#161616" stroke="#1F1F1F" stroke-width="1"/>
+      <line x1="540" y1="290" x2="460" y2="490" stroke="#181818" stroke-width="1" stroke-dasharray="3 10"/>
+      <line x1="540" y1="290" x2="630" y2="510" stroke="#181818" stroke-width="1" stroke-dasharray="3 10"/>
+
+      <!-- 연결선 (점선) -->
+      <line x1="540" y1="290" x2="380" y2="180" stroke="#1A1A1A" stroke-width="1" stroke-dasharray="4 8"/>
+      <line x1="540" y1="290" x2="320" y2="340" stroke="#1A1A1A" stroke-width="1" stroke-dasharray="4 8"/>
+      <line x1="540" y1="290" x2="660" y2="160" stroke="#1A1A1A" stroke-width="1" stroke-dasharray="4 8"/>
+      <line x1="540" y1="290" x2="720" y2="380" stroke="#1A1A1A" stroke-width="1" stroke-dasharray="4 8"/>
+
+      <!-- 중심 로케이션 핀 -->
+      <!-- 핀 몸통 -->
+      <path d="M 540 190 C 540 190 600 220 600 270 C 600 310 575 340 540 375 C 505 340 480 310 480 270 C 480 220 540 190 540 190 Z"
+            fill="#0A0A0A" stroke="#FF7C1A" stroke-width="3"/>
+      <!-- 핀 내부 원 -->
+      <circle cx="540" cy="268" r="22" fill="#FF7C1A"/>
+      <!-- 핀 펄스 -->
+      <circle cx="540" cy="375" r="6" fill="#FF7C1A"/>
+      <circle cx="540" cy="375" r="12" fill="none" stroke="#FF7C1A" stroke-width="1.5" opacity="0.4"/>
+      <circle cx="540" cy="375" r="20" fill="none" stroke="#FF7C1A" stroke-width="1" opacity="0.2"/>
+
+      <!-- 레이블 -->
+      <rect x="254" y="148" width="104" height="36" rx="5" fill="#111"/>
+      <text x="306" y="172" font-size="20" fill="#555" font-family="Pretendard" font-weight="600" text-anchor="middle">소상공인</text>
+
+      <rect x="648" y="126" width="104" height="36" rx="5" fill="#111"/>
+      <text x="700" y="150" font-size="20" fill="#555" font-family="Pretendard" font-weight="600" text-anchor="middle">프랜차이즈</text>
+
+      <rect x="692" y="354" width="96" height="36" rx="5" fill="#111"/>
+      <text x="740" y="378" font-size="20" fill="#555" font-family="Pretendard" font-weight="600" text-anchor="middle">대기업</text>
+
+      <rect x="250" y="354" width="96" height="36" rx="5" fill="#111"/>
+      <text x="298" y="378" font-size="20" fill="#555" font-family="Pretendard" font-weight="600" text-anchor="middle">버티컬</text>
+      </g>
+    </svg>
+  </div>
+
+  <div class="text-zone">
+    <div class="eyebrow">수익 구조</div>
+    <div class="title">광고가<br><em>당근을 살렸다</em></div>
+    <div class="subtitle">동네 데이터 기반 — 모든 광고주가 몰린다</div>
+    <div class="footer">
+      <span>커머스의 모든 것</span>
+      <span>04 / 08</span>
+    </div>
+  </div>
+</div>
+</body>
+</html>

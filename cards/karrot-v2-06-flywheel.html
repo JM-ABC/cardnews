@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css');
+* { margin:0; padding:0; box-sizing:border-box; }
+body, .card {
+  width: 1080px; height: 1350px;
+  background: #0A0A0A;
+  font-family: 'Pretendard', 'Noto Sans KR', sans-serif;
+  position: relative; overflow: hidden; color: #FFFFFF;
+}
+.top-bar { position: absolute; top: 56px; left: 64px; right: 64px; display: flex; justify-content: space-between; }
+.card-no { font-size: 28px; font-weight: 800; color: #FF7C1A; letter-spacing: 2px; }
+.brand { font-size: 24px; font-weight: 500; color: #444; }
+.visual-zone { position: absolute; top: 120px; left: 0; right: 0; }
+.text-zone { position: absolute; bottom: 56px; left: 64px; right: 64px; }
+.eyebrow { font-size: 28px; font-weight: 700; color: #FF7C1A; letter-spacing: 4px; text-transform: uppercase; margin-bottom: 20px; }
+.title { font-size: 80px; font-weight: 900; color: #FFFFFF; line-height: 1.1; letter-spacing: -2px; margin-bottom: 24px; }
+.title em { color: #FF7C1A; font-style: normal; }
+.subtitle { font-size: 34px; font-weight: 400; color: #888; line-height: 1.6; margin-bottom: 32px; }
+.footer { padding-top: 20px; border-top: 1px solid #1A1A1A; display: flex; justify-content: space-between; font-size: 22px; color: #2A2A2A; font-weight: 600; letter-spacing: 1px; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="top-bar">
+    <span class="card-no">06</span>
+  </div>
+
+  <div class="visual-zone">
+    <svg width="1080" height="620" viewBox="0 0 1080 620" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <!-- 배경 원 (가이드) -->
+      <circle cx="540" cy="300" r="220" stroke="#111" stroke-width="1.5"/>
+      <circle cx="540" cy="300" r="130" stroke="#0E0E0E" stroke-width="1" stroke-dasharray="5 8"/>
+
+      <!-- 순환 호 (시계 방향 4개 구간) -->
+      <!-- 상단 호: 12→3시 (이용자→광고수요) -->
+      <path d="M 540 80 A 220 220 0 0 1 760 300" stroke="#FF7C1A" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.9"/>
+      <!-- 우측 호: 3→6시 (광고수요→수익) -->
+      <path d="M 760 300 A 220 220 0 0 1 540 520" stroke="#FF7C1A" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.7"/>
+      <!-- 하단 호: 6→9시 (수익→재투자) -->
+      <path d="M 540 520 A 220 220 0 0 1 320 300" stroke="#FF7C1A" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.5"/>
+      <!-- 좌측 호: 9→12시 (재투자→이용자) -->
+      <path d="M 320 300 A 220 220 0 0 1 540 80" stroke="#FF7C1A" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.3"/>
+
+      <!-- 화살표 (각 호 끝점) -->
+      <polygon points="760,296 772,310 748,312" fill="#FF7C1A" opacity="0.9"/>
+      <polygon points="544,520 530,508 556,506" fill="#FF7C1A" opacity="0.7"/>
+      <polygon points="320,304 308,290 332,288" fill="#FF7C1A" opacity="0.5"/>
+      <polygon points="536,80 550,92 524,94" fill="#FF7C1A" opacity="0.3"/>
+
+      <!-- 4개 노드 레이블 카드 -->
+      <!-- 상: 이용자 접점 (12시) -->
+      <rect x="400" y="24" width="280" height="80" rx="8" fill="#111" stroke="#1E1E1E" stroke-width="1.5"/>
+      <text x="540" y="58" font-size="26" fill="#FFFFFF" font-family="Pretendard" font-weight="800" text-anchor="middle">이용자 접점</text>
+      <text x="540" y="86" font-size="20" fill="#555" font-family="Pretendard" font-weight="500" text-anchor="middle">MAU 성장 · 체류 증가</text>
+
+      <!-- 우: 광고 수요 (3시) -->
+      <rect x="796" y="250" width="244" height="80" rx="8" fill="#111" stroke="#1E1E1E" stroke-width="1.5"/>
+      <text x="918" y="284" font-size="26" fill="#FFFFFF" font-family="Pretendard" font-weight="800" text-anchor="middle">광고 수요</text>
+      <text x="918" y="312" font-size="20" fill="#555" font-family="Pretendard" font-weight="500" text-anchor="middle">사업자 광고 집행</text>
+
+      <!-- 하: 수익 발생 (6시) -->
+      <rect x="400" y="520" width="280" height="80" rx="8" fill="#111" stroke="#1E1E1E" stroke-width="1.5"/>
+      <text x="540" y="554" font-size="26" fill="#FFFFFF" font-family="Pretendard" font-weight="800" text-anchor="middle">수익 발생</text>
+      <text x="540" y="582" font-size="20" fill="#555" font-family="Pretendard" font-weight="500" text-anchor="middle">영업이익 개선</text>
+
+      <!-- 좌: 서비스 재투자 (9시) -->
+      <rect x="40" y="250" width="244" height="80" rx="8" fill="#111" stroke="#1E1E1E" stroke-width="1.5"/>
+      <text x="162" y="284" font-size="26" fill="#FFFFFF" font-family="Pretendard" font-weight="800" text-anchor="middle">서비스 투자</text>
+      <text x="162" y="312" font-size="20" fill="#555" font-family="Pretendard" font-weight="500" text-anchor="middle">버티컬 · 기능 확장</text>
+
+      <!-- 중앙 텍스트 -->
+      <text x="540" y="294" font-size="34" fill="#222" font-family="Pretendard" font-weight="900" text-anchor="middle">선순환</text>
+      <text x="540" y="326" font-size="22" fill="#1A1A1A" font-family="Pretendard" font-weight="600" text-anchor="middle">FLYWHEEL</text>
+
+      <!-- 중앙 점 -->
+      <circle cx="540" cy="300" r="6" fill="#222"/>
+    </svg>
+  </div>
+
+  <div class="text-zone">
+    <div class="eyebrow">성장 구조</div>
+    <div class="title">선순환이<br><em>성장을 이끈다</em></div>
+    <div class="subtitle">하이퍼로컬 데이터 — 복제 불가 해자</div>
+    <div class="footer">
+      <span>커머스의 모든 것</span>
+      <span>06 / 08</span>
+    </div>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css');
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body, .card {
+  width: 1080px; height: 1350px;
+  background: #111827;
+  font-family: 'Pretendard', 'Noto Sans KR', sans-serif;
+  position: relative; overflow: hidden;
+}
+
+.bg-glow {
+  position: absolute; bottom: -200px; right: -200px;
+  width: 750px; height: 750px;
+  background: radial-gradient(circle, rgba(255,124,26,0.22) 0%, transparent 65%);
+}
+.bg-glow2 {
+  position: absolute; top: -120px; left: -120px;
+  width: 450px; height: 450px;
+  background: radial-gradient(circle, rgba(255,124,26,0.09) 0%, transparent 65%);
+}
+.bg-dots {
+  position: absolute; top: 0; left: 0; right: 0; bottom: 0;
+  background-image: radial-gradient(rgba(255,124,26,0.05) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+
+.safe {
+  position: absolute;
+  top: 80px; left: 160px; right: 160px; bottom: 80px;
+  display: flex; flex-direction: column;
+}
+
+.brand {
+  font-size: 28px; font-weight: 600;
+  color: #6B7280; letter-spacing: 1px;
+  margin-bottom: 36px;
+}
+
+.main {
+  flex: 1; display: flex; flex-direction: column; justify-content: center;
+  padding-bottom: 60px;
+}
+
+.eyebrow {
+  display: inline-block;
+  background: rgba(255,124,26,0.14);
+  border: 1px solid rgba(255,124,26,0.35);
+  color: #FF9F47;
+  font-size: 29px; font-weight: 700;
+  padding: 12px 28px; border-radius: 100px;
+  margin-bottom: 50px; width: fit-content;
+}
+
+.cover-title {
+  font-size: 76px; font-weight: 900;
+  color: #F9FAFB; line-height: 1.18;
+  margin-bottom: 44px;
+  letter-spacing: -1px;
+}
+.cover-title em {
+  color: #FF7C1A; font-style: normal;
+}
+
+.cover-sub {
+  font-size: 34px; font-weight: 400;
+  color: #9CA3AF; line-height: 1.7;
+}
+.pill {
+  display: inline-block;
+  background: rgba(255,124,26,0.13);
+  border-radius: 8px;
+  padding: 2px 14px;
+  color: #FF9F47; font-weight: 700;
+}
+
+.divider {
+  width: 100%; height: 1px;
+  background: #1F2937; margin-bottom: 24px;
+}
+.footer {
+  display: flex; justify-content: space-between; align-items: center;
+}
+.brand-logo {
+  font-size: 26px; font-weight: 700;
+  color: #4B5563; letter-spacing: 1px;
+}
+.card-num {
+  font-size: 26px; font-weight: 500;
+  color: #4B5563; letter-spacing: 1px;
+}
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="bg-dots"></div>
+  <div class="bg-glow"></div>
+  <div class="bg-glow2"></div>
+  <div class="safe">
+    <div class="brand">이커머스 인사이트</div>
+    <div class="main">
+      <div class="eyebrow">📊 당근 실적 분석 2025–26</div>
+      <div class="cover-title">당근이 드디어<br><em>흑자다</em></div>
+      <div class="cover-sub">
+        중고거래 앱의 수익화 완성<br>
+        2025년 매출 <span class="pill">2,707억원 (+43%)</span>
+      </div>
+    </div>
+    <div>
+      <div class="divider"></div>
+      <div class="footer">
+        <div class="brand-logo">커머스의 모든 것</div>
+        <div class="card-num">01 / 08</div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

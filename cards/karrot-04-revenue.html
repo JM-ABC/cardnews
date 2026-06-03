@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css');
+* { margin:0; padding:0; box-sizing:border-box; }
+body, .card {
+  width: 1080px; height: 1350px;
+  background: #111827;
+  font-family: 'Pretendard', 'Noto Sans KR', sans-serif;
+  position: relative; overflow: hidden; color: #F9FAFB;
+}
+.bg-glow {
+  position: absolute; top: -120px; left: -120px;
+  width: 480px; height: 480px;
+  background: radial-gradient(circle, rgba(255,124,26,0.1) 0%, transparent 65%);
+}
+.safe {
+  position: absolute;
+  top: 80px; left: 80px; right: 80px; bottom: 80px;
+  display: flex; flex-direction: column;
+}
+.meta {
+  display: flex; justify-content: space-between; align-items: center;
+  margin-bottom: 32px;
+}
+.badge {
+  background: rgba(255,124,26,0.15); border: 1px solid rgba(255,124,26,0.35);
+  color: #FF9F47; font-size: 28px; font-weight: 700;
+  padding: 10px 24px; border-radius: 100px;
+}
+.card-title {
+  font-size: 64px; font-weight: 900;
+  color: #F9FAFB; line-height: 1.2; margin-bottom: 22px;
+  letter-spacing: -1px;
+}
+.card-body {
+  font-size: 32px; color: #D1D5DB;
+  line-height: 1.75; margin-bottom: 28px;
+}
+.card-body em { color: #FF9F47; font-style: normal; font-weight: 600; }
+.card-body strong { color: #F9FAFB; font-weight: 700; }
+
+.revenue-hero {
+  background: rgba(255,124,26,0.07);
+  border: 1px solid rgba(255,124,26,0.3);
+  border-radius: 20px; padding: 32px 36px;
+  margin-bottom: 20px;
+  display: flex; align-items: center; gap: 24px;
+}
+.revenue-icon { font-size: 60px; flex-shrink: 0; }
+.revenue-text {}
+.revenue-label { font-size: 34px; font-weight: 900; color: #FF7C1A; margin-bottom: 8px; }
+.revenue-desc { font-size: 28px; color: #D1D5DB; line-height: 1.55; }
+
+.item-list {
+  display: flex; flex-direction: column; gap: 16px; flex: 1;
+}
+.item {
+  display: flex; align-items: center; gap: 22px;
+  background: #1F2937; border: 1px solid #374151;
+  border-radius: 18px; padding: 26px 28px;
+}
+.item-icon { font-size: 44px; flex-shrink: 0; }
+.item-label { font-size: 32px; font-weight: 700; color: #FF9F47; margin-bottom: 5px; }
+.item-desc { font-size: 27px; color: #9CA3AF; line-height: 1.5; }
+
+.divider { width: 100%; height: 1px; background: #1F2937; margin-top: auto; margin-bottom: 20px; }
+.footer { display: flex; justify-content: space-between; align-items: center; }
+.brand-logo { font-size: 24px; font-weight: 700; color: #4B5563; }
+.foot-num { font-size: 24px; font-weight: 500; color: #4B5563; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="bg-glow"></div>
+  <div class="safe">
+    <div class="meta">
+      <div class="badge">수익 구조</div>
+    </div>
+    <div class="card-title">광고가<br>당근을 먹여살린다</div>
+    <div class="card-body">이용자의 <em>동네 생활 데이터</em>를 기반으로 정밀한 타겟 광고가 가능해졌습니다. <strong>지역 광고가 핵심 수익원</strong>입니다.</div>
+
+    <div class="revenue-hero">
+      <div class="revenue-icon">📍</div>
+      <div class="revenue-text">
+        <div class="revenue-label">하이퍼로컬 광고 플랫폼</div>
+        <div class="revenue-desc">소상공인부터 대기업 프랜차이즈까지<br>동네 기반 초정밀 타겟 광고</div>
+      </div>
+    </div>
+
+    <div class="item-list">
+      <div class="item">
+        <span class="item-icon">🏪</span>
+        <div>
+          <div class="item-label">소상공인 광고</div>
+          <div class="item-desc">반경 내 이용자 집중 타겟팅으로 유입 극대화</div>
+        </div>
+      </div>
+      <div class="item">
+        <span class="item-icon">🏢</span>
+        <div>
+          <div class="item-label">프랜차이즈 광고</div>
+          <div class="item-desc">지역 매장별 개인화 프로모션 집행</div>
+        </div>
+      </div>
+      <div class="item">
+        <span class="item-icon">🎯</span>
+        <div>
+          <div class="item-label">버티컬 카테고리 광고</div>
+          <div class="item-desc">구인구직·부동산·중고차 전용 광고 지면</div>
+        </div>
+      </div>
+    </div>
+
+    <div style="margin-top:auto;">
+      <div class="divider"></div>
+      <div class="footer">
+        <div class="brand-logo">커머스의 모든 것</div>
+        <div class="foot-num">04 / 08</div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

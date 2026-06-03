@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css');
+* { margin:0; padding:0; box-sizing:border-box; }
+body, .card {
+  width: 1080px; height: 1350px;
+  background: #111827;
+  font-family: 'Pretendard', 'Noto Sans KR', sans-serif;
+  position: relative; overflow: hidden; color: #F9FAFB;
+}
+.bg-glow {
+  position: absolute; bottom: -160px; left: -160px;
+  width: 540px; height: 540px;
+  background: radial-gradient(circle, rgba(255,124,26,0.12) 0%, transparent 65%);
+}
+.safe {
+  position: absolute;
+  top: 80px; left: 80px; right: 80px; bottom: 80px;
+  display: flex; flex-direction: column;
+}
+.meta {
+  display: flex; justify-content: space-between; align-items: center;
+  margin-bottom: 30px;
+}
+.badge {
+  background: rgba(255,124,26,0.15); border: 1px solid rgba(255,124,26,0.35);
+  color: #FF9F47; font-size: 28px; font-weight: 700;
+  padding: 10px 24px; border-radius: 100px;
+}
+.card-title {
+  font-size: 64px; font-weight: 900;
+  color: #F9FAFB; line-height: 1.2; margin-bottom: 20px;
+  letter-spacing: -1px;
+}
+.card-body {
+  font-size: 32px; color: #D1D5DB;
+  line-height: 1.75; margin-bottom: 28px;
+}
+.card-body em { color: #FF9F47; font-style: normal; font-weight: 600; }
+
+.service-grid {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 16px; flex: 1;
+}
+.svc {
+  background: #1F2937; border: 1px solid #374151;
+  border-radius: 20px; padding: 32px 28px;
+  display: flex; flex-direction: column; gap: 10px;
+}
+.svc-icon { font-size: 50px; }
+.svc-label { font-size: 34px; font-weight: 800; color: #FF9F47; }
+.svc-desc { font-size: 27px; color: #9CA3AF; line-height: 1.5; flex: 1; }
+.svc-tag {
+  display: inline-block; width: fit-content;
+  background: rgba(255,124,26,0.12); border-radius: 8px;
+  font-size: 23px; font-weight: 700; color: #FF7C1A;
+  padding: 5px 14px; margin-top: 4px;
+}
+
+.divider { width: 100%; height: 1px; background: #1F2937; margin-top: auto; margin-bottom: 20px; }
+.footer { display: flex; justify-content: space-between; align-items: center; }
+.brand-logo { font-size: 24px; font-weight: 700; color: #4B5563; }
+.foot-num { font-size: 24px; font-weight: 500; color: #4B5563; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="bg-glow"></div>
+  <div class="safe">
+    <div class="meta">
+      <div class="badge">서비스 확장</div>
+    </div>
+    <div class="card-title">거래를 넘어<br>지역 생활 플랫폼으로</div>
+    <div class="card-body">거래에서 생긴 접점이 <em>지역 생활 전반</em>으로 확장됐습니다. 각 서비스가 새 광고 수요를 만들어냅니다.</div>
+    <div class="service-grid">
+      <div class="svc">
+        <div class="svc-icon">💼</div>
+        <div class="svc-label">구인구직</div>
+        <div class="svc-desc">알바·일자리<br>동네 매칭</div>
+        <div class="svc-tag">채용 광고</div>
+      </div>
+      <div class="svc">
+        <div class="svc-icon">🏠</div>
+        <div class="svc-label">부동산</div>
+        <div class="svc-desc">동네 매물<br>직거래</div>
+        <div class="svc-tag">부동산 광고</div>
+      </div>
+      <div class="svc">
+        <div class="svc-icon">🚗</div>
+        <div class="svc-label">중고차</div>
+        <div class="svc-desc">지역 기반<br>차량 거래</div>
+        <div class="svc-tag">자동차 광고</div>
+      </div>
+      <div class="svc">
+        <div class="svc-icon">💳</div>
+        <div class="svc-label">당근페이</div>
+        <div class="svc-desc">거래 결제·<br>송금 인프라</div>
+        <div class="svc-tag">결제 플랫폼</div>
+      </div>
+    </div>
+    <div style="margin-top:auto;">
+      <div class="divider"></div>
+      <div class="footer">
+        <div class="brand-logo">커머스의 모든 것</div>
+        <div class="foot-num">05 / 08</div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

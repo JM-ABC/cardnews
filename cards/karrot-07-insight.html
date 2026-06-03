@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css');
+* { margin:0; padding:0; box-sizing:border-box; }
+body, .card {
+  width: 1080px; height: 1350px;
+  background: #111827;
+  font-family: 'Pretendard', 'Noto Sans KR', sans-serif;
+  position: relative; overflow: hidden; color: #F9FAFB;
+}
+.bg-glow {
+  position: absolute; bottom: -120px; right: -120px;
+  width: 500px; height: 500px;
+  background: radial-gradient(circle, rgba(255,124,26,0.13) 0%, transparent 65%);
+}
+.safe {
+  position: absolute;
+  top: 80px; left: 80px; right: 80px; bottom: 80px;
+  display: flex; flex-direction: column;
+}
+.meta {
+  display: flex; justify-content: space-between; align-items: center;
+  margin-bottom: 32px;
+}
+.badge {
+  background: rgba(255,124,26,0.15); border: 1px solid rgba(255,124,26,0.35);
+  color: #FF9F47; font-size: 28px; font-weight: 700;
+  padding: 10px 24px; border-radius: 100px;
+}
+.card-title {
+  font-size: 64px; font-weight: 900;
+  color: #F9FAFB; line-height: 1.2; margin-bottom: 20px;
+  letter-spacing: -1px;
+}
+.card-body {
+  font-size: 32px; color: #D1D5DB;
+  line-height: 1.75; margin-bottom: 28px;
+}
+.card-body em { color: #FF9F47; font-style: normal; font-weight: 600; }
+
+.insight-list {
+  display: flex; flex-direction: column; gap: 18px; flex: 1;
+}
+.insight-item {
+  background: #1F2937; border: 1px solid #374151;
+  border-radius: 18px; padding: 26px 28px;
+}
+.insight-top {
+  display: flex; align-items: center; gap: 16px; margin-bottom: 10px;
+}
+.insight-icon { font-size: 40px; flex-shrink: 0; }
+.insight-label { font-size: 32px; font-weight: 800; color: #FF9F47; }
+.insight-desc { font-size: 27px; color: #D1D5DB; line-height: 1.6; }
+.insight-tip {
+  display: inline-block; margin-top: 10px;
+  background: rgba(255,124,26,0.1); border-radius: 8px;
+  font-size: 23px; color: #FF9F47; font-weight: 600;
+  padding: 5px 14px;
+}
+
+.divider { width: 100%; height: 1px; background: #1F2937; margin-top: auto; margin-bottom: 20px; }
+.footer { display: flex; justify-content: space-between; align-items: center; }
+.brand-logo { font-size: 24px; font-weight: 700; color: #4B5563; }
+.foot-num { font-size: 24px; font-weight: 500; color: #4B5563; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="bg-glow"></div>
+  <div class="safe">
+    <div class="meta">
+      <div class="badge">커머스 인사이트</div>
+    </div>
+    <div class="card-title">브랜드는<br>무엇을 봐야 하나</div>
+    <div class="card-body">당근의 성장은 <em>'동네'가 진짜 구매 전장</em>임을 증명합니다. 브랜드에게는 세 가지 기회가 있습니다.</div>
+    <div class="insight-list">
+      <div class="insight-item">
+        <div class="insight-top">
+          <span class="insight-icon">📍</span>
+          <div class="insight-label">로컬 광고 기회</div>
+        </div>
+        <div class="insight-desc">소비자 거주지 반경 타겟 마케팅. 오프라인 매장과 연계한 <strong style="color:#F9FAFB;">O2O 전환 효율</strong>이 높습니다.</div>
+        <div class="insight-tip">→ 지역 타겟 광고 테스트해보기</div>
+      </div>
+      <div class="insight-item">
+        <div class="insight-top">
+          <span class="insight-icon">🔄</span>
+          <div class="insight-label">C2B 리커머스 채널</div>
+        </div>
+        <div class="insight-desc">중고 역매입으로 <strong style="color:#F9FAFB;">순환 경제</strong>에 참여. 브랜드 공식 셀링 채널로도 활용 가능합니다.</div>
+        <div class="insight-tip">→ 공식 중고 매입 프로그램 운영</div>
+      </div>
+      <div class="insight-item">
+        <div class="insight-top">
+          <span class="insight-icon">👥</span>
+          <div class="insight-label">커뮤니티 바이럴</div>
+        </div>
+        <div class="insight-desc">동네 주민 간 실구매자 후기가 <strong style="color:#F9FAFB;">진성 입소문</strong>으로 연결됩니다.</div>
+        <div class="insight-tip">→ 동네 커뮤니티 마케팅 연계</div>
+      </div>
+    </div>
+    <div style="margin-top:auto;">
+      <div class="divider"></div>
+      <div class="footer">
+        <div class="brand-logo">커머스의 모든 것</div>
+        <div class="foot-num">07 / 08</div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css');
+* { margin:0; padding:0; box-sizing:border-box; }
+body, .card {
+  width: 1080px; height: 1350px;
+  background: #0A0A0A;
+  font-family: 'Pretendard', 'Noto Sans KR', sans-serif;
+  position: relative; overflow: hidden; color: #FFFFFF;
+  display: flex; flex-direction: column;
+}
+.top-bar {
+  padding: 56px 64px 0;
+  display: flex; justify-content: space-between; flex-shrink: 0;
+}
+.card-no { font-size: 28px; font-weight: 800; color: #FF7C1A; letter-spacing: 2px; }
+.brand { font-size: 24px; font-weight: 500; color: #444; }
+
+/* 배경 장식 텍스트 */
+.bg-deco {
+  position: absolute;
+  top: 80px; right: -20px;
+  font-size: 260px; font-weight: 900;
+  color: #0F0F0F; letter-spacing: -10px;
+  line-height: 1; pointer-events: none;
+  user-select: none;
+}
+
+.header-zone {
+  padding: 48px 64px 44px;
+  border-bottom: 1px solid #161616;
+  flex-shrink: 0;
+}
+.eyebrow { font-size: 28px; font-weight: 700; color: #FF7C1A; letter-spacing: 4px; text-transform: uppercase; margin-bottom: 16px; }
+.title { font-size: 80px; font-weight: 900; color: #FFFFFF; line-height: 1.1; letter-spacing: -2px; }
+.title em { color: #FF7C1A; font-style: normal; }
+
+/* 인사이트 리스트 */
+.insights { flex: 1; padding: 0 64px; display: flex; flex-direction: column; justify-content: space-around; gap: 0; }
+.insight-item { padding: 28px 0; border-bottom: 1px solid #111; }
+.insight-item:last-child { border-bottom: none; }
+.ins-num { font-size: 26px; font-weight: 800; color: #FF7C1A; letter-spacing: 2px; margin-bottom: 12px; }
+.ins-title { font-size: 44px; font-weight: 900; color: #FFFFFF; margin-bottom: 10px; line-height: 1.2; }
+.ins-desc { font-size: 30px; font-weight: 400; color: #888; line-height: 1.5; }
+
+.footer {
+  padding: 20px 64px 56px;
+  border-top: 1px solid #1A1A1A;
+  display: flex; justify-content: space-between;
+  font-size: 22px; color: #2A2A2A; font-weight: 600; letter-spacing: 1px;
+  flex-shrink: 0;
+}
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="bg-deco">→</div>
+
+  <div class="top-bar">
+    <span class="card-no">07</span>
+  </div>
+
+  <div class="header-zone">
+    <div class="eyebrow">커머스 인사이트</div>
+    <div class="title">브랜드에게<br><em>세 가지 기회</em></div>
+  </div>
+
+  <div class="insights">
+    <div class="insight-item">
+      <div class="ins-num">01 —</div>
+      <div class="ins-title">로컬 광고</div>
+      <div class="ins-desc">거주지 반경 타겟팅 — O2O 전환이 가장 쉬운 채널</div>
+    </div>
+    <div class="insight-item">
+      <div class="ins-num">02 —</div>
+      <div class="ins-title">C2B 리커머스</div>
+      <div class="ins-desc">중고 역매입 — 순환 경제 참여 + 공식 셀링 채널</div>
+    </div>
+    <div class="insight-item">
+      <div class="ins-num">03 —</div>
+      <div class="ins-title">커뮤니티 바이럴</div>
+      <div class="ins-desc">실구매자 진성 후기 — 광고보다 신뢰도 높다</div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span>커머스의 모든 것</span>
+    <span>07 / 08</span>
+  </div>
+</div>
+</body>
+</html>

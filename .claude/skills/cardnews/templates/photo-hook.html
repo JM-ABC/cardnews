@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<!--
+  포토 훅 커버 — Black Edition 01번 애드온.
+  사진 전면 + 짧고 강한 헤드라인 1줄. 마스트헤드·정형 인사이트 박스는 넣지 않는다
+  (그건 02 커버의 역할). 자세한 건 references/photo-hook.md
+-->
+<style>
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css');
+* { margin:0; padding:0; box-sizing:border-box; }
+
+:root {
+  --accent: #ED1941;                       /* 주제 브랜드 컬러 — 여기만 바꾼다 */
+  --accent-55: rgba(237,25,65,0.55);
+}
+
+body, .card {
+  width: 1080px; height: 1350px;
+  background: #0A0A0A;
+  font-family: 'Pretendard', 'Noto Sans KR', sans-serif;
+  color: #FFFFFF;
+  position: relative; overflow: hidden;
+}
+
+/* 사진은 assets/ 에 아스키 파일명으로 복사해서 참조한다.
+   한글·이중확장자 파일명은 file:// 캡처에서 깨질 수 있다. */
+.bg-img { position: absolute; inset: 0; z-index: 0; }
+.bg-img img { width: 100%; height: 100%; object-fit: cover; object-position: center 22%; }
+
+/* 스크림 — 상단 사진은 살리고 하단은 텍스트용으로 어둡게.
+   헤드라인이 안 읽히면 58% 지점 opacity 를 0.92 → 1.0 방향으로 올린다. */
+.scrim { position: absolute; inset: 0; z-index: 1;
+  background: linear-gradient(180deg,
+    rgba(10,10,10,0.55) 0%, rgba(10,10,10,0.08) 20%,
+    rgba(10,10,10,0.30) 40%, rgba(10,10,10,0.92) 58%, #0A0A0A 78%); }
+
+.top-bar { position: absolute; top: 56px; left: 64px; right: 64px; z-index: 3;
+           display: flex; justify-content: space-between; align-items: center; }
+.card-no { font-size: 28px; font-weight: 800; color: var(--accent);
+           text-shadow: 0 2px 12px rgba(0,0,0,.6); }
+.img-cap { font-size: 20px; font-weight: 600; color: rgba(255,255,255,.82);
+           background: rgba(0,0,0,.42); padding: 8px 16px; border-radius: 20px; }
+
+/* 텍스트존 96px — 포토 훅 전용 안전 영역. 일반 본문 카드(80px)보다 넓게 유지한다. */
+.text-zone { position: absolute; bottom: 56px; left: 96px; right: 96px; z-index: 3; }
+
+.kicker { display: inline-block; font-size: 26px; font-weight: 800; color: var(--accent);
+          border: 2px solid var(--accent-55); border-radius: 999px;
+          padding: 8px 22px; margin-bottom: 30px; }
+/* 헤드라인 78px 이하 — LinkedIn 규칙 */
+.headline { font-size: 78px; font-weight: 900; line-height: 1.12; letter-spacing: -3px; margin-bottom: 26px; }
+.headline em { color: var(--accent); font-style: normal; }
+.subline { font-size: 36px; font-weight: 400; color: #BBB; line-height: 1.5; margin-bottom: 40px; }
+.subline b { color: #FFF; font-weight: 700; }
+
+.footer { padding-top: 22px; border-top: 1px solid rgba(255,255,255,.14);
+          display: flex; justify-content: space-between;
+          font-size: 22px; font-weight: 600; color: #6A6A6A; }
+</style>
+</head>
+<body>
+<div class="card">
+
+  <div class="bg-img">
+    <!-- 이 파일을 cards/ 로 복사해 쓰므로 경로는 cards/ 기준이다 -->
+    <img src="../assets/topic-hook.webp" alt="">
+  </div>
+  <div class="scrim"></div>
+
+  <div class="top-bar">
+    <div class="card-no">01</div>
+    <div class="img-cap">사진 출처·설명</div>
+  </div>
+
+  <div class="text-zone">
+    <div class="kicker">훅 라벨</div>
+    <!-- 강조(em)는 어미·조사가 아닌 핵심 명사에 건다 -->
+    <div class="headline">짧고 강한<br><em>핵심어</em> 한 줄</div>
+    <div class="subline">보조 설명 — <b>핵심 수치</b>는 굵게</div>
+    <div class="footer">
+      <div>커머스의 모든 것</div>
+      <div>01 / 09</div>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>

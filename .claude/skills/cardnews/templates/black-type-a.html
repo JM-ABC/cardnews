@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<!--
+  Black Edition — Type A (Absolute)
+  SVG 비주얼이 배경처럼 깔리고 텍스트 존이 하단에 고정되는 구조. 커버·비주얼 카드용.
+  이 파일은 커버(01) 설정이다 — text-zone 좌우 160px, title 92px.
+  본문 비주얼 카드로 쓸 땐 좌우를 80px, title 을 76px/lh 1.15/ls -2px 로 내린다.
+-->
+<style>
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css');
+* { margin:0; padding:0; box-sizing:border-box; }
+
+:root {
+  --accent: #ED1941;                       /* 주제 브랜드 컬러 — 여기만 바꾼다 */
+  --accent-18: rgba(237,25,65,0.18);
+  --accent-55: rgba(237,25,65,0.55);
+}
+
+body, .card {
+  width: 1080px; height: 1350px;
+  background: #0A0A0A;
+  font-family: 'Pretendard', 'Noto Sans KR', sans-serif;
+  color: #FFFFFF;
+  position: relative; overflow: hidden;
+}
+
+.top-bar { position: absolute; top: 56px; left: 80px; right: 80px; z-index: 2;
+           display: flex; justify-content: space-between; align-items: center; }
+.card-no { font-size: 28px; font-weight: 800; color: var(--accent); letter-spacing: 2px; }
+
+/* 비주얼 존 — SVG 를 여기 넣는다. top 값은 카드마다 조정 */
+.visual-zone { position: absolute; top: 120px; left: 0; right: 0; z-index: 1; }
+
+/*
+  텍스트 존 — 커버는 좌우 160px (LinkedIn Safe Zone, 절대 줄이지 않는다).
+  제목이 길어지면 여백을 줄이지 말고 폰트 크기나 문구를 조정한다.
+  본문 비주얼 카드로 쓸 땐 80px.
+*/
+.text-zone { position: absolute; bottom: 56px; left: 160px; right: 160px; z-index: 2; }
+
+.eyebrow  { font-size: 28px; font-weight: 700; color: var(--accent); letter-spacing: 4px; margin-bottom: 24px; }
+.title    { font-size: 92px; font-weight: 900; color: #FFFFFF; line-height: 1.1; letter-spacing: -3px; margin-bottom: 28px; }
+.title em { color: var(--accent); font-style: normal; }
+.subtitle { font-size: 34px; font-weight: 400; color: #888; line-height: 1.6; margin-bottom: 36px; }
+
+.footer { padding-top: 20px; border-top: 1px solid #1A1A1A;
+          display: flex; justify-content: space-between;
+          font-size: 22px; font-weight: 600; color: #2A2A2A; letter-spacing: 1px; }
+</style>
+</head>
+<body>
+<div class="card">
+
+  <div class="top-bar">
+    <div class="card-no">01</div>
+  </div>
+
+  <div class="visual-zone">
+    <!--
+      SVG 주의:
+      - 장식용 <circle> 등에 fill="none" 을 반드시 지정한다. 미지정 시 기본값 black 이 적용돼
+        반투명 오버레이를 가린다.
+      - 라벨(태그)은 가리키는 지점과 리더 라인으로 시각적으로 연결한다.
+    -->
+    <svg width="1080" height="600" viewBox="0 0 1080 600">
+      <circle cx="540" cy="300" r="180" fill="none" stroke="#1A1A1A" stroke-width="1"/>
+      <circle cx="540" cy="300" r="120" fill="none" stroke="#161616" stroke-width="1"/>
+      <polyline points="140,460 380,380 620,300 860,180" fill="none"
+                stroke="var(--accent)" stroke-width="5" stroke-linecap="round"/>
+      <!-- 라벨 + 리더 라인 -->
+      <line x1="860" y1="180" x2="860" y2="120" stroke="var(--accent-55)" stroke-width="2"
+            stroke-dasharray="3 10"/>
+      <rect x="760" y="74" width="200" height="46" rx="6"
+            fill="var(--accent-18)" stroke="var(--accent-55)" stroke-width="1"/>
+      <text x="860" y="104" fill="var(--accent)" font-size="26" font-weight="800"
+            text-anchor="middle" font-family="Pretendard, sans-serif">+00%</text>
+    </svg>
+  </div>
+
+  <div class="text-zone">
+    <div class="eyebrow">EYEBROW 라벨</div>
+    <!-- title 은 <br> 기준 최대 2줄 -->
+    <div class="title">헤드라인 첫 줄<br><em>강조어</em> 둘째 줄</div>
+    <div class="subtitle">서브타이틀 — 명사형으로 끊는 짧은 구절</div>
+    <div class="footer">
+      <div>커머스의 모든 것</div>
+      <div>01 / 09</div>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>

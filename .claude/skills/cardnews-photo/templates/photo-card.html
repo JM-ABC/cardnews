@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css');
+* { margin:0; padding:0; box-sizing:border-box; word-break:keep-all; }
+:root { --accent:#346AFF; --accent-lt:#6F95FF; }
+body, .card { width:1080px; height:1350px; background:#0A0A0A; font-family:'Pretendard',sans-serif; color:#FFF; position:relative; overflow:hidden; }
+.bg { position:absolute; left:0; right:0; top:0; z-index:0; }
+.bg img { width:100%; height:100%; object-fit:cover; display:block; }
+.shade { position:absolute; left:0; right:0; top:0; z-index:1; }
+.marks { position:absolute; inset:0; z-index:2; pointer-events:none; }
+.brand { position:absolute; top:60px; left:64px; z-index:3; font-size:30px; font-weight:900; letter-spacing:-1px; text-shadow:0 2px 12px rgba(0,0,0,.5); }
+.brand span { display:block; font-size:20px; font-weight:600; letter-spacing:2px; color:rgba(255,255,255,.7); margin-top:6px; }
+.cat { position:absolute; top:66px; right:64px; z-index:3; display:flex; align-items:center; gap:10px; font-size:28px; font-weight:800; text-shadow:0 2px 10px rgba(0,0,0,.6); }
+.cat i { width:16px; height:16px; border-radius:50%; background:var(--accent); display:inline-block; box-shadow:0 0 0 3px rgba(255,255,255,.9); }
+.chips { position:absolute; top:60px; right:64px; z-index:3; display:flex; flex-direction:column; align-items:flex-end; gap:10px; }
+.chip { display:inline-block; background:var(--accent); color:#FFF; font-size:34px; font-weight:800; padding:8px 20px; border-radius:8px; }
+.text { position:absolute; left:64px; right:64px; z-index:3; }
+.text .chip { font-size:34px; padding:10px 24px; margin-bottom:30px; }
+.head { font-size:66px; font-weight:900; line-height:1.2; letter-spacing:-2px; margin-bottom:28px; }
+.head.big { font-size:84px; line-height:1.18; letter-spacing:-3px; margin-bottom:0; }
+.head em { font-style:normal; color:var(--accent-lt); }
+.body { font-size:36px; font-weight:500; line-height:1.6; color:#D6D6D6; }
+.body b { color:#FFF; font-weight:800; }
+.chart { position:absolute; left:64px; z-index:3; }
+.cap { font-size:24px; font-weight:600; color:#888; margin-bottom:8px; }
+.footer { position:absolute; left:64px; right:64px; bottom:48px; z-index:3; display:flex; justify-content:space-between; font-size:22px; font-weight:600; color:#666; padding-top:18px; border-top:1px solid rgba(255,255,255,.08); }
+.footer .brandname { display:none; }
+</style>
+</head>
+<body>
+<div class="card">
+<div class="bg" style="height:1000px;"><img src="../assets/coupang3q26-hook.png" alt="" style="object-position:42% 40%;"></div>
+<div class="shade" style="height:1000px;background:linear-gradient(180deg, rgba(10,10,10,.7) 0%, rgba(10,10,10,0) 22%, rgba(10,10,10,0) 45%, rgba(10,10,10,.8) 82%, #0A0A0A 100%);"></div>
+<svg class="marks" width="1080" height="1350" viewBox="0 0 1080 1350" fill="none">
+  <path d="M 905 360 C 1010 330, 1110 430, 1100 590 C 1090 760, 1000 840, 905 820 C 810 800, 790 650, 815 520 C 835 420, 880 372, 950 352" stroke="#0A0A0A" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" opacity=".55"/><path d="M 905 360 C 1010 330, 1110 430, 1100 590 C 1090 760, 1000 840, 905 820 C 810 800, 790 650, 815 520 C 835 420, 880 372, 950 352" stroke="#346AFF" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+<div class="brand">커머스의 모든 것<span>COMMERCE INSIGHT</span></div>
+<div class="cat"><i></i>3분기 실적</div>
+<div class="text" style="bottom:150px;">
+  <div class="chip">세 분기 연속 영업손실</div>
+  <div class="head big">쿠팡은 왜 지금<br><em>대만</em>에 더 투자할까요?</div>
+</div>
+<div class="footer"><span>사진 뉴스1<span class="brandname">커머스의 모든 것</span></span><span>01 / 07</span></div>
+</div>
+</body>
+</html>

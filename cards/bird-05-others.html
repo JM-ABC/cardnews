@@ -1,0 +1,38 @@
+<!DOCTYPE html><html><head><meta charset="UTF-8"><style>
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css');
+* { margin:0; padding:0; box-sizing:border-box; word-break:keep-all; }
+:root { --accent:#03A94D; --accent-lt:#4FE08C; }
+body, .card { width:1080px; height:1350px; background:#0A0A0A; font-family:'Pretendard',sans-serif; color:#FFF; position:relative; overflow:hidden; }
+.bg { position:absolute; left:0; right:0; top:0; z-index:0; }
+.bg img { width:100%; height:100%; object-fit:cover; display:block; }
+.shade { position:absolute; left:0; right:0; top:0; z-index:1; }
+.marks { position:absolute; inset:0; z-index:2; pointer-events:none; }
+.brand { position:absolute; top:60px; left:64px; z-index:3; font-size:30px; font-weight:900; letter-spacing:-1px; text-shadow:0 2px 12px rgba(0,0,0,.5); }
+.brand span { display:block; font-size:20px; font-weight:600; letter-spacing:2px; color:rgba(255,255,255,.7); margin-top:6px; }
+.cat { position:absolute; top:66px; right:64px; z-index:3; display:flex; align-items:center; gap:10px; font-size:28px; font-weight:800; text-shadow:0 2px 10px rgba(0,0,0,.6); }
+.cat i { width:16px; height:16px; border-radius:50%; background:var(--accent); display:inline-block; box-shadow:0 0 0 3px rgba(255,255,255,.9); }
+.chips { position:absolute; top:60px; right:64px; z-index:3; display:flex; flex-direction:column; align-items:flex-end; gap:10px; }
+.chip { display:inline-block; background:var(--accent); color:#FFF; font-size:34px; font-weight:800; padding:8px 20px; border-radius:8px; }
+.text { position:absolute; left:64px; right:64px; z-index:3; }
+.text .chip { font-size:34px; padding:10px 24px; margin-bottom:30px; }
+.head { font-size:66px; font-weight:900; line-height:1.2; letter-spacing:-2px; margin-bottom:28px; }
+.head.big { font-size:84px; line-height:1.18; letter-spacing:-3px; margin-bottom:0; }
+.head em { font-style:normal; color:var(--accent-lt); }
+.body { font-size:36px; font-weight:500; line-height:1.6; color:#D6D6D6; }
+.body b { color:#FFF; font-weight:800; }
+.chart { position:absolute; left:64px; z-index:3; }
+.cap { font-size:24px; font-weight:600; color:#A0A0A0; margin-bottom:14px; }
+.footer { position:absolute; left:64px; right:64px; bottom:48px; z-index:3; display:flex; justify-content:space-between; font-size:22px; font-weight:600; color:#8A8A8A; padding-top:18px; border-top:1px solid rgba(255,255,255,.08); }
+.footer .brandname { display:none; }
+.fr{position:absolute;z-index:1;padding:10px;border-radius:34px;background:rgba(255,255,255,.07);box-shadow:0 40px 80px rgba(0,0,0,.6)}
+.fr img{display:block;width:100%;border-radius:24px;filter:brightness(.95)}
+.f{position:absolute;z-index:1;border-radius:28px;border:1px solid rgba(255,255,255,.14);box-shadow:0 30px 60px rgba(0,0,0,.55),0 8px 18px rgba(0,0,0,.35)}
+.p{position:absolute;z-index:1;filter:drop-shadow(0 24px 40px rgba(0,0,0,.7))}
+table.cmp{position:absolute;left:64px;top:170px;width:952px;z-index:3;border-collapse:collapse;font-size:27px;line-height:1.35}
+table.cmp th{background:#1E1E1E;color:#A0A0A0;font-weight:700;text-align:left;padding:16px 18px;font-size:24px}
+table.cmp td{padding:18px 18px;border-bottom:1px solid #2A2A2A;vertical-align:middle;color:#D6D6D6;font-weight:500}
+table.cmp td.n{font-weight:900;color:#FFF;font-size:31px;white-space:nowrap}
+table.cmp td.n span{display:block;font-size:21px;font-weight:600;color:#8A8A8A;margin-top:4px}
+table.cmp tr.me td{background:rgba(3,169,77,.16)}
+table.cmp tr.me td.n{color:#4FE08C}</style></head><body><div class="card"><div class="brand">커머스의 모든 것<span>COMMERCE INSIGHT</span></div><img class="p" src="../assets/bird-modu.png" alt="" style="left:64px;top:175px;width:560px;transform:rotate(-3deg)"><img class="p" src="../assets/bird-muse.png" alt="" style="left:470px;top:420px;width:546px;transform:rotate(3deg)">
+<div class="text" style="top:840px;"><div class="chip">12월 국내 출시가 이어졌어요</div><div class="head">버드만 나온 게 <em>아니에요</em></div><div class="body">메타 뮤즈는 12월 10일, 정부의 모두의 AI는 15일에 나왔어요.<br>구글 제미나이 에이전트도 한국에 순차 출시 중이고,<br>카카오 하츠는 <b>12월 29일</b> 시범 서비스를 열어요.</div></div><div class="footer"><span>사진 · 디지털데일리, 메타<span class="brandname">커머스의 모든 것</span></span><span>05 / 08</span></div></div></body></html>

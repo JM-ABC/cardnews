@@ -1,0 +1,39 @@
+<!DOCTYPE html><html><head><meta charset="UTF-8"><style>
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css');
+* { margin:0; padding:0; box-sizing:border-box; word-break:keep-all; }
+:root { --accent:#03A94D; --accent-lt:#4FE08C; }
+body, .card { width:1080px; height:1350px; background:#0A0A0A; font-family:'Pretendard',sans-serif; color:#FFF; position:relative; overflow:hidden; }
+.bg { position:absolute; left:0; right:0; top:0; z-index:0; }
+.bg img { width:100%; height:100%; object-fit:cover; display:block; }
+.shade { position:absolute; left:0; right:0; top:0; z-index:1; }
+.marks { position:absolute; inset:0; z-index:2; pointer-events:none; }
+.brand { position:absolute; top:60px; left:64px; z-index:3; font-size:30px; font-weight:900; letter-spacing:-1px; text-shadow:0 2px 12px rgba(0,0,0,.5); }
+.brand span { display:block; font-size:20px; font-weight:600; letter-spacing:2px; color:rgba(255,255,255,.7); margin-top:6px; }
+.cat { position:absolute; top:66px; right:64px; z-index:3; display:flex; align-items:center; gap:10px; font-size:28px; font-weight:800; text-shadow:0 2px 10px rgba(0,0,0,.6); }
+.cat i { width:16px; height:16px; border-radius:50%; background:var(--accent); display:inline-block; box-shadow:0 0 0 3px rgba(255,255,255,.9); }
+.chips { position:absolute; top:60px; right:64px; z-index:3; display:flex; flex-direction:column; align-items:flex-end; gap:10px; }
+.chip { display:inline-block; background:var(--accent); color:#FFF; font-size:34px; font-weight:800; padding:8px 20px; border-radius:8px; }
+.text { position:absolute; left:64px; right:64px; z-index:3; }
+.text .chip { font-size:34px; padding:10px 24px; margin-bottom:30px; }
+.head { font-size:66px; font-weight:900; line-height:1.2; letter-spacing:-2px; margin-bottom:28px; }
+.head.big { font-size:84px; line-height:1.18; letter-spacing:-3px; margin-bottom:0; }
+.head em { font-style:normal; color:var(--accent-lt); }
+.body { font-size:36px; font-weight:500; line-height:1.6; color:#D6D6D6; }
+.body b { color:#FFF; font-weight:800; }
+.chart { position:absolute; left:64px; z-index:3; }
+.cap { font-size:24px; font-weight:600; color:#A0A0A0; margin-bottom:14px; }
+.footer { position:absolute; left:64px; right:64px; bottom:48px; z-index:3; display:flex; justify-content:space-between; font-size:22px; font-weight:600; color:#8A8A8A; padding-top:18px; border-top:1px solid rgba(255,255,255,.08); }
+.footer .brandname { display:none; }
+.fr{position:absolute;z-index:1;padding:10px;border-radius:34px;background:rgba(255,255,255,.07);box-shadow:0 40px 80px rgba(0,0,0,.6)}
+.fr img{display:block;width:100%;border-radius:24px;filter:brightness(.95)}
+.f{position:absolute;z-index:1;border-radius:28px;border:1px solid rgba(255,255,255,.14);box-shadow:0 30px 60px rgba(0,0,0,.55),0 8px 18px rgba(0,0,0,.35)}
+.p{position:absolute;z-index:1;filter:drop-shadow(0 24px 40px rgba(0,0,0,.7))}
+table.cmp{position:absolute;left:64px;top:170px;width:952px;z-index:3;border-collapse:collapse;font-size:27px;line-height:1.35}
+table.cmp th{background:#1E1E1E;color:#A0A0A0;font-weight:700;text-align:left;padding:16px 18px;font-size:24px}
+table.cmp td{padding:18px 18px;border-bottom:1px solid #2A2A2A;vertical-align:middle;color:#D6D6D6;font-weight:500}
+table.cmp td.n{font-weight:900;color:#FFF;font-size:31px;white-space:nowrap}
+table.cmp td.n span{display:block;font-size:21px;font-weight:600;color:#8A8A8A;margin-top:4px}
+table.cmp tr.me td{background:rgba(3,169,77,.16)}
+table.cmp tr.me td.n{color:#4FE08C}</style></head><body><div class="card"><div class="brand">커머스의 모든 것<span>COMMERCE INSIGHT</span></div><div class="chips"><div class="chip">12월 14~20일 주간 이용자</div><div class="chip">따로 앱으로 나온 AI 비서 6개</div></div>
+<div class="chart" style="top:300px;"><div class="cap">주간 이용자 수 (와이즈앱 추정, 에이닷올과 이음큐브는 모두의 AI)</div><svg width="952" height="560" viewBox="0 0 952 560" fill="none"><text x="0" y="52" font-size="32" fill="#FFF" font-family="Pretendard" text-anchor="start" font-weight="800">피클</text><rect x="250" y="16" width="560" height="52" rx="6" fill="#555"/><text x="828.0" y="56" font-size="34" fill="#BBB" font-family="Pretendard" text-anchor="start" font-weight="900">268만</text><text x="0" y="140" font-size="32" fill="#FFF" font-family="Pretendard" text-anchor="start" font-weight="800">뮤즈</text><rect x="250" y="104" width="295" height="52" rx="6" fill="#555"/><text x="563.0335570469799" y="144" font-size="34" fill="#BBB" font-family="Pretendard" text-anchor="start" font-weight="900">141만</text><text x="0" y="228" font-size="32" fill="#FFF" font-family="Pretendard" text-anchor="start" font-weight="800">에이닷올</text><rect x="250" y="192" width="238" height="52" rx="6" fill="#555"/><text x="506.0313199105145" y="232" font-size="34" fill="#BBB" font-family="Pretendard" text-anchor="start" font-weight="900">114만</text><text x="0" y="316" font-size="32" fill="#FFF" font-family="Pretendard" text-anchor="start" font-weight="800">클로드 듀엣</text><rect x="250" y="280" width="73" height="52" rx="6" fill="#555"/><text x="340.8709917971663" y="320" font-size="34" fill="#BBB" font-family="Pretendard" text-anchor="start" font-weight="900">35만</text><text x="0" y="404" font-size="32" fill="#4FE08C" font-family="Pretendard" text-anchor="start" font-weight="800">버드</text><rect x="250" y="368" width="71" height="52" rx="6" fill="#03A94D"/><text x="339.40939597315435" y="408" font-size="34" fill="#4FE08C" font-family="Pretendard" text-anchor="start" font-weight="900">34만</text><text x="0" y="492" font-size="32" fill="#FFF" font-family="Pretendard" text-anchor="start" font-weight="800">이음큐브</text><rect x="250" y="456" width="64" height="52" rx="6" fill="#555"/><text x="331.68381804623414" y="496" font-size="34" fill="#BBB" font-family="Pretendard" text-anchor="start" font-weight="900">30만</text><path d="M 580 392 L 450 392" stroke="#0A0A0A" stroke-width="16" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="" opacity=".55"/><path d="M 580 392 L 450 392" stroke="#FFF" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/><path d="M 474 372 L 448 392 L 474 412" stroke="#0A0A0A" stroke-width="16" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="" opacity=".55"/><path d="M 474 372 L 448 392 L 474 412" stroke="#FFF" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=""/><text x="600" y="403" font-size="28" fill="#FFF" font-family="Pretendard" text-anchor="start" font-weight="700">16일 출시, 닷새치만 집계</text></svg></div>
+<div class="text" style="top:930px;"><div class="head">이용자는 아직 <em>피클</em>이<br>가장 많아요</div><div class="body">피클은 쇼핑몰 제휴 없이 접속하다 네이버, 쿠팡에서 막혔어요.<br>버드는 <b>네이버 서비스를 직접</b> 연결해요.</div></div><div class="footer"><span>자료: 와이즈앱<span class="brandname">커머스의 모든 것</span></span><span>06 / 08</span></div></div></body></html>
